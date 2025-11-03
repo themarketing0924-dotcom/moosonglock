@@ -12,11 +12,11 @@ const questions = [
     id: "painArea",
     question: "주로 어떤 부위가 뻐근하거나 아프신가요?",
     options: [
-      { value: "neck", label: "목·어깨", icon: "🤷‍♂️" },
-      { value: "back", label: "허리", icon: "🧍" },
-      { value: "knee", label: "무릎", icon: "🦵" },
-      { value: "wrist", label: "손목", icon: "✋" },
-      { value: "all", label: "전신", icon: "🙆" }
+      { value: "neck", label: "목·어깨" },
+      { value: "back", label: "허리" },
+      { value: "knee", label: "무릎" },
+      { value: "wrist", label: "손목" },
+      { value: "all", label: "전신" }
     ]
   },
   {
@@ -43,11 +43,11 @@ const questions = [
     id: "jobType",
     question: "어떤 직업군에 속하시나요?",
     options: [
-      { value: "office", label: "사무직", icon: "💼" },
-      { value: "driver", label: "운전·배송", icon: "🚗" },
-      { value: "care", label: "간호·돌봄", icon: "👩‍⚕️" },
-      { value: "beauty", label: "미용·치과", icon: "💇‍♀️" },
-      { value: "other", label: "기타", icon: "👤" }
+      { value: "office", label: "사무직" },
+      { value: "driver", label: "운전·배송" },
+      { value: "care", label: "간호·돌봄" },
+      { value: "beauty", label: "미용·치과" },
+      { value: "other", label: "기타" }
     ]
   },
   {

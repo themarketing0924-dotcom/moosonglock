@@ -1,0 +1,148 @@
+# Overview
+
+This is a premium marketing funnel web application for "울트라무송 3분패치" (UltraMusong 3-Minute Patch), a Korean wellness product made from exclusive "목어석" (Mokeoseok) mineral. The application is designed to guide potential customers through a conversion funnel: from pain awareness → diagnostic quiz → sample request → purchase decision.
+
+The application is built as a full-stack TypeScript monorepo with a React frontend and Express backend, styled with Tailwind CSS using the shadcn/ui component library with a premium wellness aesthetic.
+
+# User Preferences
+
+Preferred communication style: Simple, everyday language.
+
+# System Architecture
+
+## Frontend Architecture
+
+**Framework & Build System**
+- React 18 with TypeScript
+- Vite for development server and production builds
+- Wouter for client-side routing (lightweight alternative to React Router)
+- TanStack Query (React Query) for server state management
+
+**UI Component System**
+- shadcn/ui component library with "new-york" style preset
+- Radix UI primitives for accessible, unstyled components
+- Tailwind CSS for styling with custom design tokens
+- CSS custom properties for theming (light/dark mode support)
+- Korean-optimized typography using Pretendard font
+
+**State Management Pattern**
+- Server state managed by TanStack Query
+- Local state stored in localStorage (quiz answers)
+- Form state managed by react-hook-form with Zod validation
+- Toast notifications for user feedback
+
+**Page Structure**
+- `/` - Home page with hero, problem/solution sections, testimonials, comparison table
+- `/quiz` - Multi-step pain diagnostic questionnaire
+- `/sample` - Sample request form (collects user data and quiz results)
+- `/admin` - Administrative dashboard to view sample requests
+
+## Backend Architecture
+
+**Server Framework**
+- Express.js with TypeScript
+- Custom middleware for request logging and JSON parsing
+- RESTful API design pattern
+
+**API Endpoints**
+- `POST /api/sample-requests` - Create sample request
+- `GET /api/sample-requests` - Retrieve all sample requests (admin)
+
+**Development vs Production**
+- Development: Vite middleware integrated for HMR
+- Production: Static file serving from compiled dist folder
+- Replit-specific plugins for error overlay and dev tooling
+
+## Data Layer
+
+**Database**
+- PostgreSQL (via Neon serverless)
+- Drizzle ORM for type-safe database queries
+- WebSocket-based connection pooling for serverless environments
+
+**Schema Design**
+Two main tables:
+1. `users` - User authentication (username/password)
+   - UUID primary keys
+   - Unique username constraint
+2. `sample_requests` - Sample request submissions
+   - Stores user contact info (name, phone, email, address)
+   - Captures quiz responses (pain area, job type, posture duration, etc.)
+   - Consent tracking
+   - Timestamp for ordering
+
+**Validation Layer**
+- Zod schemas derived from Drizzle table definitions (drizzle-zod)
+- Type-safe insert operations with validation at API boundaries
+
+## Design System
+
+**Color Scheme**
+- CSS custom properties for theme tokens
+- Semantic color naming (primary, secondary, destructive, muted, accent)
+- Separate border colors for enhanced depth
+- Elevation system using opacity overlays (--elevate-1, --elevate-2)
+
+**Typography Scale**
+- Tailwind text size utilities (text-sm through text-7xl)
+- Korean language optimized with Pretendard font family
+- Responsive sizing with sm/md/lg breakpoints
+
+**Spacing System**
+- Tailwind spacing scale (4px increments)
+- Consistent component padding (p-6 to p-8 for cards)
+- Section padding (py-16 to py-32)
+
+**Component Patterns**
+- Card-based layouts with borders and shadows
+- Hover/active states using elevation classes
+- Icon + text combinations (lucide-react icons)
+- Progressive disclosure for forms
+
+# External Dependencies
+
+## Core Infrastructure
+- **Neon Database** - Serverless PostgreSQL hosting
+  - WebSocket-based connection via `@neondatabase/serverless`
+  - Connection string via `DATABASE_URL` environment variable
+
+## UI Component Libraries
+- **Radix UI** - Headless accessible component primitives
+  - 20+ component primitives (Dialog, Dropdown, Tabs, etc.)
+  - Fully accessible, keyboard navigable
+- **shadcn/ui** - Pre-styled component collection
+  - Built on Radix UI primitives
+  - Tailwind CSS integration
+  - "new-york" style variant
+
+## Styling & Design
+- **Tailwind CSS** - Utility-first CSS framework
+- **Pretendard Font** - Korean-optimized web font (via jsDelivr CDN)
+- **lucide-react** - Icon library
+
+## Form & Validation
+- **react-hook-form** - Form state management
+- **Zod** - Schema validation library
+- **@hookform/resolvers** - Integration between react-hook-form and Zod
+
+## Development Tools
+- **Vite** - Build tool and dev server
+- **Replit-specific plugins**:
+  - `@replit/vite-plugin-runtime-error-modal` - Runtime error overlay
+  - `@replit/vite-plugin-cartographer` - Project structure visualization
+  - `@replit/vite-plugin-dev-banner` - Development mode indicator
+
+## Database & ORM
+- **Drizzle ORM** - TypeScript ORM
+  - `drizzle-orm` - Core ORM library
+  - `drizzle-kit` - Schema migration tool
+  - `drizzle-zod` - Zod schema generation from Drizzle tables
+
+## Routing & State
+- **wouter** - Minimal client-side router (~1.5KB)
+- **@tanstack/react-query** - Server state management with caching
+
+## Asset Management
+- Static images stored in `attached_assets/generated_images/`
+- Vite alias `@assets` points to `attached_assets` directory
+- Product images, hero backgrounds, lifestyle photography

@@ -1,8 +1,9 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { Quote } from "lucide-react";
 
+import { Briefcase } from "lucide-react";
+
 interface TestimonialCardProps {
-  emoji: string;
   occupation: string;
   painType: string;
   review: string;
@@ -12,7 +13,6 @@ interface TestimonialCardProps {
 }
 
 export default function TestimonialCard({
-  emoji,
   occupation,
   painType,
   review,
@@ -24,7 +24,9 @@ export default function TestimonialCard({
     <Card className="h-full hover-elevate" data-testid={`card-testimonial-${occupation}`}>
       <CardContent className="p-6 space-y-4">
         <div className="flex items-center gap-3">
-          <span className="text-4xl" data-testid={`emoji-${occupation}`}>{emoji}</span>
+          <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0">
+            <Briefcase className="h-5 w-5 text-primary" />
+          </div>
           <div>
             <h3 className="font-bold text-foreground">{occupation}</h3>
             <p className="text-sm text-muted-foreground">{painType}</p>

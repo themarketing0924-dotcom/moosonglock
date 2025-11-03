@@ -9,10 +9,10 @@ export default function QuizQuestionExample() {
       <QuizQuestion
         question="주로 어떤 부위가 뻐근하거나 아프신가요?"
         options={[
-          { value: "neck", label: "목·어깨", icon: "🤷‍♂️" },
-          { value: "back", label: "허리", icon: "🧍" },
-          { value: "knee", label: "무릎", icon: "🦵" },
-          { value: "wrist", label: "손목", icon: "✋" },
+          { value: "neck", label: "목·어깨" },
+          { value: "back", label: "허리" },
+          { value: "knee", label: "무릎" },
+          { value: "wrist", label: "손목" },
         ]}
         onSelect={(value) => {
           setSelected(value)

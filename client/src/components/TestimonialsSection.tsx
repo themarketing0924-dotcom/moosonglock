@@ -3,7 +3,6 @@ import TestimonialCard from "./TestimonialCard";
 export default function TestimonialsSection() {
   const testimonials = [
     {
-      emoji: "🧑‍💼",
       occupation: "사무직",
       painType: "목·어깨 뻐근함",
       review: "하루 9시간 모니터를 보다 보면 목이 단단히 굳어요. 퇴근 후 3분패치를 붙이면 따뜻한 기운이 번져서 긴장이 풀리는 느낌이에요. 특히 잠자기 전 사용하면 훨씬 편안하게 쉴 수 있습니다.",
@@ -12,7 +11,6 @@ export default function TestimonialsSection() {
       job: "디자이너"
     },
     {
-      emoji: "👩‍⚕️",
       occupation: "간호사",
       painType: "허리·다리 피로",
       review: "교대근무 끝나면 허리랑 종아리가 뻐근했는데, 퇴근 후 붙이고 나면 서서히 따뜻해져서 하루 피로가 가벼워지는 느낌이에요. 야간근무 때도 챙겨가요.",
@@ -21,7 +19,6 @@ export default function TestimonialsSection() {
       job: "병동간호사"
     },
     {
-      emoji: "🚗",
       occupation: "운전직",
       painType: "허리 통증",
       review: "장거리 운전 후 허리 뻣뻣함이 늘 있었는데, 대기 중에 3분패치를 붙이면 허리가 금세 편안해져 운전할 때 덜 힘들어요. 휴대도 간편해서 차에 항상 넣어둡니다.",
@@ -30,7 +27,6 @@ export default function TestimonialsSection() {
       job: "법인택시기사"
     },
     {
-      emoji: "💇‍♀️",
       occupation: "미용사",
       painType: "어깨·팔 피로",
       review: "손님 시술 후마다 어깨가 무겁고 팔이 뻐근했는데, 붙이고 나면 따뜻하면서 근육이 풀리는 듯한 느낌이 있어요. 하루에 몇 번씩 사용하는 루틴이 됐습니다.",
@@ -39,7 +35,6 @@ export default function TestimonialsSection() {
       job: "헤어디자이너"
     },
     {
-      emoji: "🦷",
       occupation: "치과의사",
       painType: "목·허리 결림",
       review: "진료 중엔 늘 같은 자세라 목이 너무 뻐근했는데, 3분패치 붙이면 빠르게 온기가 돌며 긴장이 완화되는 느낌입니다. 환자 보는 합간 시간마다 사용 중이에요.",
@@ -48,7 +43,6 @@ export default function TestimonialsSection() {
       job: "치과의사"
     },
     {
-      emoji: "👵",
       occupation: "시니어",
       painType: "무릎·다리 뻐근함",
       review: "걷고 나면 무릎이 당길 때가 많았는데, 패치를 붙이면 부드럽게 따뜻해져서 움직이기 훨씬 편안해요. 딸이 선물해줘서 꾸준히 쓰고 있습니다.",

@@ -1,52 +1,67 @@
 import { useState, useEffect } from "react";
+import { useForm } from "react-hook-form";
+import { zodResolver } from "@hookform/resolvers/zod";
 import { useLocation } from "wouter";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Checkbox } from "@/components/ui/checkbox";
-import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "@/components/ui/form";
 import { useToast } from "@/hooks/use-toast";
 import { useMutation } from "@tanstack/react-query";
 import { apiRequest } from "@/lib/queryClient";
 import { CheckCircle2, Package, Shield, Clock } from "lucide-react";
+import { insertSampleRequestSchema, type InsertSampleRequest } from "@shared/schema";
+import { z } from "zod";
+
+const formSchema = insertSampleRequestSchema.extend({
+  consentGiven: z.boolean().refine((val) => val === true, {
+    message: "개인정보 수집 및 이용에 동의해주세요."
+  })
+});
+
+type FormData = z.infer<typeof formSchema>;
 
 export default function SampleRequest() {
   const [, setLocation] = useLocation();
   const { toast } = useToast();
-  const [formData, setFormData] = useState({
-    name: "",
-    phone: "",
-    email: "",
-    address: "",
-    consentGiven: false,
-    painArea: "",
-    jobType: "",
-    postureDuration: "",
-    discomfortType: "",
-    currentSolution: ""
-  });
   const [submitted, setSubmitted] = useState(false);
+  const [submittedName, setSubmittedName] = useState("");
+
+  const form = useForm<FormData>({
+    resolver: zodResolver(formSchema),
+    defaultValues: {
+      name: "",
+      phone: "",
+      email: "",
+      address: "",
+      painArea: "",
+      jobType: "",
+      postureDuration: "",
+      discomfortType: "",
+      currentSolution: "",
+      consentGiven: false
+    }
+  });
 
   useEffect(() => {
     const quizAnswers = localStorage.getItem("quizAnswers");
     if (quizAnswers) {
       const answers = JSON.parse(quizAnswers);
-      setFormData(prev => ({ ...prev, ...answers }));
+      form.reset({ ...form.getValues(), ...answers });
     }
   }, []);
 
   const mutation = useMutation({
-    mutationFn: async (data: typeof formData) => {
-      return await apiRequest("/api/sample-requests", {
-        method: "POST",
-        body: JSON.stringify(data),
-        headers: { "Content-Type": "application/json" }
-      });
+    mutationFn: async (data: InsertSampleRequest) => {
+      const response = await apiRequest("POST", "/api/sample-requests", data);
+      return await response.json();
     },
     onSuccess: () => {
+      setSubmittedName(form.getValues("name"));
       setSubmitted(true);
       toast({
         title: "샘플 신청 완료!",
@@ -62,17 +77,8 @@ export default function SampleRequest() {
     }
   });
 
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    if (!formData.consentGiven) {
-      toast({
-        title: "개인정보 동의 필요",
-        description: "개인정보 수집 및 이용에 동의해주세요.",
-        variant: "destructive"
-      });
-      return;
-    }
-    mutation.mutate(formData);
+  const onSubmit = (data: FormData) => {
+    mutation.mutate(data);
   };
 
   if (submitted) {
@@ -87,7 +93,7 @@ export default function SampleRequest() {
                 샘플 신청이 완료되었습니다!
               </h1>
               <p className="text-lg text-muted-foreground mb-8">
-                {formData.name}님, 신청해주셔서 감사합니다.
+                {submittedName}님, 신청해주셔서 감사합니다.
                 <br />
                 2~3일 내 샘플이 발송될 예정입니다.
               </p>
@@ -150,89 +156,121 @@ export default function SampleRequest() {
               <CardTitle>신청자 정보</CardTitle>
             </CardHeader>
             <CardContent>
-              <form onSubmit={handleSubmit} className="space-y-6">
-                <div className="space-y-2">
-                  <Label htmlFor="name">이름 *</Label>
-                  <Input
-                    id="name"
-                    required
-                    value={formData.name}
-                    onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                    placeholder="홍길동"
-                    data-testid="input-name"
+              <Form {...form}>
+                <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
+                  <FormField
+                    control={form.control}
+                    name="name"
+                    render={({ field }) => (
+                      <FormItem>
+                        <FormLabel>이름 *</FormLabel>
+                        <FormControl>
+                          <Input
+                            placeholder="홍길동"
+                            data-testid="input-name"
+                            {...field}
+                          />
+                        </FormControl>
+                        <FormMessage />
+                      </FormItem>
+                    )}
                   />
-                </div>
 
-                <div className="space-y-2">
-                  <Label htmlFor="phone">연락처 *</Label>
-                  <Input
-                    id="phone"
-                    type="tel"
-                    required
-                    value={formData.phone}
-                    onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                    placeholder="010-0000-0000"
-                    data-testid="input-phone"
+                  <FormField
+                    control={form.control}
+                    name="phone"
+                    render={({ field }) => (
+                      <FormItem>
+                        <FormLabel>연락처 *</FormLabel>
+                        <FormControl>
+                          <Input
+                            type="tel"
+                            placeholder="010-0000-0000"
+                            data-testid="input-phone"
+                            {...field}
+                          />
+                        </FormControl>
+                        <FormMessage />
+                      </FormItem>
+                    )}
                   />
-                </div>
 
-                <div className="space-y-2">
-                  <Label htmlFor="email">이메일 *</Label>
-                  <Input
-                    id="email"
-                    type="email"
-                    required
-                    value={formData.email}
-                    onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                    placeholder="example@email.com"
-                    data-testid="input-email"
+                  <FormField
+                    control={form.control}
+                    name="email"
+                    render={({ field }) => (
+                      <FormItem>
+                        <FormLabel>이메일 *</FormLabel>
+                        <FormControl>
+                          <Input
+                            type="email"
+                            placeholder="example@email.com"
+                            data-testid="input-email"
+                            {...field}
+                          />
+                        </FormControl>
+                        <FormMessage />
+                      </FormItem>
+                    )}
                   />
-                </div>
 
-                <div className="space-y-2">
-                  <Label htmlFor="address">주소 *</Label>
-                  <Textarea
-                    id="address"
-                    required
-                    value={formData.address}
-                    onChange={(e) => setFormData({ ...formData, address: e.target.value })}
-                    placeholder="서울시 강남구..."
-                    rows={3}
-                    data-testid="input-address"
+                  <FormField
+                    control={form.control}
+                    name="address"
+                    render={({ field }) => (
+                      <FormItem>
+                        <FormLabel>주소 *</FormLabel>
+                        <FormControl>
+                          <Textarea
+                            placeholder="서울시 강남구..."
+                            rows={3}
+                            data-testid="input-address"
+                            {...field}
+                          />
+                        </FormControl>
+                        <FormMessage />
+                      </FormItem>
+                    )}
                   />
-                </div>
 
-                <div className="flex items-start gap-3 p-4 bg-muted/50 rounded-lg">
-                  <Checkbox
-                    id="consent"
-                    checked={formData.consentGiven}
-                    onCheckedChange={(checked) =>
-                      setFormData({ ...formData, consentGiven: checked as boolean })
-                    }
-                    data-testid="checkbox-consent"
+                  <FormField
+                    control={form.control}
+                    name="consentGiven"
+                    render={({ field }) => (
+                      <FormItem className="flex items-start gap-3 p-4 bg-muted/50 rounded-lg">
+                        <FormControl>
+                          <Checkbox
+                            checked={field.value}
+                            onCheckedChange={field.onChange}
+                            data-testid="checkbox-consent"
+                          />
+                        </FormControl>
+                        <div className="flex-1">
+                          <FormLabel className="text-sm font-normal cursor-pointer">
+                            개인정보 수집 및 이용에 동의합니다. 수집된 정보는 샘플 발송 목적으로만 사용되며, 
+                            목적 달성 후 즉시 파기됩니다.
+                          </FormLabel>
+                          <FormMessage />
+                        </div>
+                      </FormItem>
+                    )}
                   />
-                  <div className="flex-1">
-                    <Label htmlFor="consent" className="text-sm font-normal cursor-pointer">
-                      개인정보 수집 및 이용에 동의합니다. 수집된 정보는 샘플 발송 목적으로만 사용되며, 
-                      목적 달성 후 즉시 파기됩니다.
-                    </Label>
-                  </div>
-                </div>
 
-                <Button
-                  type="submit"
-                  size="lg"
-                  className="w-full"
-                  disabled={mutation.isPending}
-                  data-testid="button-submit"
-                >
-                  {mutation.isPending ? "처리 중..." : "무료 샘플 신청하기"}
-                </Button>
+                  <Button
+                    type="submit"
+                    size="lg"
+                    className="w-full"
+                    disabled={mutation.isPending}
+                    data-testid="button-submit"
+                  >
+                    {mutation.isPending ? "처리 중..." : "무료 샘플 신청하기"}
+                  </Button>
 
-                <p className="text-xs text-center text-muted-foreground">
-                  * 표시된 항목은 필수 입력 사항입니다
-                </p>
-              </form>
+                  <p className="text-xs text-center text-muted-foreground">
+                    * 표시된 항목은 필수 입력 사항입니다
+                  </p>
+                </form>
+              </Form>
             </CardContent>
           </Card>
 

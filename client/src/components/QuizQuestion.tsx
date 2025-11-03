@@ -3,7 +3,7 @@ import { Card, CardContent } from "@/components/ui/card";
 
 interface QuizQuestionProps {
   question: string;
-  options: { value: string; label: string; icon?: string }[];
+  options: { value: string; label: string }[];
   onSelect: (value: string) => void;
   selectedValue?: string;
 }
@@ -29,9 +29,6 @@ export default function QuizQuestion({ question, options, onSelect, selectedValu
           >
             <CardContent className="p-6">
               <div className="flex items-center gap-4">
-                {option.icon && (
-                  <span className="text-3xl flex-shrink-0">{option.icon}</span>
-                )}
                 <div className="flex-1">
                   <p className="font-semibold text-foreground">{option.label}</p>
                 </div>

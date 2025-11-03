@@ -1,5 +1,6 @@
-import { type User, type InsertUser, type SampleRequest, type InsertSampleRequest } from "@shared/schema";
-import { randomUUID } from "crypto";
+import { users, sampleRequests, type User, type InsertUser, type SampleRequest, type InsertSampleRequest } from "@shared/schema";
+import { db } from "./db";
+import { eq, desc } from "drizzle-orm";
 
 export interface IStorage {
   getUser(id: string): Promise<User | undefined>;
@@ -11,52 +12,48 @@ export interface IStorage {
   getSampleRequest(id: string): Promise<SampleRequest | undefined>;
 }
 
-export class MemStorage implements IStorage {
-  private users: Map<string, User>;
-  private sampleRequests: Map<string, SampleRequest>;
-
-  constructor() {
-    this.users = new Map();
-    this.sampleRequests = new Map();
-  }
-
+export class DatabaseStorage implements IStorage {
   async getUser(id: string): Promise<User | undefined> {
-    return this.users.get(id);
+    const [user] = await db.select().from(users).where(eq(users.id, id));
+    return user || undefined;
   }
 
   async getUserByUsername(username: string): Promise<User | undefined> {
-    return Array.from(this.users.values()).find(
-      (user) => user.username === username,
-    );
+    const [user] = await db.select().from(users).where(eq(users.username, username));
+    return user || undefined;
   }
 
   async createUser(insertUser: InsertUser): Promise<User> {
-    const id = randomUUID();
-    const user: User = { ...insertUser, id };
-    this.users.set(id, user);
+    const [user] = await db
+      .insert(users)
+      .values(insertUser)
+      .returning();
     return user;
   }
 
   async createSampleRequest(insertRequest: InsertSampleRequest): Promise<SampleRequest> {
-    const id = randomUUID();
-    const request: SampleRequest = {
-      ...insertRequest,
-      id,
-      createdAt: new Date(),
-    };
-    this.sampleRequests.set(id, request);
+    const [request] = await db
+      .insert(sampleRequests)
+      .values(insertRequest)
+      .returning();
     return request;
   }
 
   async getAllSampleRequests(): Promise<SampleRequest[]> {
-    return Array.from(this.sampleRequests.values()).sort(
-      (a, b) => b.createdAt.getTime() - a.createdAt.getTime()
-    );
+    const requests = await db
+      .select()
+      .from(sampleRequests)
+      .orderBy(desc(sampleRequests.createdAt));
+    return requests;
   }
 
   async getSampleRequest(id: string): Promise<SampleRequest | undefined> {
-    return this.sampleRequests.get(id);
+    const [request] = await db
+      .select()
+      .from(sampleRequests)
+      .where(eq(sampleRequests.id, id));
+    return request || undefined;
   }
 }
 
-export const storage = new MemStorage();
+export const storage = new DatabaseStorage();
