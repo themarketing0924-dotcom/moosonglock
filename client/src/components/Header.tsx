@@ -1,0 +1,64 @@
+import { Link } from "wouter";
+import { Button } from "@/components/ui/button";
+import { Menu } from "lucide-react";
+import { useState } from "react";
+
+export default function Header() {
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+
+  return (
+    <header className="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-sm border-b">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex items-center justify-between h-16">
+          <Link href="/" className="flex items-center space-x-2" data-testid="link-home">
+            <div className="text-xl font-bold text-primary">울트라무송</div>
+            <div className="text-sm text-muted-foreground hidden sm:block">3분패치</div>
+          </Link>
+
+          <nav className="hidden md:flex items-center gap-8">
+            <Link href="/" className="text-sm text-foreground hover-elevate px-3 py-2 rounded-md" data-testid="link-nav-home">
+              제품소개
+            </Link>
+            <Link href="/quiz" className="text-sm text-foreground hover-elevate px-3 py-2 rounded-md" data-testid="link-nav-quiz">
+              통증진단
+            </Link>
+            <Link href="/sample" className="text-sm text-foreground hover-elevate px-3 py-2 rounded-md" data-testid="link-nav-sample">
+              샘플신청
+            </Link>
+          </nav>
+
+          <div className="flex items-center gap-4">
+            <Button asChild size="default" className="hidden sm:flex" data-testid="button-sample-cta">
+              <Link href="/sample">무료 샘플 신청</Link>
+            </Button>
+            <Button
+              variant="ghost"
+              size="icon"
+              className="md:hidden"
+              onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+              data-testid="button-mobile-menu"
+            >
+              <Menu className="h-5 w-5" />
+            </Button>
+          </div>
+        </div>
+
+        {mobileMenuOpen && (
+          <div className="md:hidden py-4 border-t">
+            <nav className="flex flex-col gap-2">
+              <Link href="/" className="px-4 py-2 text-sm hover-elevate rounded-md" data-testid="link-mobile-home">
+                제품소개
+              </Link>
+              <Link href="/quiz" className="px-4 py-2 text-sm hover-elevate rounded-md" data-testid="link-mobile-quiz">
+                통증진단
+              </Link>
+              <Link href="/sample" className="px-4 py-2 text-sm hover-elevate rounded-md" data-testid="link-mobile-sample">
+                샘플신청
+              </Link>
+            </nav>
+          </div>
+        )}
+      </div>
+    </header>
+  );
+}
