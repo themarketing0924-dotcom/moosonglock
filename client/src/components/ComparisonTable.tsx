@@ -64,9 +64,17 @@ export default function ComparisonTable() {
             <p className="text-xl font-bold text-foreground mb-4">
               77,000원이 비싸다고요?
             </p>
-            <p className="text-lg text-muted-foreground">
-              통증 없는 하루는 그보다 값집니다
-            </p>
+            <div className="space-y-3">
+              <p className="text-lg text-muted-foreground">
+                12개 입, 30일 사용 기준
+              </p>
+              <div className="flex items-center justify-center gap-2">
+                <span className="text-3xl font-bold text-primary">하루 약 2,600원</span>
+              </div>
+              <p className="text-base text-muted-foreground">
+                커피 한 잔 가격으로 <strong className="text-foreground">통증이라는 고통</strong>에서 벗어날 수 있습니다
+              </p>
+            </div>
           </div>
         </div>
       </div>
