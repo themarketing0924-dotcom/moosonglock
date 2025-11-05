@@ -7,6 +7,7 @@ import Home from "@/pages/Home";
 import Quiz from "@/pages/Quiz";
 import SampleRequest from "@/pages/SampleRequest";
 import Admin from "@/pages/Admin";
+import LandingTest from "@/pages/LandingTest";
 import NotFound from "@/pages/not-found";
 
 function Router() {
@@ -16,6 +17,7 @@ function Router() {
       <Route path="/quiz" component={Quiz} />
       <Route path="/sample" component={SampleRequest} />
       <Route path="/admin" component={Admin} />
+      <Route path="/landing-test" component={LandingTest} />
       <Route component={NotFound} />
     </Switch>
   );
