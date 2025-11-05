@@ -2,6 +2,7 @@ import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import ProblemSection from "@/components/ProblemSection";
 import SolutionSection from "@/components/SolutionSection";
+import CostComparisonSection from "@/components/CostComparisonSection";
 import TestimonialsSection from "@/components/TestimonialsSection";
 import ComparisonTable from "@/components/ComparisonTable";
 import CTASection from "@/components/CTASection";
@@ -15,6 +16,7 @@ export default function Home() {
         <Hero />
         <ProblemSection />
         <SolutionSection />
+        <CostComparisonSection />
         <TestimonialsSection />
         <ComparisonTable />
         <CTASection />
