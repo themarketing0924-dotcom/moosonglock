@@ -4,6 +4,34 @@ This is a premium marketing funnel web application for "울트라무송 3분패�
 
 The application is built as a full-stack TypeScript monorepo with a React frontend and Express backend, styled with Tailwind CSS using the shadcn/ui component library with a premium wellness aesthetic.
 
+# Recent Changes
+
+**November 6, 2025** - SEO Optimization & Visual Design Enhancement
+- Added 4 segment-specific landing pages with complete SEO optimization:
+  - `/office-fit` - OfficeFit (30-40대 오피스 워커)
+  - `/senior-power` - SeniorPower (50-60대 중장년층)
+  - `/active-boost` - ActiveBoost (30-50대 활동형 직업군)
+  - `/stress-freedom` - StressFreedom (20-40대 스트레스형)
+- Implemented comprehensive SEO for Google/Naver:
+  - Open Graph meta tags (og:type, og:url, og:title, og:description, og:image)
+  - Twitter Card tags for social media sharing
+  - JSON-LD structured data with Product schema (brand, offers, aggregateRating)
+  - Korean language tags (lang="ko", og:locale="ko_KR")
+  - Canonical URLs using window.location.origin
+  - Enhanced keywords specific to each segment
+  - Robots meta tags for search engine crawling
+- Enhanced visual design across all segment pages:
+  - Larger hero headlines (text-5xl to text-7xl)
+  - Highlighted key phrases with text-primary color
+  - Enhanced spacing (py-32 hero, py-20/py-24 sections)
+  - Improved card designs with border-2 and hover effects
+  - Larger section icons (w-20 h-20)
+- Strict UI guideline adherence:
+  - All buttons use shadcn size variants only (size="lg", NO custom h-14/px-8)
+  - All emojis replaced with lucide-react icons (Sparkles, Truck, Gift, BadgePercent, FileText)
+  - Badge structure uses inline-flex with proper icon integration
+- Installed react-helmet package for comprehensive meta tag management
+
 # User Preferences
 
 Preferred communication style: Simple, everyday language.
@@ -36,6 +64,11 @@ Preferred communication style: Simple, everyday language.
 - `/quiz` - Multi-step pain diagnostic questionnaire
 - `/sample` - Sample request form (collects user data and quiz results)
 - `/admin` - Administrative dashboard to view sample requests
+- **Segment-Specific Landing Pages** (SEO-optimized with Open Graph, Twitter Card, JSON-LD):
+  - `/office-fit` - OfficeFit page targeting 30-40대 office workers (어깨·목 결림)
+  - `/senior-power` - SeniorPower page targeting 50-60대 seniors (허리·무릎 통증)
+  - `/active-boost` - ActiveBoost page targeting 30-50대 active workers (근육 피로)
+  - `/stress-freedom` - StressFreedom page targeting 20-40대 stressed individuals (두통·불면)
 
 ## Backend Architecture
 
@@ -118,7 +151,16 @@ Two main tables:
 ## Styling & Design
 - **Tailwind CSS** - Utility-first CSS framework
 - **Pretendard Font** - Korean-optimized web font (via jsDelivr CDN)
-- **lucide-react** - Icon library
+- **lucide-react** - Icon library (STRICT: NO emojis allowed, always use lucide-react icons)
+
+## SEO & Meta Tags
+- **react-helmet** - Comprehensive meta tag management for SEO
+  - Open Graph tags for social media sharing
+  - Twitter Card tags
+  - JSON-LD structured data with Product schema
+  - Korean language optimization (lang="ko", og:locale="ko_KR")
+  - Canonical URLs for each page
+  - Robots directives for search engine crawling
 
 ## Form & Validation
 - **react-hook-form** - Form state management
