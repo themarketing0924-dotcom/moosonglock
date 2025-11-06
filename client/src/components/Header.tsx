@@ -58,6 +58,9 @@ export default function Header() {
               )}
             </div>
 
+            <Link href="/how-to-use" className="text-sm text-foreground hover-elevate px-3 py-2 rounded-md" data-testid="link-nav-how-to-use">
+              사용법
+            </Link>
             <Link href="/quiz" className="text-sm text-foreground hover-elevate px-3 py-2 rounded-md" data-testid="link-nav-quiz">
               통증진단
             </Link>
@@ -109,6 +112,9 @@ export default function Header() {
                 </div>
               </div>
 
+              <Link href="/how-to-use" className="px-4 py-2 text-sm hover-elevate rounded-md" data-testid="link-mobile-how-to-use">
+                사용법
+              </Link>
               <Link href="/quiz" className="px-4 py-2 text-sm hover-elevate rounded-md" data-testid="link-mobile-quiz">
                 통증진단
               </Link>

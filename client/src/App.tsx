@@ -12,6 +12,7 @@ import OfficeFit from "@/pages/OfficeFit";
 import SeniorPower from "@/pages/SeniorPower";
 import ActiveBoost from "@/pages/ActiveBoost";
 import StressFreedom from "@/pages/StressFreedom";
+import HowToUse from "@/pages/HowToUse";
 import NotFound from "@/pages/not-found";
 
 function Router() {
@@ -26,6 +27,7 @@ function Router() {
       <Route path="/senior-power" component={SeniorPower} />
       <Route path="/active-boost" component={ActiveBoost} />
       <Route path="/stress-freedom" component={StressFreedom} />
+      <Route path="/how-to-use" component={HowToUse} />
       <Route component={NotFound} />
     </Switch>
   );
