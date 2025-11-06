@@ -101,11 +101,11 @@ export default function Admin() {
                       </div>
                       <div>
                         <p className="text-sm text-muted-foreground mb-1">통증 부위</p>
-                        <p className="text-sm text-foreground">{getPainAreaLabel(request.painArea)}</p>
+                        <p className="text-sm text-foreground">{request.painArea ? getPainAreaLabel(request.painArea) : '-'}</p>
                       </div>
                       <div>
                         <p className="text-sm text-muted-foreground mb-1">직업</p>
-                        <p className="text-sm text-foreground">{getJobTypeLabel(request.jobType)}</p>
+                        <p className="text-sm text-foreground">{request.jobType ? getJobTypeLabel(request.jobType) : '-'}</p>
                       </div>
                       <div className="sm:col-span-2">
                         <p className="text-sm text-muted-foreground mb-1">이메일</p>
