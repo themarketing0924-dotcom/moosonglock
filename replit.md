@@ -6,7 +6,7 @@ The application is built as a full-stack TypeScript monorepo with a React fronte
 
 # Recent Changes
 
-**November 6, 2025** - Product Images & Research Data Enhancement
+**November 6, 2025** - How-To-Use Page & Product Enhancement
 - Added premium product package sections to all 4 segment pages:
   - Product package images with segment-specific variants:
     - OfficeFit: Ultra Fit (12 patches, 59mm × 42mm) - IMG_0093
@@ -30,6 +30,18 @@ The application is built as a full-stack TypeScript monorepo with a React fronte
   - Added data-testid to statistics cards and values
   - Added data-testid to research tables and improvement metrics
   - Segment-specific test IDs for table rows and data points
+- **NEW: Created HowToUse page** (`/how-to-use`):
+  - 4-step comprehensive usage guide based on moosongltc.com reference
+  - Step 1: 부착 부위 준비 (Prepare the Area - clean, dry, check for lotions)
+  - Step 2: 패치 부착 (Apply the Patch - remove film, position, press)
+  - Step 3: 사용 경험 (Experience - 3분 효과, 8-10시간 착용 가능)
+  - Step 4: 제거 및 관리 (Remove and Care - gentle removal, skin care)
+  - Pro tips section (최적 사용 시간, 정확한 부위 선택, 정기적 교체)
+  - Full SEO optimization with meta tags and Open Graph
+  - Header navigation link added (desktop + mobile)
+  - Comprehensive data-testid attributes for all steps and checklists
+  - Gradient-styled step cards with lucide-react icons (Droplets, Hand, Clock, Sparkles)
+  - CTA linking to sample request page
 - Previous: SEO Optimization & Visual Design Enhancement
   - Added 4 segment-specific landing pages with complete SEO optimization
   - Implemented comprehensive SEO for Google/Naver (OG tags, Twitter Cards, JSON-LD)
@@ -66,6 +78,7 @@ Preferred communication style: Simple, everyday language.
 
 **Page Structure**
 - `/` - Home page with hero, problem/solution sections, testimonials, comparison table
+- `/how-to-use` - Step-by-step usage instructions (4-step guide for proper patch application)
 - `/quiz` - Multi-step pain diagnostic questionnaire
 - `/sample` - Sample request form (collects user data and quiz results)
 - `/admin` - Administrative dashboard to view sample requests
