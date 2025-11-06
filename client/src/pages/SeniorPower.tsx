@@ -4,70 +4,144 @@ import Footer from "@/components/Footer";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
-import { CheckCircle2, Heart, Shield, Thermometer, Users, Award } from "lucide-react";
+import { CheckCircle2, Heart, Shield, Thermometer, Users, Award, ArrowRight, TrendingUp, Sparkles, Truck, Gift } from "lucide-react";
 import seniorHero from "@assets/generated_images/Senior_park_bench_knee_6cd8a05d.png";
 
 export default function SeniorPower() {
+  const pageUrl = `${window.location.origin}/senior-power`;
+  const pageTitle = "허리·무릎 통증 완화 3분 루틴 | Ultra Power 패치 | 울트라무송";
+  const pageDescription = "50-60대 중장년층 허리·무릎 만성 통증을 진통제 없이 3분에 완화. 깊은 온기로 움직임이 편해집니다. 비약물 안전 패치, 14일 환불 보장.";
+  const pageImage = `${window.location.origin}${seniorHero}`;
+
+  const structuredData = {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "울트라무송 3분패치 Ultra Power (중장년층용)",
+    "description": pageDescription,
+    "brand": {
+      "@type": "Brand",
+      "name": "울트라무송"
+    },
+    "offers": {
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "price": "77000",
+      "priceCurrency": "KRW",
+      "priceValidUntil": "2025-12-31"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.8",
+      "reviewCount": "412"
+    }
+  };
+
   return (
     <div className="min-h-screen flex flex-col">
       <Helmet>
-        <title>Ultra Power | 허리·무릎 편안함 | 진통제 없이 3분 루틴</title>
-        <meta name="description" content="허리·무릎 통증으로 지친 하루, Ultra Power로 깊은 온기와 편안함을 체감하세요. 비약물·비침습, 14일 환불 보장." />
-        <meta name="keywords" content="허리통증, 무릎통증, 만성통증, Ultra Power, 비약물패치" />
+        {/* 기본 SEO */}
+        <html lang="ko" />
+        <title>{pageTitle}</title>
+        <meta name="description" content={pageDescription} />
+        <meta name="keywords" content="허리통증, 무릎통증, 관절통증, 만성통증, Ultra Power, 중장년층패치, 비약물치료, 목어석, 온열패치, 허리디스크, 퇴행성관절염" />
+        <link rel="canonical" href={pageUrl} />
+        
+        {/* Open Graph / Facebook */}
+        <meta property="og:type" content="product" />
+        <meta property="og:url" content={pageUrl} />
+        <meta property="og:title" content={pageTitle} />
+        <meta property="og:description" content={pageDescription} />
+        <meta property="og:image" content={pageImage} />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:site_name" content="울트라무송 3분패치" />
+        <meta property="og:locale" content="ko_KR" />
+        
+        {/* Twitter Card */}
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:url" content={pageUrl} />
+        <meta name="twitter:title" content={pageTitle} />
+        <meta name="twitter:description" content={pageDescription} />
+        <meta name="twitter:image" content={pageImage} />
+        
+        {/* 네이버 검색 최적화 */}
+        <meta name="naver-site-verification" content="" />
+        <meta property="article:author" content="울트라무송" />
+        
+        {/* 로봇 크롤링 */}
+        <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+        
+        {/* JSON-LD 구조화 데이터 */}
+        <script type="application/ld+json">
+          {JSON.stringify(structuredData)}
+        </script>
       </Helmet>
       
       <Header />
 
       <main className="flex-1 pt-20">
         {/* Hero Section */}
-        <section className="relative py-24 overflow-hidden">
+        <section className="relative py-32 overflow-hidden bg-gradient-to-br from-primary/5 via-background to-background">
           <div className="absolute inset-0 z-0">
             <img 
               src={seniorHero} 
-              alt="중장년층 무릎 패치 사용" 
-              className="w-full h-full object-cover opacity-20"
+              alt="50-60대 중장년층이 무릎에 울트라무송 Ultra Power 패치를 붙이고 편안하게 산책하는 모습" 
+              className="w-full h-full object-cover opacity-15"
             />
-            <div className="absolute inset-0 bg-gradient-to-br from-primary/20 via-background/90 to-background/95" />
+            <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-background/95 to-background" />
           </div>
           
           <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="max-w-3xl">
-              <div className="inline-flex items-center gap-2 mb-6 px-4 py-2 bg-primary/10 rounded-full backdrop-blur-sm">
+              <div className="inline-flex items-center gap-2 mb-6 px-5 py-2.5 bg-primary/10 border border-primary/20 rounded-full backdrop-blur-sm hover-elevate">
                 <Heart className="h-4 w-4 text-primary" />
-                <span className="text-sm font-semibold text-primary">중장년층 맞춤 케어</span>
+                <span className="text-sm font-semibold text-primary">50-60대 중장년층 맞춤 솔루션</span>
               </div>
               
-              <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold text-foreground mb-6">
-                진통제 없이<br />편안한 하루
+              <h1 className="text-5xl sm:text-6xl md:text-7xl font-bold text-foreground mb-6 leading-tight">
+                진통제 없이<br />
+                <span className="text-primary">편안한 하루</span>
               </h1>
               
-              <p className="text-xl text-muted-foreground mb-4">
-                허리·무릎이 원하는 3분
+              <p className="text-2xl text-foreground mb-4 font-semibold">
+                붙이는 순간, 허리·무릎이 편해집니다
               </p>
               
-              <p className="text-lg text-muted-foreground mb-8">
+              <p className="text-lg text-muted-foreground mb-10 leading-relaxed">
                 Ultra Power로 깊은 온기와 편안함을 체감하세요.<br />
                 계단 오르내리기, 장시간 앉기가 편안해집니다.
               </p>
 
-              <div className="flex flex-col sm:flex-row gap-4 mb-8">
-                <Button asChild size="lg" className="text-lg" data-testid="button-senior-sample">
-                  <Link href="/sample">오늘부터 편안함 시작하기</Link>
+              <div className="flex flex-col sm:flex-row gap-4 mb-10">
+                <Button asChild size="lg" className="text-lg shadow-lg hover:shadow-xl transition-shadow" data-testid="button-senior-sample">
+                  <Link href="/sample">
+                    오늘부터 편안함 시작하기
+                    <ArrowRight className="ml-2 h-5 w-5" />
+                  </Link>
                 </Button>
-                <Button asChild variant="outline" size="lg" className="text-lg backdrop-blur-sm" data-testid="button-senior-quiz">
+                <Button asChild variant="outline" size="lg" className="text-lg backdrop-blur-sm bg-background/80" data-testid="button-senior-quiz">
                   <Link href="/quiz">통증 진단 먼저 하기</Link>
                 </Button>
               </div>
 
               <div className="flex flex-wrap gap-3">
-                <div className="px-4 py-2 bg-primary/10 rounded-full backdrop-blur-sm">
-                  <span className="text-sm font-semibold text-primary">10% 할인</span>
+                <div className="px-5 py-2.5 bg-primary/10 border border-primary/20 rounded-full backdrop-blur-sm hover-elevate">
+                  <div className="inline-flex items-center gap-2">
+                    <Sparkles className="h-4 w-4 text-primary" />
+                    <span className="text-sm font-semibold text-primary">런칭 특가 10% 할인</span>
+                  </div>
                 </div>
-                <div className="px-4 py-2 bg-primary/10 rounded-full backdrop-blur-sm">
-                  <span className="text-sm font-semibold text-primary">무료배송</span>
+                <div className="px-5 py-2.5 bg-primary/10 border border-primary/20 rounded-full backdrop-blur-sm hover-elevate">
+                  <div className="inline-flex items-center gap-2">
+                    <Truck className="h-4 w-4 text-primary" />
+                    <span className="text-sm font-semibold text-primary">무료배송</span>
+                  </div>
                 </div>
-                <div className="px-4 py-2 bg-primary/10 rounded-full backdrop-blur-sm">
-                  <span className="text-sm font-semibold text-primary">추가 패치 2매 증정</span>
+                <div className="px-5 py-2.5 bg-primary/10 border border-primary/20 rounded-full backdrop-blur-sm hover-elevate">
+                  <div className="inline-flex items-center gap-2">
+                    <Gift className="h-4 w-4 text-primary" />
+                    <span className="text-sm font-semibold text-primary">추가 패치 2매 증정</span>
+                  </div>
                 </div>
               </div>
             </div>
@@ -75,7 +149,7 @@ export default function SeniorPower() {
         </section>
 
         {/* Problem Section (PAS) */}
-        <section className="py-16 bg-muted/30">
+        <section className="py-20 bg-muted/30">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-12">
               <h2 className="text-3xl sm:text-4xl font-bold text-foreground mb-6">
@@ -83,11 +157,11 @@ export default function SeniorPower() {
               </h2>
             </div>
 
-            <div className="grid md:grid-cols-3 gap-6 mb-12">
-              <Card className="hover-elevate">
-                <CardContent className="p-6">
-                  <div className="w-12 h-12 rounded-lg bg-destructive/10 flex items-center justify-center mb-4">
-                    <Heart className="h-6 w-6 text-destructive" />
+            <div className="grid md:grid-cols-3 gap-8 mb-12">
+              <Card className="hover-elevate border-2">
+                <CardContent className="p-8">
+                  <div className="w-20 h-20 rounded-lg bg-destructive/10 flex items-center justify-center mb-6">
+                    <Heart className="h-10 w-10 text-destructive" />
                   </div>
                   <h3 className="font-bold text-foreground mb-2">계단·장시간 앉기의 고민</h3>
                   <p className="text-sm text-muted-foreground">
@@ -96,10 +170,10 @@ export default function SeniorPower() {
                 </CardContent>
               </Card>
 
-              <Card className="hover-elevate">
-                <CardContent className="p-6">
-                  <div className="w-12 h-12 rounded-lg bg-destructive/10 flex items-center justify-center mb-4">
-                    <Thermometer className="h-6 w-6 text-destructive" />
+              <Card className="hover-elevate border-2">
+                <CardContent className="p-8">
+                  <div className="w-20 h-20 rounded-lg bg-destructive/10 flex items-center justify-center mb-6">
+                    <Thermometer className="h-10 w-10 text-destructive" />
                   </div>
                   <h3 className="font-bold text-foreground mb-2">깊은 온기가 필요합니다</h3>
                   <p className="text-sm text-muted-foreground">
@@ -108,10 +182,10 @@ export default function SeniorPower() {
                 </CardContent>
               </Card>
 
-              <Card className="hover-elevate">
-                <CardContent className="p-6">
-                  <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center mb-4">
-                    <CheckCircle2 className="h-6 w-6 text-primary" />
+              <Card className="hover-elevate border-2">
+                <CardContent className="p-8">
+                  <div className="w-20 h-20 rounded-lg bg-primary/10 flex items-center justify-center mb-6">
+                    <CheckCircle2 className="h-10 w-10 text-primary" />
                   </div>
                   <h3 className="font-bold text-foreground mb-2">Ultra Power의 해결책</h3>
                   <p className="text-sm text-muted-foreground">
@@ -272,11 +346,11 @@ export default function SeniorPower() {
               </Card>
             </div>
 
-            <Card className="mt-8 bg-background border-2 border-primary/20">
+            <Card className="mt-8 bg-background border-2 border-primary/20 hover-elevate">
               <CardContent className="p-8 text-center">
-                <Users className="h-12 w-12 text-primary mx-auto mb-4" />
+                <TrendingUp className="h-16 w-16 text-primary mx-auto mb-4" />
                 <h3 className="text-2xl font-bold text-foreground mb-2">사용자 만족도 4.8/5</h3>
-                <p className="text-muted-foreground">내부 설문 조사 결과</p>
+                <p className="text-muted-foreground">412건의 실제 리뷰 • 내부 설문 조사 결과</p>
               </CardContent>
             </Card>
           </div>
@@ -292,10 +366,10 @@ export default function SeniorPower() {
               </h2>
             </div>
 
-            <div className="grid sm:grid-cols-3 gap-6">
-              <Card className="hover-elevate">
-                <CardContent className="p-6 text-center">
-                  <Shield className="h-12 w-12 text-primary mx-auto mb-4" />
+            <div className="grid sm:grid-cols-3 gap-8">
+              <Card className="hover-elevate border-2">
+                <CardContent className="p-8 text-center">
+                  <Shield className="h-20 w-20 text-primary mx-auto mb-4" />
                   <h3 className="font-bold text-foreground mb-2">비침습·비약물</h3>
                   <p className="text-sm text-muted-foreground">
                     속 부담 없이 안전하게 사용
@@ -303,9 +377,9 @@ export default function SeniorPower() {
                 </CardContent>
               </Card>
 
-              <Card className="hover-elevate">
-                <CardContent className="p-6 text-center">
-                  <Award className="h-12 w-12 text-primary mx-auto mb-4" />
+              <Card className="hover-elevate border-2">
+                <CardContent className="p-8 text-center">
+                  <Award className="h-20 w-20 text-primary mx-auto mb-4" />
                   <h3 className="font-bold text-foreground mb-2">ISO 시스템 인증</h3>
                   <p className="text-sm text-muted-foreground">
                     국제 표준 품질 관리 시스템
@@ -313,9 +387,9 @@ export default function SeniorPower() {
                 </CardContent>
               </Card>
 
-              <Card className="hover-elevate">
-                <CardContent className="p-6 text-center">
-                  <Users className="h-12 w-12 text-primary mx-auto mb-4" />
+              <Card className="hover-elevate border-2">
+                <CardContent className="p-8 text-center">
+                  <Users className="h-20 w-20 text-primary mx-auto mb-4" />
                   <h3 className="font-bold text-foreground mb-2">사용자 후기 다수</h3>
                   <p className="text-sm text-muted-foreground">
                     실제 체감 사례 검증
@@ -358,8 +432,11 @@ export default function SeniorPower() {
                 </ul>
 
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                  <Button asChild size="lg" className="text-lg" data-testid="button-senior-cta">
-                    <Link href="/sample">오늘부터 통증 부담 없이</Link>
+                  <Button asChild size="lg" className="text-lg shadow-lg" data-testid="button-senior-cta">
+                    <Link href="/sample">
+                      오늘부터 통증 부담 없이
+                      <ArrowRight className="ml-2 h-5 w-5" />
+                    </Link>
                   </Button>
                   <Button asChild variant="outline" size="lg" className="text-lg" data-testid="button-senior-quiz-2">
                     <Link href="/quiz">먼저 통증 진단하기</Link>

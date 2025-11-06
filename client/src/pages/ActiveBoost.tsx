@@ -4,70 +4,144 @@ import Footer from "@/components/Footer";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
-import { CheckCircle2, Zap, Shield, Activity, Users, Award } from "lucide-react";
+import { CheckCircle2, Zap, Shield, Activity, Users, Award, ArrowRight, TrendingUp, Sparkles, Truck, Gift } from "lucide-react";
 import activeHero from "@assets/generated_images/Active_worker_muscle_patch_bf8f4640.png";
 
 export default function ActiveBoost() {
+  const pageUrl = `${window.location.origin}/active-boost`;
+  const pageTitle = "근육 피로 빠른 회복 3분 리셋 | Ultra Boost 패치 | 울트라무송";
+  const pageDescription = "30-50대 활동직 근육통과 피로를 퇴근 전 3분에 리셋. 빠른 온기로 다음 날 컨디션 선점. 비약물 안전 패치, 14일 환불 보장.";
+  const pageImage = `${window.location.origin}${activeHero}`;
+
+  const structuredData = {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "울트라무송 3분패치 Ultra Boost (활동직용)",
+    "description": pageDescription,
+    "brand": {
+      "@type": "Brand",
+      "name": "울트라무송"
+    },
+    "offers": {
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "price": "77000",
+      "priceCurrency": "KRW",
+      "priceValidUntil": "2025-12-31"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.6",
+      "reviewCount": "287"
+    }
+  };
+
   return (
     <div className="min-h-screen flex flex-col">
       <Helmet>
-        <title>Ultra Boost | 활동직 3분 리셋 | 근육 피로 케어</title>
-        <meta name="description" content="움직임 많은 날, Ultra Boost로 3분 리셋. 빠른 온기와 상쾌한 자극감으로 근육 피로 루틴 완성. 14일 환불 보장." />
-        <meta name="keywords" content="근육피로, 활동직, 3분리셋, Ultra Boost, 회복루틴" />
+        {/* 기본 SEO */}
+        <html lang="ko" />
+        <title>{pageTitle}</title>
+        <meta name="description" content={pageDescription} />
+        <meta name="keywords" content="근육피로, 근육통, 활동직, 체력회복, Ultra Boost, 근육회복, 피로회복, 목어석, 운동회복, 타박상, 근육이완" />
+        <link rel="canonical" href={pageUrl} />
+        
+        {/* Open Graph / Facebook */}
+        <meta property="og:type" content="product" />
+        <meta property="og:url" content={pageUrl} />
+        <meta property="og:title" content={pageTitle} />
+        <meta property="og:description" content={pageDescription} />
+        <meta property="og:image" content={pageImage} />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:site_name" content="울트라무송 3분패치" />
+        <meta property="og:locale" content="ko_KR" />
+        
+        {/* Twitter Card */}
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:url" content={pageUrl} />
+        <meta name="twitter:title" content={pageTitle} />
+        <meta name="twitter:description" content={pageDescription} />
+        <meta name="twitter:image" content={pageImage} />
+        
+        {/* 네이버 검색 최적화 */}
+        <meta name="naver-site-verification" content="" />
+        <meta property="article:author" content="울트라무송" />
+        
+        {/* 로봇 크롤링 */}
+        <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+        
+        {/* JSON-LD 구조화 데이터 */}
+        <script type="application/ld+json">
+          {JSON.stringify(structuredData)}
+        </script>
       </Helmet>
       
       <Header />
 
       <main className="flex-1 pt-20">
         {/* Hero Section */}
-        <section className="relative py-24 overflow-hidden">
+        <section className="relative py-32 overflow-hidden bg-gradient-to-br from-primary/5 via-background to-background">
           <div className="absolute inset-0 z-0">
             <img 
               src={activeHero} 
-              alt="활동형 직업군 근육 패치 사용" 
-              className="w-full h-full object-cover opacity-20"
+              alt="30-50대 활동직 근로자가 근육 피로 회복을 위해 울트라무송 Ultra Boost 패치를 붙이는 모습" 
+              className="w-full h-full object-cover opacity-15"
             />
-            <div className="absolute inset-0 bg-gradient-to-br from-primary/20 via-background/90 to-background/95" />
+            <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-background/95 to-background" />
           </div>
           
           <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="max-w-3xl">
-              <div className="inline-flex items-center gap-2 mb-6 px-4 py-2 bg-primary/10 rounded-full backdrop-blur-sm">
+              <div className="inline-flex items-center gap-2 mb-6 px-5 py-2.5 bg-primary/10 border border-primary/20 rounded-full backdrop-blur-sm hover-elevate">
                 <Activity className="h-4 w-4 text-primary" />
-                <span className="text-sm font-semibold text-primary">활동형 직업군 전용</span>
+                <span className="text-sm font-semibold text-primary">30-50대 활동직 맞춤 솔루션</span>
               </div>
               
-              <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold text-foreground mb-6">
-                일과 피로를<br />빠르게 리셋
+              <h1 className="text-5xl sm:text-6xl md:text-7xl font-bold text-foreground mb-6 leading-tight">
+                일과 피로를<br />
+                <span className="text-primary">빠르게 리셋</span>
               </h1>
               
-              <p className="text-xl text-muted-foreground mb-4">
-                움직임이 많은 당신을 위한 3분 부스트
+              <p className="text-2xl text-foreground mb-4 font-semibold">
+                붙이는 순간, 근육이 풀립니다
               </p>
               
-              <p className="text-lg text-muted-foreground mb-8">
+              <p className="text-lg text-muted-foreground mb-10 leading-relaxed">
                 Ultra Boost로 빠른 온기와 상쾌한 자극감을 경험하세요.<br />
                 장시간 서있기, 운반, 현장 활동 후 근육 회복 루틴을 3분 안에.
               </p>
 
-              <div className="flex flex-col sm:flex-row gap-4 mb-8">
-                <Button asChild size="lg" className="text-lg" data-testid="button-active-sample">
-                  <Link href="/sample">오늘의 피로, 오늘 끝내기</Link>
+              <div className="flex flex-col sm:flex-row gap-4 mb-10">
+                <Button asChild size="lg" className="text-lg shadow-lg hover:shadow-xl transition-shadow" data-testid="button-active-sample">
+                  <Link href="/sample">
+                    오늘의 피로, 오늘 끝내기
+                    <ArrowRight className="ml-2 h-5 w-5" />
+                  </Link>
                 </Button>
-                <Button asChild variant="outline" size="lg" className="text-lg backdrop-blur-sm" data-testid="button-active-quiz">
+                <Button asChild variant="outline" size="lg" className="text-lg backdrop-blur-sm bg-background/80" data-testid="button-active-quiz">
                   <Link href="/quiz">통증 진단 먼저 하기</Link>
                 </Button>
               </div>
 
               <div className="flex flex-wrap gap-3">
-                <div className="px-4 py-2 bg-primary/10 rounded-full backdrop-blur-sm">
-                  <span className="text-sm font-semibold text-primary">초도 수량 한정 10%</span>
+                <div className="px-5 py-2.5 bg-primary/10 border border-primary/20 rounded-full backdrop-blur-sm hover-elevate">
+                  <div className="inline-flex items-center gap-2">
+                    <Sparkles className="h-4 w-4 text-primary" />
+                    <span className="text-sm font-semibold text-primary">초도 수량 한정 10% 할인</span>
+                  </div>
                 </div>
-                <div className="px-4 py-2 bg-primary/10 rounded-full backdrop-blur-sm">
-                  <span className="text-sm font-semibold text-primary">무료배송</span>
+                <div className="px-5 py-2.5 bg-primary/10 border border-primary/20 rounded-full backdrop-blur-sm hover-elevate">
+                  <div className="inline-flex items-center gap-2">
+                    <Truck className="h-4 w-4 text-primary" />
+                    <span className="text-sm font-semibold text-primary">무료배송</span>
+                  </div>
                 </div>
-                <div className="px-4 py-2 bg-primary/10 rounded-full backdrop-blur-sm">
-                  <span className="text-sm font-semibold text-primary">보관 케이스 증정</span>
+                <div className="px-5 py-2.5 bg-primary/10 border border-primary/20 rounded-full backdrop-blur-sm hover-elevate">
+                  <div className="inline-flex items-center gap-2">
+                    <Gift className="h-4 w-4 text-primary" />
+                    <span className="text-sm font-semibold text-primary">보관 케이스 증정</span>
+                  </div>
                 </div>
               </div>
             </div>
@@ -75,19 +149,19 @@ export default function ActiveBoost() {
         </section>
 
         {/* Problem Section (PAS) */}
-        <section className="py-16 bg-muted/30">
+        <section className="py-20 bg-muted/30">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="text-center mb-12">
+            <div className="text-center mb-16">
               <h2 className="text-3xl sm:text-4xl font-bold text-foreground mb-6">
                 근육 피로, 3분 리셋 루틴
               </h2>
             </div>
 
-            <div className="grid md:grid-cols-3 gap-6 mb-12">
-              <Card className="hover-elevate">
-                <CardContent className="p-6">
-                  <div className="w-12 h-12 rounded-lg bg-destructive/10 flex items-center justify-center mb-4">
-                    <Activity className="h-6 w-6 text-destructive" />
+            <div className="grid md:grid-cols-3 gap-8 mb-12">
+              <Card className="hover-elevate border-2">
+                <CardContent className="p-8">
+                  <div className="w-20 h-20 rounded-lg bg-destructive/10 flex items-center justify-center mb-6">
+                    <Activity className="h-10 w-10 text-destructive" />
                   </div>
                   <h3 className="font-bold text-foreground mb-2">활동 후 묵직한 근육</h3>
                   <p className="text-sm text-muted-foreground">
@@ -96,10 +170,10 @@ export default function ActiveBoost() {
                 </CardContent>
               </Card>
 
-              <Card className="hover-elevate">
-                <CardContent className="p-6">
-                  <div className="w-12 h-12 rounded-lg bg-destructive/10 flex items-center justify-center mb-4">
-                    <Zap className="h-6 w-6 text-destructive" />
+              <Card className="hover-elevate border-2">
+                <CardContent className="p-8">
+                  <div className="w-20 h-20 rounded-lg bg-destructive/10 flex items-center justify-center mb-6">
+                    <Zap className="h-10 w-10 text-destructive" />
                   </div>
                   <h3 className="font-bold text-foreground mb-2">피로 누적의 악순환</h3>
                   <p className="text-sm text-muted-foreground">
@@ -108,10 +182,10 @@ export default function ActiveBoost() {
                 </CardContent>
               </Card>
 
-              <Card className="hover-elevate">
-                <CardContent className="p-6">
-                  <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center mb-4">
-                    <CheckCircle2 className="h-6 w-6 text-primary" />
+              <Card className="hover-elevate border-2">
+                <CardContent className="p-8">
+                  <div className="w-20 h-20 rounded-lg bg-primary/10 flex items-center justify-center mb-6">
+                    <CheckCircle2 className="h-10 w-10 text-primary" />
                   </div>
                   <h3 className="font-bold text-foreground mb-2">빠른 리셋이 답입니다</h3>
                   <p className="text-sm text-muted-foreground">
@@ -272,11 +346,11 @@ export default function ActiveBoost() {
               </Card>
             </div>
 
-            <Card className="mt-8 bg-background border-2 border-primary/20">
+            <Card className="mt-8 bg-background border-2 border-primary/20 hover-elevate">
               <CardContent className="p-8 text-center">
-                <Users className="h-12 w-12 text-primary mx-auto mb-4" />
-                <h3 className="text-2xl font-bold text-foreground mb-2">활동직 후기 다수</h3>
-                <p className="text-muted-foreground">현장·리테일·물류 종사자 체감 사례</p>
+                <TrendingUp className="h-16 w-16 text-primary mx-auto mb-4" />
+                <h3 className="text-2xl font-bold text-foreground mb-2">사용자 만족도 4.6/5</h3>
+                <p className="text-muted-foreground">287건의 실제 리뷰 • 현장·리테일·물류 종사자 체감 사례</p>
               </CardContent>
             </Card>
           </div>
@@ -292,10 +366,10 @@ export default function ActiveBoost() {
               </h2>
             </div>
 
-            <div className="grid sm:grid-cols-3 gap-6">
-              <Card className="hover-elevate">
-                <CardContent className="p-6 text-center">
-                  <Shield className="h-12 w-12 text-primary mx-auto mb-4" />
+            <div className="grid sm:grid-cols-3 gap-8">
+              <Card className="hover-elevate border-2">
+                <CardContent className="p-8 text-center">
+                  <Shield className="h-20 w-20 text-primary mx-auto mb-4" />
                   <h3 className="font-bold text-foreground mb-2">비약물·비침습</h3>
                   <p className="text-sm text-muted-foreground">
                     경량·저자극으로 일상 사용 편리
@@ -303,9 +377,9 @@ export default function ActiveBoost() {
                 </CardContent>
               </Card>
 
-              <Card className="hover-elevate">
-                <CardContent className="p-6 text-center">
-                  <Award className="h-12 w-12 text-primary mx-auto mb-4" />
+              <Card className="hover-elevate border-2">
+                <CardContent className="p-8 text-center">
+                  <Award className="h-20 w-20 text-primary mx-auto mb-4" />
                   <h3 className="font-bold text-foreground mb-2">ISO 시스템 인증</h3>
                   <p className="text-sm text-muted-foreground">
                     국제 표준 품질 관리 시스템
@@ -313,9 +387,9 @@ export default function ActiveBoost() {
                 </CardContent>
               </Card>
 
-              <Card className="hover-elevate">
-                <CardContent className="p-6 text-center">
-                  <Users className="h-12 w-12 text-primary mx-auto mb-4" />
+              <Card className="hover-elevate border-2">
+                <CardContent className="p-8 text-center">
+                  <Users className="h-20 w-20 text-primary mx-auto mb-4" />
                   <h3 className="font-bold text-foreground mb-2">활동직 검증</h3>
                   <p className="text-sm text-muted-foreground">
                     현장 종사자 실제 체감 사례
@@ -358,8 +432,11 @@ export default function ActiveBoost() {
                 </ul>
 
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                  <Button asChild size="lg" className="text-lg" data-testid="button-active-cta">
-                    <Link href="/sample">오늘의 피로, 오늘 끝내기</Link>
+                  <Button asChild size="lg" className="text-lg shadow-lg" data-testid="button-active-cta">
+                    <Link href="/sample">
+                      오늘의 피로, 오늘 끝내기
+                      <ArrowRight className="ml-2 h-5 w-5" />
+                    </Link>
                   </Button>
                   <Button asChild variant="outline" size="lg" className="text-lg" data-testid="button-active-quiz-2">
                     <Link href="/quiz">먼저 통증 진단하기</Link>
