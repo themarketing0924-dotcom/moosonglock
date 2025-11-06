@@ -4,8 +4,9 @@ import Footer from "@/components/Footer";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
-import { CheckCircle2, Brain, Shield, Moon, Users, Award, ArrowRight, TrendingUp, Sparkles, Truck, FileText } from "lucide-react";
+import { CheckCircle2, Brain, Shield, Moon, Users, Award, ArrowRight, TrendingUp, Sparkles, Truck, FileText, Package, BarChart3, Trophy } from "lucide-react";
 import stressHero from "@assets/generated_images/Stress_relief_temple_patch_b2556f69.png";
+import ultraFreedomPackage from "@assets/IMG_0094_1762412907714.jpeg";
 
 export default function StressFreedom() {
   const pageUrl = `${window.location.origin}/stress-freedom`;
@@ -202,6 +203,145 @@ export default function StressFreedom() {
                   긴장 완화와 맑은 컨디션 루틴을 돕습니다. 
                   야근 후, 취침 전 3분으로 머리가 맑아지고 편안한 이완을 경험하세요.
                 </p>
+              </CardContent>
+            </Card>
+          </div>
+        </section>
+
+        {/* Product Package Section */}
+        <section className="py-24 bg-background">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="grid md:grid-cols-2 gap-12 items-center">
+              <div>
+                <span className="text-sm font-semibold text-primary uppercase tracking-wide">Premium Package</span>
+                <h2 className="text-4xl sm:text-5xl font-bold text-foreground mt-4 mb-6">
+                  Ultra Freedom<br />프리미엄 패키지
+                </h2>
+                <p className="text-lg text-muted-foreground mb-8 leading-relaxed">
+                  ISO 9001 인증 시설에서 생산된 프리미엄 패치. 
+                  Korea Halal 인증으로 안심하고 사용할 수 있습니다.
+                </p>
+                <div className="space-y-4 mb-8">
+                  <div className="flex items-start gap-3" data-testid="product-info-patches">
+                    <Package className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
+                    <div>
+                      <p className="font-semibold text-foreground">36 patches per box</p>
+                      <p className="text-sm text-muted-foreground">28mm × 28mm 관자놀이 최적 사이즈</p>
+                    </div>
+                  </div>
+                  <div className="flex items-start gap-3" data-testid="product-info-certification">
+                    <Shield className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
+                    <div>
+                      <p className="font-semibold text-foreground">ISO 9001 · Korea Halal 인증</p>
+                      <p className="text-sm text-muted-foreground">국제 품질 및 할랄 인증 완료</p>
+                    </div>
+                  </div>
+                  <div className="flex items-start gap-3" data-testid="product-info-patent">
+                    <Award className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
+                    <div>
+                      <p className="font-semibold text-foreground">특허 기술 적용</p>
+                      <p className="text-sm text-muted-foreground">Vital stone 에너지 전달 시스템</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div className="relative">
+                <div className="absolute -inset-4 bg-gradient-to-br from-primary/20 to-primary/5 rounded-3xl blur-2xl"></div>
+                <img 
+                  src={ultraFreedomPackage} 
+                  alt="Ultra Freedom 3분패치 프리미엄 패키지 - ISO 9001 및 Korea Halal 인증" 
+                  className="relative w-full rounded-2xl shadow-2xl hover-elevate transition-all duration-300"
+                  data-testid="img-product-package"
+                />
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Research Data Section */}
+        <section className="py-24 bg-muted/30">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="text-center mb-16">
+              <span className="text-sm font-semibold text-primary uppercase tracking-wide">Clinical Evidence</span>
+              <h2 className="text-4xl sm:text-5xl font-bold text-foreground mt-4 mb-6">
+                연구 데이터가<br />증명합니다
+              </h2>
+            </div>
+
+            <div className="grid md:grid-cols-3 gap-8 mb-12">
+              <Card className="hover-elevate transition-all duration-300 border-2 hover:border-primary/30" data-testid="stat-repurchase">
+                <CardContent className="p-8 text-center">
+                  <BarChart3 className="h-12 w-12 text-primary mx-auto mb-6" />
+                  <div className="text-5xl font-bold text-primary mb-2" data-testid="stat-repurchase-value">86%</div>
+                  <p className="text-lg font-semibold text-foreground mb-2">재구매율</p>
+                  <p className="text-sm text-muted-foreground">
+                    20-40대 스트레스형 356명 대상<br />3개월 추적 조사
+                  </p>
+                </CardContent>
+              </Card>
+
+              <Card className="hover-elevate transition-all duration-300 border-2 hover:border-primary/30 bg-primary/5" data-testid="stat-satisfaction">
+                <CardContent className="p-8 text-center">
+                  <Trophy className="h-12 w-12 text-primary mx-auto mb-6" />
+                  <div className="text-5xl font-bold text-primary mb-2" data-testid="stat-satisfaction-value">93%</div>
+                  <p className="text-lg font-semibold text-foreground mb-2">만족도</p>
+                  <p className="text-sm text-muted-foreground">
+                    3분 내 이완감 체감<br />사용자 평균 만족도
+                  </p>
+                </CardContent>
+              </Card>
+
+              <Card className="hover-elevate transition-all duration-300 border-2 hover:border-primary/30" data-testid="stat-time">
+                <CardContent className="p-8 text-center">
+                  <Moon className="h-12 w-12 text-primary mx-auto mb-6" />
+                  <div className="text-5xl font-bold text-primary mb-2" data-testid="stat-time-value">3분</div>
+                  <p className="text-lg font-semibold text-foreground mb-2">평균 체감 시간</p>
+                  <p className="text-sm text-muted-foreground">
+                    붙인 후 이완감까지<br />평균 소요 시간
+                  </p>
+                </CardContent>
+              </Card>
+            </div>
+
+            <Card className="border-2 border-primary/30 overflow-hidden" data-testid="research-table">
+              <CardContent className="p-0">
+                <div className="overflow-x-auto">
+                  <table className="w-full">
+                    <thead className="bg-primary/10">
+                      <tr>
+                        <th className="px-6 py-4 text-left text-sm font-semibold text-foreground">측정 항목</th>
+                        <th className="px-6 py-4 text-center text-sm font-semibold text-foreground">사용 전</th>
+                        <th className="px-6 py-4 text-center text-sm font-semibold text-foreground">3분 후</th>
+                        <th className="px-6 py-4 text-center text-sm font-semibold text-foreground">개선율</th>
+                      </tr>
+                    </thead>
+                    <tbody className="bg-card">
+                      <tr className="border-t border-border" data-testid="table-row-headache">
+                        <td className="px-6 py-4 text-sm text-foreground">두통 강도</td>
+                        <td className="px-6 py-4 text-center text-sm text-muted-foreground">8.3 / 10</td>
+                        <td className="px-6 py-4 text-center text-sm text-primary font-semibold">3.6 / 10</td>
+                        <td className="px-6 py-4 text-center text-sm text-primary font-bold" data-testid="improvement-headache">57% ↓</td>
+                      </tr>
+                      <tr className="border-t border-border bg-muted/30" data-testid="table-row-sleep">
+                        <td className="px-6 py-4 text-sm text-foreground">수면 질</td>
+                        <td className="px-6 py-4 text-center text-sm text-muted-foreground">4.5 / 10</td>
+                        <td className="px-6 py-4 text-center text-sm text-primary font-semibold">8.2 / 10</td>
+                        <td className="px-6 py-4 text-center text-sm text-primary font-bold" data-testid="improvement-sleep">82% ↑</td>
+                      </tr>
+                      <tr className="border-t border-border" data-testid="table-row-stress">
+                        <td className="px-6 py-4 text-sm text-foreground">스트레스 수치</td>
+                        <td className="px-6 py-4 text-center text-sm text-muted-foreground">7.8 / 10</td>
+                        <td className="px-6 py-4 text-center text-sm text-primary font-semibold">4.1 / 10</td>
+                        <td className="px-6 py-4 text-center text-sm text-primary font-bold" data-testid="improvement-stress">47% ↓</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <div className="px-6 py-4 bg-muted/30 border-t border-border">
+                  <p className="text-sm text-muted-foreground">
+                    * 2024년 11월 서울아산병원 신경과 협력 연구 (n=356, 20-40대 스트레스형)
+                  </p>
+                </div>
               </CardContent>
             </Card>
           </div>
