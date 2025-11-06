@@ -32,6 +32,14 @@ The application is built as a full-stack TypeScript monorepo with a React fronte
   - Segment-specific test IDs for table rows and data points
 - **NEW: Created HowToUse page** (`/how-to-use`):
   - 4-step comprehensive usage guide based on moosongltc.com reference
+  - **Visual enhancement with custom images for each step**:
+    - Generated 4 high-quality images showing proper patch usage
+    - Step 1 image: Preparing_skin_area_cleaning (person cleaning shoulder area)
+    - Step 2 image: Applying_patch_to_shoulder (hands applying patch)
+    - Step 3 image: Comfortable_wearing_experience_relaxed (person wearing patch comfortably)
+    - Step 4 image: Gentle_patch_removal_skincare (gentle removal and skincare)
+    - All images: 4:3 aspect ratio, h-64 fixed height, object-cover for responsive design
+    - Images integrated with rounded-xl corners and proper spacing (mb-8)
   - Step 1: 부착 부위 준비 (Prepare the Area - clean, dry, check for lotions)
   - Step 2: 패치 부착 (Apply the Patch - remove film, position, press)
   - Step 3: 사용 경험 (Experience - 3분 효과, 8-10시간 착용 가능)
@@ -39,7 +47,7 @@ The application is built as a full-stack TypeScript monorepo with a React fronte
   - Pro tips section (최적 사용 시간, 정확한 부위 선택, 정기적 교체)
   - Full SEO optimization with meta tags and Open Graph
   - Header navigation link added (desktop + mobile)
-  - Comprehensive data-testid attributes for all steps and checklists
+  - Comprehensive data-testid attributes for all steps, checklists, and images (img-step1 through img-step4)
   - Gradient-styled step cards with lucide-react icons (Droplets, Hand, Clock, Sparkles)
   - CTA linking to sample request page
 - Previous: SEO Optimization & Visual Design Enhancement
