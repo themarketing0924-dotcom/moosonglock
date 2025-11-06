@@ -5,6 +5,10 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
 import { Droplets, Hand, Clock, Sparkles, CheckCircle2, AlertCircle, ArrowRight } from "lucide-react";
+import step1Image from "@assets/generated_images/Preparing_skin_area_cleaning_96a20cca.png";
+import step2Image from "@assets/generated_images/Applying_patch_to_shoulder_f67ad91d.png";
+import step3Image from "@assets/generated_images/Comfortable_wearing_experience_relaxed_095b705f.png";
+import step4Image from "@assets/generated_images/Gentle_patch_removal_skincare_fb2bf8ba.png";
 
 export default function HowToUse() {
   const pageUrl = `${window.location.origin}/how-to-use`;
@@ -78,6 +82,16 @@ export default function HowToUse() {
                       <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
                         패치를 부착할 부위를 깨끗하게 준비하여 최적의 밀착력을 확보하세요.
                       </p>
+                      
+                      <div className="mb-8 rounded-xl overflow-hidden">
+                        <img 
+                          src={step1Image} 
+                          alt="부착 부위를 깨끗이 세척하는 모습" 
+                          className="w-full h-64 object-cover"
+                          data-testid="img-step1"
+                        />
+                      </div>
+
                       <ul className="space-y-4">
                         <li className="flex items-start gap-3" data-testid="step1-clean">
                           <CheckCircle2 className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
@@ -122,6 +136,16 @@ export default function HowToUse() {
                       <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
                         보호 필름을 제거하고 원하는 부위에 정확하게 부착하세요.
                       </p>
+                      
+                      <div className="mb-8 rounded-xl overflow-hidden">
+                        <img 
+                          src={step2Image} 
+                          alt="패치를 어깨에 부착하는 모습" 
+                          className="w-full h-64 object-cover"
+                          data-testid="img-step2"
+                        />
+                      </div>
+
                       <ul className="space-y-4">
                         <li className="flex items-start gap-3" data-testid="step2-remove">
                           <CheckCircle2 className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
@@ -166,6 +190,16 @@ export default function HowToUse() {
                       <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
                         패치를 부착하면 3분 이내에 편안함을 느낄 수 있습니다.
                       </p>
+                      
+                      <div className="mb-8 rounded-xl overflow-hidden">
+                        <img 
+                          src={step3Image} 
+                          alt="패치를 부착하고 편안해하는 모습" 
+                          className="w-full h-64 object-cover"
+                          data-testid="img-step3"
+                        />
+                      </div>
+
                       <ul className="space-y-4">
                         <li className="flex items-start gap-3" data-testid="step3-feeling">
                           <CheckCircle2 className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
@@ -210,6 +244,16 @@ export default function HowToUse() {
                       <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
                         패치를 부드럽게 제거하고 피부를 깨끗하게 관리하세요.
                       </p>
+                      
+                      <div className="mb-8 rounded-xl overflow-hidden">
+                        <img 
+                          src={step4Image} 
+                          alt="패치를 부드럽게 제거하고 피부 관리하는 모습" 
+                          className="w-full h-64 object-cover"
+                          data-testid="img-step4"
+                        />
+                      </div>
+
                       <ul className="space-y-4">
                         <li className="flex items-start gap-3" data-testid="step4-gentle">
                           <CheckCircle2 className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
