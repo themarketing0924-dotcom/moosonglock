@@ -38,7 +38,7 @@ export default function StressFreedom() {
   };
 
   return (
-    <div className="min-h-screen flex flex-col">
+    <div className="min-h-screen flex flex-col pt-16">
       <Helmet>
         {/* 기본 SEO */}
         <html lang="ko" />
