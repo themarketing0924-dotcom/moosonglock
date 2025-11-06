@@ -1,10 +1,18 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
-import { Menu } from "lucide-react";
+import { Menu, ChevronDown } from "lucide-react";
 import { useState } from "react";
 
 export default function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [segmentMenuOpen, setSegmentMenuOpen] = useState(false);
+
+  const segmentPages = [
+    { path: "/office-fit", label: "오피스 피로형", subtitle: "Ultra Fit" },
+    { path: "/senior-power", label: "중장년 만성형", subtitle: "Ultra Power" },
+    { path: "/active-boost", label: "활동형 직업군", subtitle: "Ultra Boost" },
+    { path: "/stress-freedom", label: "스트레스형", subtitle: "Ultra Freedom" },
+  ];
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-sm border-b">
@@ -19,6 +27,37 @@ export default function Header() {
             <Link href="/" className="text-sm text-foreground hover-elevate px-3 py-2 rounded-md" data-testid="link-nav-home">
               제품소개
             </Link>
+            
+            <div 
+              className="relative"
+              onMouseEnter={() => setSegmentMenuOpen(true)}
+              onMouseLeave={() => setSegmentMenuOpen(false)}
+            >
+              <button 
+                className="text-sm text-foreground hover-elevate px-3 py-2 rounded-md flex items-center gap-1"
+                data-testid="button-nav-segments"
+              >
+                맞춤 솔루션
+                <ChevronDown className="h-3 w-3" />
+              </button>
+              
+              {segmentMenuOpen && (
+                <div className="absolute top-full left-0 mt-2 w-56 bg-background border rounded-lg shadow-lg overflow-hidden z-50">
+                  {segmentPages.map((page) => (
+                    <Link
+                      key={page.path}
+                      href={page.path}
+                      className="block px-4 py-3 hover-elevate border-b last:border-b-0"
+                      data-testid={`link-segment-${page.path.slice(1)}`}
+                    >
+                      <div className="font-semibold text-sm text-foreground">{page.label}</div>
+                      <div className="text-xs text-muted-foreground">{page.subtitle}</div>
+                    </Link>
+                  ))}
+                </div>
+              )}
+            </div>
+
             <Link href="/quiz" className="text-sm text-foreground hover-elevate px-3 py-2 rounded-md" data-testid="link-nav-quiz">
               통증진단
             </Link>
@@ -52,6 +91,24 @@ export default function Header() {
               <Link href="/" className="px-4 py-2 text-sm hover-elevate rounded-md" data-testid="link-mobile-home">
                 제품소개
               </Link>
+              
+              <div className="px-4 py-2">
+                <div className="text-xs font-semibold text-muted-foreground uppercase mb-2">맞춤 솔루션</div>
+                <div className="flex flex-col gap-1 ml-2">
+                  {segmentPages.map((page) => (
+                    <Link
+                      key={page.path}
+                      href={page.path}
+                      className="px-3 py-2 text-sm hover-elevate rounded-md"
+                      data-testid={`link-mobile-${page.path.slice(1)}`}
+                    >
+                      <div className="font-semibold">{page.label}</div>
+                      <div className="text-xs text-muted-foreground">{page.subtitle}</div>
+                    </Link>
+                  ))}
+                </div>
+              </div>
+
               <Link href="/quiz" className="px-4 py-2 text-sm hover-elevate rounded-md" data-testid="link-mobile-quiz">
                 통증진단
               </Link>

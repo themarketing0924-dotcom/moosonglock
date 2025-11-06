@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8">
+<title>3분 휴식으로 집중력 회복 | Ultra Fit/Power</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="모니터 앞 뭉침, 3분이면 충분합니다. Ultra Fit/Power로 어깨·목 이완과 집중력 회복 루틴을 시작하세요. 14일 환불 보장.">
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:#0f172a;margin:0}
+.hero{padding:64px 20px;background:linear-gradient(180deg,#eef7ff,#ffffff)}
+.container{max-width:980px;margin:0 auto}
+.btn{background:#16a34a;color:#fff;padding:14px 22px;border-radius:12px;text-decoration:none;display:inline-block}
+.grid{display:grid;gap:20px}
+@media(min-width:900px){.grid-2{grid-template-columns:1fr 1fr}}
+.card{padding:20px;border:1px solid #e5e7eb;border-radius:16px;background:#fff}
+.badge{display:inline-block;background:#dcfce7;color:#065f46;padding:6px 10px;border-radius:999px;font-size:12px;margin-right:6px}
+.footer{padding:40px 20px;background:#f8fafc;color:#475569;font-size:13px}
+</style>
+</head>
+<body>
+<section class="hero">
+  <div class="container">
+    <h1 style="font-size:40px;line-height:1.1;margin:0 0 10px">3분 휴식으로 <br>집중력 회복</h1>
+    <p style="font-size:18px;max-width:700px">붙이는 순간, 어깨·목이 가벼워집니다. Ultra Fit/Power로 회의 전 3분 루틴 완성.</p>
+    <a class="btn" href="#buy">회의 전 3분 루틴 시작하기</a>
+    <div style="margin-top:10px"><span class="badge">10% 할인</span><span class="badge">무료배송</span><span class="badge">14일 환불</span></div>
+  </div>
+</section>
+
+<section class="container" style="padding:40px 20px">
+  <div class="grid grid-2">
+    <div class="card">
+      <h2>왜 어깨·목이 풀리면 집중이 살아날까요?</h2>
+      <p>장시간 고정자세는 국소 순환을 막아 통증과 두통을 유발합니다. Ultra Fit/Power는 미세 열·에너지 자극으로 목·어깨 주변 순환을 깨워 3분 내 이완감을 돕습니다.</p>
+    </div>
+    <div class="card">
+      <h3>Ultra Fit · Ultra Power 핵심</h3>
+      <ul>
+        <li>인체공학 패치 + 메타에너지 코어</li>
+        <li>국소 순환 자극 → 빠른 이완 체감</li>
+        <li>업무 전 3분 루틴으로 몰입도 ↑</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="buy" class="container" style="padding:20px">
+  <div class="card">
+    <h2>런칭 혜택</h2>
+    <ul>
+      <li>전 제품 10% 할인 + 무료배송</li>
+      <li>첫 구매 파우치 증정</li>
+      <li>14일 체감 없으면 100% 환불</li>
+    </ul>
+    <a class="btn" href="#">지금 구매하기</a>
+    <p style="font-size:12px;color:#64748b;margin-top:10px">본 제품은 비약물·비침습 패치이며 개인에 따라 체감은 다를 수 있습니다.</p>
+  </div>
+</section>
+
+<footer class="footer"><div class="container">© Moosong LTC · ISO 시스템 인증 · 비약물 패치</div></footer>
+</body></html>

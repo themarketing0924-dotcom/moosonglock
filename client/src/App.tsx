@@ -8,6 +8,10 @@ import Quiz from "@/pages/Quiz";
 import SampleRequest from "@/pages/SampleRequest";
 import Admin from "@/pages/Admin";
 import LandingTest from "@/pages/LandingTest";
+import OfficeFit from "@/pages/OfficeFit";
+import SeniorPower from "@/pages/SeniorPower";
+import ActiveBoost from "@/pages/ActiveBoost";
+import StressFreedom from "@/pages/StressFreedom";
 import NotFound from "@/pages/not-found";
 
 function Router() {
@@ -18,6 +22,10 @@ function Router() {
       <Route path="/sample" component={SampleRequest} />
       <Route path="/admin" component={Admin} />
       <Route path="/landing-test" component={LandingTest} />
+      <Route path="/office-fit" component={OfficeFit} />
+      <Route path="/senior-power" component={SeniorPower} />
+      <Route path="/active-boost" component={ActiveBoost} />
+      <Route path="/stress-freedom" component={StressFreedom} />
       <Route component={NotFound} />
     </Switch>
   );
