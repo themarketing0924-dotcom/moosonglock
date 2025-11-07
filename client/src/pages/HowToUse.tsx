@@ -217,8 +217,112 @@ export default function HowToUse() {
           </div>
         </section>
 
+        {/* 제품별 패치 사이즈 */}
+        <section className="py-16 bg-background border-t">
+          <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="text-center mb-12">
+              <h2 className="text-4xl font-bold text-foreground mb-4" data-testid="heading-patch-sizes">제품별 패치 사이즈</h2>
+              <p className="text-lg text-muted-foreground">증상과 부위에 맞는 크기를 선택하세요</p>
+            </div>
+
+            <div className="grid md:grid-cols-2 gap-6">
+              <Card className="hover-elevate" data-testid="size-ultra-fit">
+                <CardContent className="p-8">
+                  <div className="flex items-center justify-between mb-6">
+                    <div>
+                      <h3 className="text-xl font-bold text-foreground mb-1">Ultra Fit</h3>
+                      <p className="text-sm text-muted-foreground">목·어깨 전용 (12매입)</p>
+                    </div>
+                    <div className="flex items-center justify-center w-20 h-14 bg-primary/10 rounded-2xl border-2 border-primary/30">
+                      <div className="text-center">
+                        <div className="text-xs font-semibold text-primary">59×42</div>
+                        <div className="text-xs text-muted-foreground">mm</div>
+                      </div>
+                    </div>
+                  </div>
+                  <div className="flex items-center gap-4">
+                    <div className="w-24 h-16 bg-gradient-to-br from-amber-100 to-amber-50 rounded-2xl border-2 border-amber-200 shadow-sm flex items-center justify-center">
+                      <span className="text-xs text-muted-foreground">둥근 사각형</span>
+                    </div>
+                    <p className="text-sm text-muted-foreground flex-1">넓은 면적 커버, 목·어깨 부위에 최적화</p>
+                  </div>
+                </CardContent>
+              </Card>
+
+              <Card className="hover-elevate" data-testid="size-ultra-power">
+                <CardContent className="p-8">
+                  <div className="flex items-center justify-between mb-6">
+                    <div>
+                      <h3 className="text-xl font-bold text-foreground mb-1">Ultra Power</h3>
+                      <p className="text-sm text-muted-foreground">허리·무릎 전용 (10매입)</p>
+                    </div>
+                    <div className="flex items-center justify-center w-20 h-14 bg-primary/10 rounded-2xl border-2 border-primary/30">
+                      <div className="text-center">
+                        <div className="text-xs font-semibold text-primary">85×50</div>
+                        <div className="text-xs text-muted-foreground">mm</div>
+                      </div>
+                    </div>
+                  </div>
+                  <div className="flex items-center gap-4">
+                    <div className="w-28 h-20 bg-gradient-to-br from-amber-100 to-amber-50 rounded-2xl border-2 border-amber-200 shadow-sm flex items-center justify-center">
+                      <span className="text-xs text-muted-foreground">큰 사각형</span>
+                    </div>
+                    <p className="text-sm text-muted-foreground flex-1">가장 넓은 면적, 허리·무릎 등 큰 관절에 최적</p>
+                  </div>
+                </CardContent>
+              </Card>
+
+              <Card className="hover-elevate" data-testid="size-ultra-boost">
+                <CardContent className="p-8">
+                  <div className="flex items-center justify-between mb-6">
+                    <div>
+                      <h3 className="text-xl font-bold text-foreground mb-1">Ultra Boost</h3>
+                      <p className="text-sm text-muted-foreground">근육 피로 전용 (12매입)</p>
+                    </div>
+                    <div className="flex items-center justify-center w-20 h-14 bg-primary/10 rounded-2xl border-2 border-primary/30">
+                      <div className="text-center">
+                        <div className="text-xs font-semibold text-primary">72×38</div>
+                        <div className="text-xs text-muted-foreground">mm</div>
+                      </div>
+                    </div>
+                  </div>
+                  <div className="flex items-center gap-4">
+                    <div className="w-24 h-14 bg-gradient-to-br from-amber-100 to-amber-50 rounded-2xl border-2 border-amber-200 shadow-sm flex items-center justify-center">
+                      <span className="text-xs text-muted-foreground">긴 타원형</span>
+                    </div>
+                    <p className="text-sm text-muted-foreground flex-1">근육 라인 따라 부착, 활동직 근육통에 적합</p>
+                  </div>
+                </CardContent>
+              </Card>
+
+              <Card className="hover-elevate" data-testid="size-ultra-freedom">
+                <CardContent className="p-8">
+                  <div className="flex items-center justify-between mb-6">
+                    <div>
+                      <h3 className="text-xl font-bold text-foreground mb-1">Ultra Freedom</h3>
+                      <p className="text-sm text-muted-foreground">두통·스트레스 전용 (36매입)</p>
+                    </div>
+                    <div className="flex items-center justify-center w-20 h-14 bg-primary/10 rounded-2xl border-2 border-primary/30">
+                      <div className="text-center">
+                        <div className="text-xs font-semibold text-primary">Ø 28</div>
+                        <div className="text-xs text-muted-foreground">mm</div>
+                      </div>
+                    </div>
+                  </div>
+                  <div className="flex items-center gap-4">
+                    <div className="w-14 h-14 bg-gradient-to-br from-amber-100 to-amber-50 rounded-full border-2 border-amber-200 shadow-sm flex items-center justify-center">
+                      <span className="text-xs text-muted-foreground">원형</span>
+                    </div>
+                    <p className="text-sm text-muted-foreground flex-1">소형 원형, 관자놀이 등 좁은 부위 집중 케어</p>
+                  </div>
+                </CardContent>
+              </Card>
+            </div>
+          </div>
+        </section>
+
         {/* 추천 부착 위치 */}
-        <section className="py-16 bg-background">
+        <section className="py-16 bg-muted/30">
           <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-12">
               <h2 className="text-4xl font-bold text-foreground mb-4" data-testid="heading-positions">추천 부착 위치</h2>
