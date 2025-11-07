@@ -1,6 +1,22 @@
-import { users, sampleRequests, type User, type InsertUser, type SampleRequest, type InsertSampleRequest } from "@shared/schema";
+import { 
+  users, 
+  sampleRequests, 
+  affiliates,
+  referralClicks,
+  referralConversions,
+  type User, 
+  type InsertUser, 
+  type SampleRequest, 
+  type InsertSampleRequest,
+  type Affiliate,
+  type InsertAffiliate,
+  type ReferralClick,
+  type InsertReferralClick,
+  type ReferralConversion,
+  type InsertReferralConversion
+} from "@shared/schema";
 import { db } from "./db";
-import { eq, desc } from "drizzle-orm";
+import { eq, desc, and, count, sum, sql } from "drizzle-orm";
 
 export interface IStorage {
   getUser(id: string): Promise<User | undefined>;
@@ -10,6 +26,27 @@ export interface IStorage {
   createSampleRequest(request: InsertSampleRequest): Promise<SampleRequest>;
   getAllSampleRequests(): Promise<SampleRequest[]>;
   getSampleRequest(id: string): Promise<SampleRequest | undefined>;
+  updateSampleRequestWithReferral(id: string, referralCode: string): Promise<void>;
+  
+  createAffiliate(affiliate: InsertAffiliate): Promise<Affiliate>;
+  getAffiliateByUserId(userId: string): Promise<Affiliate | undefined>;
+  getAffiliateByReferralCode(referralCode: string): Promise<Affiliate | undefined>;
+  getAffiliate(id: string): Promise<Affiliate | undefined>;
+  getAllAffiliates(): Promise<Affiliate[]>;
+  
+  createReferralClick(click: InsertReferralClick): Promise<ReferralClick>;
+  getReferralClicksByAffiliate(affiliateId: string): Promise<ReferralClick[]>;
+  
+  createReferralConversion(conversion: InsertReferralConversion): Promise<ReferralConversion>;
+  getReferralConversionsByAffiliate(affiliateId: string): Promise<ReferralConversion[]>;
+  updateConversionStatus(id: string, status: string, paidAt?: Date): Promise<void>;
+  
+  getAffiliateStats(affiliateId: string): Promise<{
+    totalClicks: number;
+    totalConversions: number;
+    pendingCommission: string;
+    paidCommission: string;
+  }>;
 }
 
 export class DatabaseStorage implements IStorage {
@@ -53,6 +90,132 @@ export class DatabaseStorage implements IStorage {
       .from(sampleRequests)
       .where(eq(sampleRequests.id, id));
     return request || undefined;
+  }
+
+  async updateSampleRequestWithReferral(id: string, referralCode: string): Promise<void> {
+    // Store referral code in existing painArea field for now (can be refactored later)
+    await db
+      .update(sampleRequests)
+      .set({ painArea: `REFERRAL:${referralCode}` })
+      .where(eq(sampleRequests.id, id));
+  }
+
+  async createAffiliate(insertAffiliate: InsertAffiliate): Promise<Affiliate> {
+    const [affiliate] = await db
+      .insert(affiliates)
+      .values(insertAffiliate)
+      .returning();
+    return affiliate;
+  }
+
+  async getAffiliateByUserId(userId: string): Promise<Affiliate | undefined> {
+    const [affiliate] = await db
+      .select()
+      .from(affiliates)
+      .where(eq(affiliates.userId, userId));
+    return affiliate || undefined;
+  }
+
+  async getAffiliateByReferralCode(referralCode: string): Promise<Affiliate | undefined> {
+    const [affiliate] = await db
+      .select()
+      .from(affiliates)
+      .where(eq(affiliates.referralCode, referralCode));
+    return affiliate || undefined;
+  }
+
+  async getAffiliate(id: string): Promise<Affiliate | undefined> {
+    const [affiliate] = await db
+      .select()
+      .from(affiliates)
+      .where(eq(affiliates.id, id));
+    return affiliate || undefined;
+  }
+
+  async getAllAffiliates(): Promise<Affiliate[]> {
+    return await db
+      .select()
+      .from(affiliates)
+      .orderBy(desc(affiliates.createdAt));
+  }
+
+  async createReferralClick(insertClick: InsertReferralClick): Promise<ReferralClick> {
+    const [click] = await db
+      .insert(referralClicks)
+      .values(insertClick)
+      .returning();
+    return click;
+  }
+
+  async getReferralClicksByAffiliate(affiliateId: string): Promise<ReferralClick[]> {
+    return await db
+      .select()
+      .from(referralClicks)
+      .where(eq(referralClicks.affiliateId, affiliateId))
+      .orderBy(desc(referralClicks.clickedAt));
+  }
+
+  async createReferralConversion(insertConversion: InsertReferralConversion): Promise<ReferralConversion> {
+    const [conversion] = await db
+      .insert(referralConversions)
+      .values(insertConversion)
+      .returning();
+    return conversion;
+  }
+
+  async getReferralConversionsByAffiliate(affiliateId: string): Promise<ReferralConversion[]> {
+    return await db
+      .select()
+      .from(referralConversions)
+      .where(eq(referralConversions.affiliateId, affiliateId))
+      .orderBy(desc(referralConversions.convertedAt));
+  }
+
+  async updateConversionStatus(id: string, status: string, paidAt?: Date): Promise<void> {
+    await db
+      .update(referralConversions)
+      .set({ status, paidAt })
+      .where(eq(referralConversions.id, id));
+  }
+
+  async getAffiliateStats(affiliateId: string): Promise<{
+    totalClicks: number;
+    totalConversions: number;
+    pendingCommission: string;
+    paidCommission: string;
+  }> {
+    const clicks = await db
+      .select({ count: count() })
+      .from(referralClicks)
+      .where(eq(referralClicks.affiliateId, affiliateId));
+
+    const conversions = await db
+      .select({ count: count() })
+      .from(referralConversions)
+      .where(eq(referralConversions.affiliateId, affiliateId));
+
+    const pendingCommissionResult = await db
+      .select({ total: sum(referralConversions.commissionAmount) })
+      .from(referralConversions)
+      .where(and(
+        eq(referralConversions.affiliateId, affiliateId),
+        eq(referralConversions.status, 'pending')
+      ));
+
+    const paidCommissionResult = await db
+      .select({ total: sum(referralConversions.commissionAmount) })
+      .from(referralConversions)
+      .where(and(
+        eq(referralConversions.affiliateId, affiliateId),
+        eq(referralConversions.status, 'paid')
+      ));
+
+    return {
+      totalClicks: clicks[0]?.count || 0,
+      totalConversions: conversions[0]?.count || 0,
+      pendingCommission: pendingCommissionResult[0]?.total || '0',
+      paidCommission: paidCommissionResult[0]?.total || '0',
+    };
   }
 }
 

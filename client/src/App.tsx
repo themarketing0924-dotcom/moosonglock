@@ -3,6 +3,7 @@ import { queryClient } from "./lib/queryClient";
 import { QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
+import { AuthProvider } from "@/contexts/AuthContext";
 import Home from "@/pages/Home";
 import Quiz from "@/pages/Quiz";
 import SampleRequest from "@/pages/SampleRequest";
@@ -13,6 +14,8 @@ import SeniorPower from "@/pages/SeniorPower";
 import ActiveBoost from "@/pages/ActiveBoost";
 import StressFreedom from "@/pages/StressFreedom";
 import HowToUse from "@/pages/HowToUse";
+import Auth from "@/pages/Auth";
+import AffiliateDashboard from "@/pages/AffiliateDashboard";
 import NotFound from "@/pages/not-found";
 
 function Router() {
@@ -28,6 +31,8 @@ function Router() {
       <Route path="/active-boost" component={ActiveBoost} />
       <Route path="/stress-freedom" component={StressFreedom} />
       <Route path="/how-to-use" component={HowToUse} />
+      <Route path="/auth" component={Auth} />
+      <Route path="/affiliate" component={AffiliateDashboard} />
       <Route component={NotFound} />
     </Switch>
   );
@@ -36,10 +41,12 @@ function Router() {
 function App() {
   return (
     <QueryClientProvider client={queryClient}>
-      <TooltipProvider>
-        <Toaster />
-        <Router />
-      </TooltipProvider>
+      <AuthProvider>
+        <TooltipProvider>
+          <Toaster />
+          <Router />
+        </TooltipProvider>
+      </AuthProvider>
     </QueryClientProvider>
   );
 }

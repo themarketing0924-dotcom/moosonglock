@@ -73,6 +73,11 @@ export default function Header() {
           </nav>
 
           <div className="flex items-center gap-4">
+            <Link href="/affiliate" className="hidden md:block">
+              <Button variant="outline" size="sm" data-testid="button-nav-affiliate">
+                어필리에이트
+              </Button>
+            </Link>
             <Button asChild size="default" className="hidden sm:flex" data-testid="button-sample-cta">
               <Link href="/sample">무료 샘플 신청</Link>
             </Button>
@@ -123,6 +128,9 @@ export default function Header() {
               </Link>
               <Link href="/landing-test" className="px-4 py-2 text-sm text-primary hover-elevate rounded-md border border-primary/20 bg-primary/5" data-testid="link-mobile-test">
                 테스트 페이지
+              </Link>
+              <Link href="/affiliate" className="px-4 py-2 text-sm hover-elevate rounded-md" data-testid="link-mobile-affiliate">
+                어필리에이트
               </Link>
             </nav>
           </div>
