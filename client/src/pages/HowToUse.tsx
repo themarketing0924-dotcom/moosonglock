@@ -343,70 +343,126 @@ export default function HowToUse() {
                 </Card>
               </div>
 
-              <div className="space-y-4">
-                <Card className="hover-elevate" data-testid="position-neck">
-                  <CardContent className="p-6">
-                    <div className="flex items-start gap-4">
-                      <MapPin className="h-5 w-5 text-primary flex-shrink-0 mt-1" />
+              <div className="space-y-3">
+                <Card className="hover-elevate" data-testid="position-neck-back">
+                  <CardContent className="p-5">
+                    <div className="flex items-start gap-3">
+                      <div className="w-8 h-8 rounded-full bg-primary/20 flex items-center justify-center flex-shrink-0">
+                        <span className="text-sm font-bold text-primary">1</span>
+                      </div>
                       <div>
-                        <h3 className="text-lg font-bold text-foreground mb-1">목 뒤 / 어깨</h3>
-                        <p className="text-sm text-muted-foreground">목 결림, 어깨 통증, 긴장성 두통에 효과적</p>
+                        <h3 className="text-base font-bold text-foreground mb-1">목 뒤 (경추부)</h3>
+                        <p className="text-xs text-muted-foreground">거북목, 목 결림, 뒷목 당김, 긴장성 두통</p>
+                      </div>
+                    </div>
+                  </CardContent>
+                </Card>
+
+                <Card className="hover-elevate" data-testid="position-shoulder">
+                  <CardContent className="p-5">
+                    <div className="flex items-start gap-3">
+                      <div className="w-8 h-8 rounded-full bg-primary/20 flex items-center justify-center flex-shrink-0">
+                        <span className="text-sm font-bold text-primary">2</span>
+                      </div>
+                      <div>
+                        <h3 className="text-base font-bold text-foreground mb-1">어깨 (견갑부)</h3>
+                        <p className="text-xs text-muted-foreground">오십견, 회전근개 통증, 승모근 뭉침</p>
                       </div>
                     </div>
                   </CardContent>
                 </Card>
 
                 <Card className="hover-elevate" data-testid="position-lower-back">
-                  <CardContent className="p-6">
-                    <div className="flex items-start gap-4">
-                      <MapPin className="h-5 w-5 text-primary flex-shrink-0 mt-1" />
+                  <CardContent className="p-5">
+                    <div className="flex items-start gap-3">
+                      <div className="w-8 h-8 rounded-full bg-primary/20 flex items-center justify-center flex-shrink-0">
+                        <span className="text-sm font-bold text-primary">3</span>
+                      </div>
                       <div>
-                        <h3 className="text-lg font-bold text-foreground mb-1">허리</h3>
-                        <p className="text-sm text-muted-foreground">요통, 허리 디스크, 장시간 앉아있을 때</p>
+                        <h3 className="text-base font-bold text-foreground mb-1">허리 (요추부)</h3>
+                        <p className="text-xs text-muted-foreground">요통, 허리 디스크, 만성 요통, 좌골신경통</p>
                       </div>
                     </div>
                   </CardContent>
                 </Card>
 
                 <Card className="hover-elevate" data-testid="position-knee">
-                  <CardContent className="p-6">
-                    <div className="flex items-start gap-4">
-                      <MapPin className="h-5 w-5 text-primary flex-shrink-0 mt-1" />
+                  <CardContent className="p-5">
+                    <div className="flex items-start gap-3">
+                      <div className="w-8 h-8 rounded-full bg-primary/20 flex items-center justify-center flex-shrink-0">
+                        <span className="text-sm font-bold text-primary">4</span>
+                      </div>
                       <div>
-                        <h3 className="text-lg font-bold text-foreground mb-1">무릎 / 관절</h3>
-                        <p className="text-sm text-muted-foreground">무릎 통증, 관절염, 활동 후 피로</p>
+                        <h3 className="text-base font-bold text-foreground mb-1">무릎 (슬관절)</h3>
+                        <p className="text-xs text-muted-foreground">퇴행성 관절염, 슬개골 통증, 무릎 붓기</p>
                       </div>
                     </div>
                   </CardContent>
                 </Card>
 
                 <Card className="hover-elevate" data-testid="position-temple">
-                  <CardContent className="p-6">
-                    <div className="flex items-start gap-4">
-                      <MapPin className="h-5 w-5 text-primary flex-shrink-0 mt-1" />
+                  <CardContent className="p-5">
+                    <div className="flex items-start gap-3">
+                      <div className="w-8 h-8 rounded-full bg-primary/20 flex items-center justify-center flex-shrink-0">
+                        <span className="text-sm font-bold text-primary">5</span>
+                      </div>
                       <div>
-                        <h3 className="text-lg font-bold text-foreground mb-1">관자놀이</h3>
-                        <p className="text-sm text-muted-foreground">두통, 편두통, 스트레스성 긴장</p>
+                        <h3 className="text-base font-bold text-foreground mb-1">관자놀이 (측두부)</h3>
+                        <p className="text-xs text-muted-foreground">편두통, 긴장성 두통, 스트레스성 통증</p>
                       </div>
                     </div>
                   </CardContent>
                 </Card>
 
-                <Card className="hover-elevate" data-testid="position-ankle">
-                  <CardContent className="p-6">
-                    <div className="flex items-start gap-4">
-                      <MapPin className="h-5 w-5 text-primary flex-shrink-0 mt-1" />
+                <Card className="hover-elevate" data-testid="position-wrist-ankle">
+                  <CardContent className="p-5">
+                    <div className="flex items-start gap-3">
+                      <div className="w-8 h-8 rounded-full bg-primary/20 flex items-center justify-center flex-shrink-0">
+                        <span className="text-sm font-bold text-primary">6</span>
+                      </div>
                       <div>
-                        <h3 className="text-lg font-bold text-foreground mb-1">발목 / 손목</h3>
-                        <p className="text-sm text-muted-foreground">염좌, 관절 통증, 부종</p>
+                        <h3 className="text-base font-bold text-foreground mb-1">손목 / 발목</h3>
+                        <p className="text-xs text-muted-foreground">손목터널증후군, 염좌, 관절 통증, 부종</p>
                       </div>
                     </div>
                   </CardContent>
                 </Card>
 
-                <div className="mt-6 p-4 bg-primary/10 rounded-lg border-2 border-primary/20">
-                  <p className="text-sm text-foreground leading-relaxed">
-                    <strong className="text-primary">참고:</strong> 패치는 표시된 부위 외에도 필요시 모든 신체 부위에 사용할 수 있습니다. 통증이나 불편함이 가장 심한 부위 중심에 부착하면 더욱 효과적입니다.
+                <Card className="hover-elevate" data-testid="position-elbow">
+                  <CardContent className="p-5">
+                    <div className="flex items-start gap-3">
+                      <div className="w-8 h-8 rounded-full bg-primary/20 flex items-center justify-center flex-shrink-0">
+                        <span className="text-sm font-bold text-primary">7</span>
+                      </div>
+                      <div>
+                        <h3 className="text-base font-bold text-foreground mb-1">팔꿈치</h3>
+                        <p className="text-xs text-muted-foreground">테니스 엘보, 골프 엘보, 관절 통증</p>
+                      </div>
+                    </div>
+                  </CardContent>
+                </Card>
+
+                <Card className="hover-elevate" data-testid="position-calf">
+                  <CardContent className="p-5">
+                    <div className="flex items-start gap-3">
+                      <div className="w-8 h-8 rounded-full bg-primary/20 flex items-center justify-center flex-shrink-0">
+                        <span className="text-sm font-bold text-primary">8</span>
+                      </div>
+                      <div>
+                        <h3 className="text-base font-bold text-foreground mb-1">종아리 / 발바닥</h3>
+                        <p className="text-xs text-muted-foreground">종아리 경련, 근육 피로, 족저근막염</p>
+                      </div>
+                    </div>
+                  </CardContent>
+                </Card>
+
+                <div className="mt-4 p-4 bg-primary/10 rounded-lg border-2 border-primary/20">
+                  <div className="flex items-start gap-2 mb-2">
+                    <Info className="h-4 w-4 text-primary flex-shrink-0 mt-0.5" />
+                    <p className="text-xs font-semibold text-foreground">혈자리 & 통증 부위 부착 가이드</p>
+                  </div>
+                  <p className="text-xs text-muted-foreground leading-relaxed ml-6">
+                    패치는 아픈 부위의 중심점에 부착하거나, 주요 혈자리(경혈)에 부착하면 더욱 효과적입니다. 통증이 가장 심한 곳을 찾아 그 중심에 부착하세요. 패치는 표시된 부위 외에도 필요시 모든 신체 부위에 사용 가능합니다.
                   </p>
                 </div>
               </div>
