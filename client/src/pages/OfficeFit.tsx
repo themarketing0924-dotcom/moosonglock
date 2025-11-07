@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
 import { CheckCircle2, Clock, Shield, Zap, Users, Award, ArrowRight, TrendingUp, Sparkles, Truck, BadgePercent, Package, BarChart3, Trophy } from "lucide-react";
 import officeHero from "@assets/generated_images/Office_worker_neck_patch_88256d4e.png";
-import ultraFitPackage from "@assets/IMG_0093_1762412907714.jpeg";
+import ultraFitPackage from "@assets/IMG_0093_1762488215089.jpeg";
 
 export default function OfficeFit() {
   const pageUrl = `${window.location.origin}/office-fit`;

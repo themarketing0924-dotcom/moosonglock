@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
 import { CheckCircle2, Zap, Shield, Activity, Users, Award, ArrowRight, TrendingUp, Sparkles, Truck, Gift, Package, BarChart3, Trophy } from "lucide-react";
 import activeHero from "@assets/generated_images/Active_worker_muscle_patch_bf8f4640.png";
-import ultraBoostPackage from "@assets/IMG_0095_1762412907714.jpeg";
+import ultraBoostPackage from "@assets/IMG_0095_1762488215089.jpeg";
 
 export default function ActiveBoost() {
   const pageUrl = `${window.location.origin}/active-boost`;

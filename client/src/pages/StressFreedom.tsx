@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
 import { CheckCircle2, Brain, Shield, Moon, Users, Award, ArrowRight, TrendingUp, Sparkles, Truck, FileText, Package, BarChart3, Trophy } from "lucide-react";
 import stressHero from "@assets/generated_images/Stress_relief_temple_patch_b2556f69.png";
-import ultraFreedomPackage from "@assets/IMG_0094_1762412907714.jpeg";
+import ultraFreedomPackage from "@assets/IMG_0094_1762488215089.jpeg";
 
 export default function StressFreedom() {
   const pageUrl = `${window.location.origin}/stress-freedom`;

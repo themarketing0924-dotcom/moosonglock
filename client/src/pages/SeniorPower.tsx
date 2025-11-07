@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
 import { CheckCircle2, Heart, Shield, Thermometer, Users, Award, ArrowRight, TrendingUp, Sparkles, Truck, Gift, Package, BarChart3, Trophy, Clock } from "lucide-react";
 import seniorHero from "@assets/generated_images/Senior_park_bench_knee_6cd8a05d.png";
-import ultraPowerPackage from "@assets/IMG_0096_1762412907714.jpeg";
+import ultraPowerPackage from "@assets/IMG_0096_1762488215089.jpeg";
 
 export default function SeniorPower() {
   const pageUrl = `${window.location.origin}/senior-power`;
