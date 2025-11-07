@@ -4,11 +4,12 @@ import Footer from "@/components/Footer";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
-import { Droplets, Hand, Clock, Sparkles, CheckCircle2, AlertCircle, ArrowRight } from "lucide-react";
+import { Droplets, Hand, Clock, Sparkles, CheckCircle2, AlertCircle, ArrowRight, AlertTriangle, Info, MapPin, Shield, Baby, Calendar } from "lucide-react";
 import step1Image from "@assets/generated_images/Preparing_skin_area_cleaning_96a20cca.png";
 import step2Image from "@assets/generated_images/Applying_patch_to_shoulder_f67ad91d.png";
 import step3Image from "@assets/generated_images/Comfortable_wearing_experience_relaxed_095b705f.png";
 import step4Image from "@assets/generated_images/Gentle_patch_removal_skincare_fb2bf8ba.png";
+import bodyDiagram from "@assets/generated_images/Body_diagram_patch_positions_eb3e1f0c.png";
 
 export default function HowToUse() {
   const pageUrl = `${window.location.origin}/how-to-use`;
@@ -42,311 +43,484 @@ export default function HowToUse() {
         <Header />
         
         {/* Hero Section */}
-        <section className="relative pt-48 pb-32 bg-gradient-to-br from-primary/5 via-background to-background overflow-hidden">
+        <section className="relative pt-32 pb-16 bg-gradient-to-br from-primary/5 via-background to-background overflow-hidden">
           <div className="absolute inset-0 bg-grid-pattern opacity-5"></div>
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
             <div className="text-center max-w-4xl mx-auto">
               <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-semibold mb-6">
-                <Sparkles className="h-4 w-4" />
-                올바른 사용법
+                <Info className="h-4 w-4" />
+                패치 사용 설명서
               </span>
               <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold text-foreground mb-8 leading-tight">
-                빠르고 간편한<br />
-                <span className="text-primary">4단계 사용법</span>
+                울트라무송 3분패치<br />
+                <span className="text-primary">사용 안내</span>
               </h1>
-              <p className="text-xl sm:text-2xl text-muted-foreground leading-relaxed mb-12">
-                올바른 부착으로 3분 안에 효과를 경험하세요.<br />
-                8-10시간 편안한 착용이 가능합니다.
+              <p className="text-xl sm:text-2xl text-muted-foreground leading-relaxed">
+                안전하고 효과적인 사용을 위한 가이드
               </p>
             </div>
           </div>
         </section>
 
-        {/* Step-by-Step Guide */}
-        <section className="py-24 bg-background">
+        {/* 주의사항/경고 섹션 */}
+        <section className="py-16 bg-destructive/10 border-y-4 border-destructive/30">
           <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="space-y-12">
-              {/* Step 1 */}
-              <Card className="border-2 border-primary/30 overflow-hidden hover-elevate transition-all duration-300" data-testid="step-prepare">
-                <CardContent className="p-0">
-                  <div className="grid md:grid-cols-12 gap-0">
-                    <div className="md:col-span-3 bg-gradient-to-br from-primary to-primary/80 p-10 flex flex-col items-center justify-center text-center">
-                      <div className="w-20 h-20 rounded-full bg-white/20 flex items-center justify-center mb-4">
-                        <Droplets className="h-10 w-10 text-white" />
-                      </div>
-                      <div className="text-6xl font-bold text-white mb-2">01</div>
-                      <p className="text-white/90 text-sm font-semibold uppercase tracking-wide">Step</p>
-                    </div>
-                    <div className="md:col-span-9 p-10">
-                      <h3 className="text-3xl font-bold text-foreground mb-4">부착 부위 준비</h3>
-                      <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
-                        패치를 부착할 부위를 깨끗하게 준비하여 최적의 밀착력을 확보하세요.
-                      </p>
-                      
-                      <div className="mb-8 rounded-xl overflow-hidden">
-                        <img 
-                          src={step1Image} 
-                          alt="부착 부위를 깨끗이 세척하는 모습" 
-                          className="w-full h-64 object-cover"
-                          data-testid="img-step1"
-                        />
-                      </div>
+            <div className="flex items-start gap-4 mb-8">
+              <div className="flex-shrink-0">
+                <div className="w-16 h-16 rounded-full bg-destructive/20 flex items-center justify-center">
+                  <AlertTriangle className="h-8 w-8 text-destructive" />
+                </div>
+              </div>
+              <div>
+                <h2 className="text-3xl font-bold text-destructive mb-2" data-testid="heading-warnings">주의 / 경고</h2>
+                <p className="text-base text-destructive/80 font-medium">사용 전 반드시 확인하세요</p>
+              </div>
+            </div>
 
-                      <ul className="space-y-4">
-                        <li className="flex items-start gap-3" data-testid="step1-clean">
-                          <CheckCircle2 className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
-                          <div>
-                            <p className="font-semibold text-foreground">부위를 깨끗이 세척</p>
-                            <p className="text-sm text-muted-foreground">물과 비누로 부착 부위를 깨끗이 씻어주세요.</p>
-                          </div>
-                        </li>
-                        <li className="flex items-start gap-3" data-testid="step1-dry">
-                          <CheckCircle2 className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
-                          <div>
-                            <p className="font-semibold text-foreground">물기를 완전히 제거</p>
-                            <p className="text-sm text-muted-foreground">깨끗한 수건으로 물기를 완전히 닦아주세요.</p>
-                          </div>
-                        </li>
-                        <li className="flex items-start gap-3" data-testid="step1-check">
-                          <AlertCircle className="h-6 w-6 text-amber-500 flex-shrink-0 mt-1" />
-                          <div>
-                            <p className="font-semibold text-foreground">로션/크림 확인</p>
-                            <p className="text-sm text-muted-foreground">피부에 로션이나 크림이 남아있지 않도록 확인하세요.</p>
-                          </div>
-                        </li>
-                      </ul>
+            <Card className="border-2 border-destructive/30 bg-card">
+              <CardContent className="p-8">
+                <div className="space-y-6">
+                  <div className="flex items-start gap-3" data-testid="warning-skin">
+                    <AlertCircle className="h-5 w-5 text-destructive flex-shrink-0 mt-1" />
+                    <p className="text-foreground leading-relaxed">
+                      울트라무송 패치는 <strong>건조하고, 청결하고, 상처가 없는 피부</strong>에 부착하세요.
+                    </p>
+                  </div>
+                  
+                  <div className="flex items-start gap-3" data-testid="warning-discomfort">
+                    <AlertCircle className="h-5 w-5 text-destructive flex-shrink-0 mt-1" />
+                    <p className="text-foreground leading-relaxed">
+                      사용 시 불편함을 느끼거나 피부 이상 증상이 있는 경우 <strong>즉시 제거</strong>하세요.
+                    </p>
+                  </div>
+                  
+                  <div className="flex items-start gap-3" data-testid="warning-reuse">
+                    <AlertCircle className="h-5 w-5 text-destructive flex-shrink-0 mt-1" />
+                    <p className="text-foreground leading-relaxed">
+                      피부에서 떼어낸 패치는 <strong>재사용하지 마세요</strong>.
+                    </p>
+                  </div>
+                  
+                  <div className="flex items-start gap-3" data-testid="warning-purpose">
+                    <AlertCircle className="h-5 w-5 text-destructive flex-shrink-0 mt-1" />
+                    <p className="text-foreground leading-relaxed">
+                      본 제품은 <strong>피부 부착용으로만</strong> 사용하세요. 의료기기가 아닙니다.
+                    </p>
+                  </div>
+                  
+                  <div className="flex items-start gap-3" data-testid="warning-consultation">
+                    <AlertCircle className="h-5 w-5 text-destructive flex-shrink-0 mt-1" />
+                    <p className="text-foreground leading-relaxed">
+                      건강상의 우려나 걱정이 있으신 분들은 <strong>사용 전 의사와 상의</strong>하시기 바랍니다.
+                    </p>
+                  </div>
+                  
+                  <div className="flex items-start gap-3" data-testid="warning-pregnancy">
+                    <Baby className="h-5 w-5 text-destructive flex-shrink-0 mt-1" />
+                    <p className="text-foreground leading-relaxed">
+                      <strong>임신 또는 수유 중인 경우 사용하지 마세요.</strong>
+                    </p>
+                  </div>
+                  
+                  <div className="flex items-start gap-3" data-testid="warning-age">
+                    <Calendar className="h-5 w-5 text-destructive flex-shrink-0 mt-1" />
+                    <p className="text-foreground leading-relaxed">
+                      <strong>19세 이상의 성인</strong>부터 사용 가능한 제품입니다.
+                    </p>
+                  </div>
+                  
+                  <div className="flex items-start gap-3" data-testid="warning-storage">
+                    <Shield className="h-5 w-5 text-destructive flex-shrink-0 mt-1" />
+                    <p className="text-foreground leading-relaxed">
+                      <strong>직사광선을 피해 서늘한 곳</strong>에 상온 보관하세요. 어린이의 손이 닿지 않는 곳에 보관하십시오.
+                    </p>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+          </div>
+        </section>
+
+        {/* 기본 사용 방법 */}
+        <section className="py-16 bg-muted/30">
+          <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="text-center mb-12">
+              <h2 className="text-4xl font-bold text-foreground mb-4" data-testid="heading-basic-usage">패치 사용 방법</h2>
+              <p className="text-lg text-muted-foreground">효과적이고 안전한 사용을 위한 기본 지침</p>
+            </div>
+
+            <div className="grid md:grid-cols-2 gap-6">
+              <Card className="hover-elevate" data-testid="basic-apply">
+                <CardContent className="p-8">
+                  <div className="flex items-start gap-4">
+                    <div className="w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center flex-shrink-0">
+                      <Hand className="h-6 w-6 text-primary" />
+                    </div>
+                    <div>
+                      <h3 className="text-xl font-bold text-foreground mb-2">부착 방법</h3>
+                      <p className="text-muted-foreground leading-relaxed">
+                        패치 뒷면의 보호 필름을 제거한 후, 권장 위치에 부착하세요.
+                      </p>
                     </div>
                   </div>
+                </CardContent>
+              </Card>
+
+              <Card className="hover-elevate" data-testid="basic-duration">
+                <CardContent className="p-8">
+                  <div className="flex items-start gap-4">
+                    <div className="w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center flex-shrink-0">
+                      <Clock className="h-6 w-6 text-primary" />
+                    </div>
+                    <div>
+                      <h3 className="text-xl font-bold text-foreground mb-2">사용 시간</h3>
+                      <p className="text-muted-foreground leading-relaxed">
+                        패치는 최대 8-10시간 동안 사용할 수 있습니다.
+                      </p>
+                    </div>
+                  </div>
+                </CardContent>
+              </Card>
+
+              <Card className="hover-elevate" data-testid="basic-removal">
+                <CardContent className="p-8">
+                  <div className="flex items-start gap-4">
+                    <div className="w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center flex-shrink-0">
+                      <AlertCircle className="h-6 w-6 text-primary" />
+                    </div>
+                    <div>
+                      <h3 className="text-xl font-bold text-foreground mb-2">제거 및 폐기</h3>
+                      <p className="text-muted-foreground leading-relaxed">
+                        패치는 부착 후 8-10시간이 경과하기 전에 제거해야 하며 재사용할 수 없습니다.
+                      </p>
+                    </div>
+                  </div>
+                </CardContent>
+              </Card>
+
+              <Card className="hover-elevate" data-testid="basic-hydration">
+                <CardContent className="p-8">
+                  <div className="flex items-start gap-4">
+                    <div className="w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center flex-shrink-0">
+                      <Droplets className="h-6 w-6 text-primary" />
+                    </div>
+                    <div>
+                      <h3 className="text-xl font-bold text-foreground mb-2">수분 섭취</h3>
+                      <p className="text-muted-foreground leading-relaxed">
+                        본 제품을 사용하는 동안 충분한 수분을 섭취하세요.
+                      </p>
+                    </div>
+                  </div>
+                </CardContent>
+              </Card>
+            </div>
+          </div>
+        </section>
+
+        {/* 추천 부착 위치 */}
+        <section className="py-16 bg-background">
+          <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="text-center mb-12">
+              <h2 className="text-4xl font-bold text-foreground mb-4" data-testid="heading-positions">추천 부착 위치</h2>
+              <p className="text-lg text-muted-foreground">증상에 맞는 부위를 선택하여 부착하세요</p>
+            </div>
+
+            <div className="grid lg:grid-cols-2 gap-12">
+              <div className="flex justify-center items-center">
+                <Card className="overflow-hidden w-full max-w-md">
+                  <CardContent className="p-8">
+                    <img 
+                      src={bodyDiagram} 
+                      alt="인체 부착 위치 다이어그램" 
+                      className="w-full h-auto"
+                      data-testid="img-body-diagram"
+                    />
+                  </CardContent>
+                </Card>
+              </div>
+
+              <div className="space-y-4">
+                <Card className="hover-elevate" data-testid="position-neck">
+                  <CardContent className="p-6">
+                    <div className="flex items-start gap-4">
+                      <MapPin className="h-5 w-5 text-primary flex-shrink-0 mt-1" />
+                      <div>
+                        <h3 className="text-lg font-bold text-foreground mb-1">목 뒤 / 어깨</h3>
+                        <p className="text-sm text-muted-foreground">목 결림, 어깨 통증, 긴장성 두통에 효과적</p>
+                      </div>
+                    </div>
+                  </CardContent>
+                </Card>
+
+                <Card className="hover-elevate" data-testid="position-lower-back">
+                  <CardContent className="p-6">
+                    <div className="flex items-start gap-4">
+                      <MapPin className="h-5 w-5 text-primary flex-shrink-0 mt-1" />
+                      <div>
+                        <h3 className="text-lg font-bold text-foreground mb-1">허리</h3>
+                        <p className="text-sm text-muted-foreground">요통, 허리 디스크, 장시간 앉아있을 때</p>
+                      </div>
+                    </div>
+                  </CardContent>
+                </Card>
+
+                <Card className="hover-elevate" data-testid="position-knee">
+                  <CardContent className="p-6">
+                    <div className="flex items-start gap-4">
+                      <MapPin className="h-5 w-5 text-primary flex-shrink-0 mt-1" />
+                      <div>
+                        <h3 className="text-lg font-bold text-foreground mb-1">무릎 / 관절</h3>
+                        <p className="text-sm text-muted-foreground">무릎 통증, 관절염, 활동 후 피로</p>
+                      </div>
+                    </div>
+                  </CardContent>
+                </Card>
+
+                <Card className="hover-elevate" data-testid="position-temple">
+                  <CardContent className="p-6">
+                    <div className="flex items-start gap-4">
+                      <MapPin className="h-5 w-5 text-primary flex-shrink-0 mt-1" />
+                      <div>
+                        <h3 className="text-lg font-bold text-foreground mb-1">관자놀이</h3>
+                        <p className="text-sm text-muted-foreground">두통, 편두통, 스트레스성 긴장</p>
+                      </div>
+                    </div>
+                  </CardContent>
+                </Card>
+
+                <Card className="hover-elevate" data-testid="position-ankle">
+                  <CardContent className="p-6">
+                    <div className="flex items-start gap-4">
+                      <MapPin className="h-5 w-5 text-primary flex-shrink-0 mt-1" />
+                      <div>
+                        <h3 className="text-lg font-bold text-foreground mb-1">발목 / 손목</h3>
+                        <p className="text-sm text-muted-foreground">염좌, 관절 통증, 부종</p>
+                      </div>
+                    </div>
+                  </CardContent>
+                </Card>
+
+                <div className="mt-6 p-4 bg-primary/10 rounded-lg border-2 border-primary/20">
+                  <p className="text-sm text-foreground leading-relaxed">
+                    <strong className="text-primary">참고:</strong> 패치는 표시된 부위 외에도 필요시 모든 신체 부위에 사용할 수 있습니다. 통증이나 불편함이 가장 심한 부위 중심에 부착하면 더욱 효과적입니다.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* 상세 사용 단계 */}
+        <section className="py-16 bg-muted/30">
+          <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="text-center mb-12">
+              <h2 className="text-4xl font-bold text-foreground mb-4" data-testid="heading-detailed-steps">상세 사용 단계</h2>
+              <p className="text-lg text-muted-foreground">최적의 효과를 위한 4단계 가이드</p>
+            </div>
+
+            <div className="grid md:grid-cols-2 gap-8">
+              {/* Step 1 */}
+              <Card className="hover-elevate" data-testid="step-prepare">
+                <CardContent className="p-8">
+                  <div className="flex items-start gap-4 mb-6">
+                    <div className="flex-shrink-0">
+                      <div className="w-16 h-16 rounded-full bg-gradient-to-br from-primary to-primary/80 flex items-center justify-center">
+                        <span className="text-2xl font-bold text-white">1</span>
+                      </div>
+                    </div>
+                    <div>
+                      <h3 className="text-2xl font-bold text-foreground mb-2">부위 준비</h3>
+                      <p className="text-sm text-muted-foreground">깨끗하고 건조한 피부 확보</p>
+                    </div>
+                  </div>
+                  
+                  <div className="mb-6 rounded-lg overflow-hidden">
+                    <img 
+                      src={step1Image} 
+                      alt="부착 부위 준비" 
+                      className="w-full h-48 object-cover"
+                      data-testid="img-step1"
+                    />
+                  </div>
+
+                  <ul className="space-y-3">
+                    <li className="flex items-start gap-2" data-testid="step1-clean">
+                      <CheckCircle2 className="h-5 w-5 text-primary flex-shrink-0 mt-0.5" />
+                      <span className="text-sm text-foreground">깨끗이 세척 후 완전히 건조</span>
+                    </li>
+                    <li className="flex items-start gap-2" data-testid="step1-check">
+                      <CheckCircle2 className="h-5 w-5 text-primary flex-shrink-0 mt-0.5" />
+                      <span className="text-sm text-foreground">로션/크림 잔여물 제거</span>
+                    </li>
+                  </ul>
                 </CardContent>
               </Card>
 
               {/* Step 2 */}
-              <Card className="border-2 border-primary/30 overflow-hidden hover-elevate transition-all duration-300" data-testid="step-apply">
-                <CardContent className="p-0">
-                  <div className="grid md:grid-cols-12 gap-0">
-                    <div className="md:col-span-3 bg-gradient-to-br from-primary to-primary/80 p-10 flex flex-col items-center justify-center text-center">
-                      <div className="w-20 h-20 rounded-full bg-white/20 flex items-center justify-center mb-4">
-                        <Hand className="h-10 w-10 text-white" />
+              <Card className="hover-elevate" data-testid="step-apply">
+                <CardContent className="p-8">
+                  <div className="flex items-start gap-4 mb-6">
+                    <div className="flex-shrink-0">
+                      <div className="w-16 h-16 rounded-full bg-gradient-to-br from-primary to-primary/80 flex items-center justify-center">
+                        <span className="text-2xl font-bold text-white">2</span>
                       </div>
-                      <div className="text-6xl font-bold text-white mb-2">02</div>
-                      <p className="text-white/90 text-sm font-semibold uppercase tracking-wide">Step</p>
                     </div>
-                    <div className="md:col-span-9 p-10">
-                      <h3 className="text-3xl font-bold text-foreground mb-4">패치 부착</h3>
-                      <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
-                        보호 필름을 제거하고 원하는 부위에 정확하게 부착하세요.
-                      </p>
-                      
-                      <div className="mb-8 rounded-xl overflow-hidden">
-                        <img 
-                          src={step2Image} 
-                          alt="패치를 어깨에 부착하는 모습" 
-                          className="w-full h-64 object-cover"
-                          data-testid="img-step2"
-                        />
-                      </div>
-
-                      <ul className="space-y-4">
-                        <li className="flex items-start gap-3" data-testid="step2-remove">
-                          <CheckCircle2 className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
-                          <div>
-                            <p className="font-semibold text-foreground">보호 필름 제거</p>
-                            <p className="text-sm text-muted-foreground">패치 뒷면의 보호 필름을 천천히 벗겨주세요.</p>
-                          </div>
-                        </li>
-                        <li className="flex items-start gap-3" data-testid="step2-position">
-                          <CheckCircle2 className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
-                          <div>
-                            <p className="font-semibold text-foreground">정확한 위치에 부착</p>
-                            <p className="text-sm text-muted-foreground">통증이나 불편함을 느끼는 부위에 패치를 위치시키세요.</p>
-                          </div>
-                        </li>
-                        <li className="flex items-start gap-3" data-testid="step2-press">
-                          <CheckCircle2 className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
-                          <div>
-                            <p className="font-semibold text-foreground">손으로 가볍게 눌러 밀착</p>
-                            <p className="text-sm text-muted-foreground">손바닥으로 10-15초간 가볍게 눌러 피부에 잘 밀착시켜주세요.</p>
-                          </div>
-                        </li>
-                      </ul>
+                    <div>
+                      <h3 className="text-2xl font-bold text-foreground mb-2">패치 부착</h3>
+                      <p className="text-sm text-muted-foreground">정확한 위치에 밀착</p>
                     </div>
                   </div>
+                  
+                  <div className="mb-6 rounded-lg overflow-hidden">
+                    <img 
+                      src={step2Image} 
+                      alt="패치 부착" 
+                      className="w-full h-48 object-cover"
+                      data-testid="img-step2"
+                    />
+                  </div>
+
+                  <ul className="space-y-3">
+                    <li className="flex items-start gap-2" data-testid="step2-remove">
+                      <CheckCircle2 className="h-5 w-5 text-primary flex-shrink-0 mt-0.5" />
+                      <span className="text-sm text-foreground">보호 필름 제거</span>
+                    </li>
+                    <li className="flex items-start gap-2" data-testid="step2-press">
+                      <CheckCircle2 className="h-5 w-5 text-primary flex-shrink-0 mt-0.5" />
+                      <span className="text-sm text-foreground">10-15초간 가볍게 눌러 밀착</span>
+                    </li>
+                  </ul>
                 </CardContent>
               </Card>
 
               {/* Step 3 */}
-              <Card className="border-2 border-primary/30 overflow-hidden hover-elevate transition-all duration-300" data-testid="step-experience">
-                <CardContent className="p-0">
-                  <div className="grid md:grid-cols-12 gap-0">
-                    <div className="md:col-span-3 bg-gradient-to-br from-primary to-primary/80 p-10 flex flex-col items-center justify-center text-center">
-                      <div className="w-20 h-20 rounded-full bg-white/20 flex items-center justify-center mb-4">
-                        <Clock className="h-10 w-10 text-white" />
+              <Card className="hover-elevate" data-testid="step-experience">
+                <CardContent className="p-8">
+                  <div className="flex items-start gap-4 mb-6">
+                    <div className="flex-shrink-0">
+                      <div className="w-16 h-16 rounded-full bg-gradient-to-br from-primary to-primary/80 flex items-center justify-center">
+                        <span className="text-2xl font-bold text-white">3</span>
                       </div>
-                      <div className="text-6xl font-bold text-white mb-2">03</div>
-                      <p className="text-white/90 text-sm font-semibold uppercase tracking-wide">Step</p>
                     </div>
-                    <div className="md:col-span-9 p-10">
-                      <h3 className="text-3xl font-bold text-foreground mb-4">사용 경험</h3>
-                      <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
-                        패치를 부착하면 3분 이내에 편안함을 느낄 수 있습니다.
-                      </p>
-                      
-                      <div className="mb-8 rounded-xl overflow-hidden">
-                        <img 
-                          src={step3Image} 
-                          alt="패치를 부착하고 편안해하는 모습" 
-                          className="w-full h-64 object-cover"
-                          data-testid="img-step3"
-                        />
-                      </div>
-
-                      <ul className="space-y-4">
-                        <li className="flex items-start gap-3" data-testid="step3-feeling">
-                          <CheckCircle2 className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
-                          <div>
-                            <p className="font-semibold text-foreground">3분 내 편안함 체감</p>
-                            <p className="text-sm text-muted-foreground">부착 후 3분 이내에 따뜻한 감각과 이완감을 경험할 수 있습니다.</p>
-                          </div>
-                        </li>
-                        <li className="flex items-start gap-3" data-testid="step3-duration">
-                          <CheckCircle2 className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
-                          <div>
-                            <p className="font-semibold text-foreground">8-10시간 착용 가능</p>
-                            <p className="text-sm text-muted-foreground">일상생활 중에도 안정적으로 착용이 가능합니다.</p>
-                          </div>
-                        </li>
-                        <li className="flex items-start gap-3" data-testid="step3-activity">
-                          <CheckCircle2 className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
-                          <div>
-                            <p className="font-semibold text-foreground">일상 활동 자유롭게</p>
-                            <p className="text-sm text-muted-foreground">패치 착용 상태에서도 정상적인 활동이 가능합니다.</p>
-                          </div>
-                        </li>
-                      </ul>
+                    <div>
+                      <h3 className="text-2xl font-bold text-foreground mb-2">효과 체험</h3>
+                      <p className="text-sm text-muted-foreground">3분 이내 편안함 시작</p>
                     </div>
                   </div>
+                  
+                  <div className="mb-6 rounded-lg overflow-hidden">
+                    <img 
+                      src={step3Image} 
+                      alt="효과 체험" 
+                      className="w-full h-48 object-cover"
+                      data-testid="img-step3"
+                    />
+                  </div>
+
+                  <ul className="space-y-3">
+                    <li className="flex items-start gap-2" data-testid="step3-feeling">
+                      <CheckCircle2 className="h-5 w-5 text-primary flex-shrink-0 mt-0.5" />
+                      <span className="text-sm text-foreground">3분 내 따뜻한 감각 시작</span>
+                    </li>
+                    <li className="flex items-start gap-2" data-testid="step3-duration">
+                      <CheckCircle2 className="h-5 w-5 text-primary flex-shrink-0 mt-0.5" />
+                      <span className="text-sm text-foreground">8-10시간 편안한 착용</span>
+                    </li>
+                  </ul>
                 </CardContent>
               </Card>
 
               {/* Step 4 */}
-              <Card className="border-2 border-primary/30 overflow-hidden hover-elevate transition-all duration-300" data-testid="step-remove">
-                <CardContent className="p-0">
-                  <div className="grid md:grid-cols-12 gap-0">
-                    <div className="md:col-span-3 bg-gradient-to-br from-primary to-primary/80 p-10 flex flex-col items-center justify-center text-center">
-                      <div className="w-20 h-20 rounded-full bg-white/20 flex items-center justify-center mb-4">
-                        <Sparkles className="h-10 w-10 text-white" />
+              <Card className="hover-elevate" data-testid="step-remove">
+                <CardContent className="p-8">
+                  <div className="flex items-start gap-4 mb-6">
+                    <div className="flex-shrink-0">
+                      <div className="w-16 h-16 rounded-full bg-gradient-to-br from-primary to-primary/80 flex items-center justify-center">
+                        <span className="text-2xl font-bold text-white">4</span>
                       </div>
-                      <div className="text-6xl font-bold text-white mb-2">04</div>
-                      <p className="text-white/90 text-sm font-semibold uppercase tracking-wide">Step</p>
                     </div>
-                    <div className="md:col-span-9 p-10">
-                      <h3 className="text-3xl font-bold text-foreground mb-4">제거 및 관리</h3>
-                      <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
-                        패치를 부드럽게 제거하고 피부를 깨끗하게 관리하세요.
-                      </p>
-                      
-                      <div className="mb-8 rounded-xl overflow-hidden">
-                        <img 
-                          src={step4Image} 
-                          alt="패치를 부드럽게 제거하고 피부 관리하는 모습" 
-                          className="w-full h-64 object-cover"
-                          data-testid="img-step4"
-                        />
-                      </div>
-
-                      <ul className="space-y-4">
-                        <li className="flex items-start gap-3" data-testid="step4-gentle">
-                          <CheckCircle2 className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
-                          <div>
-                            <p className="font-semibold text-foreground">부드럽게 제거</p>
-                            <p className="text-sm text-muted-foreground">패치를 천천히, 부드럽게 떼어내세요.</p>
-                          </div>
-                        </li>
-                        <li className="flex items-start gap-3" data-testid="step4-clean">
-                          <CheckCircle2 className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
-                          <div>
-                            <p className="font-semibold text-foreground">피부 세척</p>
-                            <p className="text-sm text-muted-foreground">피부에 남은 접착제는 따뜻한 물과 비누로 깨끗이 세척하세요.</p>
-                          </div>
-                        </li>
-                        <li className="flex items-start gap-3" data-testid="step4-care">
-                          <CheckCircle2 className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
-                          <div>
-                            <p className="font-semibold text-foreground">피부 보습</p>
-                            <p className="text-sm text-muted-foreground">필요시 보습 로션을 발라 피부를 관리하세요.</p>
-                          </div>
-                        </li>
-                      </ul>
+                    <div>
+                      <h3 className="text-2xl font-bold text-foreground mb-2">제거 및 관리</h3>
+                      <p className="text-sm text-muted-foreground">부드러운 제거 후 피부 케어</p>
                     </div>
                   </div>
+                  
+                  <div className="mb-6 rounded-lg overflow-hidden">
+                    <img 
+                      src={step4Image} 
+                      alt="제거 및 관리" 
+                      className="w-full h-48 object-cover"
+                      data-testid="img-step4"
+                    />
+                  </div>
+
+                  <ul className="space-y-3">
+                    <li className="flex items-start gap-2" data-testid="step4-gentle">
+                      <CheckCircle2 className="h-5 w-5 text-primary flex-shrink-0 mt-0.5" />
+                      <span className="text-sm text-foreground">천천히 부드럽게 제거</span>
+                    </li>
+                    <li className="flex items-start gap-2" data-testid="step4-clean">
+                      <CheckCircle2 className="h-5 w-5 text-primary flex-shrink-0 mt-0.5" />
+                      <span className="text-sm text-foreground">따뜻한 물로 피부 세척</span>
+                    </li>
+                  </ul>
                 </CardContent>
               </Card>
             </div>
           </div>
         </section>
 
-        {/* Tips Section */}
-        <section className="py-24 bg-muted/30">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="text-center mb-16">
-              <span className="text-sm font-semibold text-primary uppercase tracking-wide">Pro Tips</span>
-              <h2 className="text-4xl sm:text-5xl font-bold text-foreground mt-4 mb-6">
-                더 나은 효과를 위한 팁
-              </h2>
-            </div>
-
-            <div className="grid md:grid-cols-3 gap-8">
-              <Card className="hover-elevate transition-all duration-300 border-2 hover:border-primary/30" data-testid="tip-timing">
-                <CardContent className="p-8">
-                  <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-primary/20 to-primary/10 flex items-center justify-center mb-6">
-                    <Clock className="h-8 w-8 text-primary" />
+        {/* 추가 정보 */}
+        <section className="py-16 bg-background border-t">
+          <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <Card className="border-2 border-primary/20 bg-muted/50">
+              <CardContent className="p-8">
+                <div className="flex items-start gap-4 mb-6">
+                  <Info className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
+                  <div>
+                    <h3 className="text-xl font-bold text-foreground mb-4">참고사항</h3>
+                    <ul className="space-y-3 text-muted-foreground">
+                      <li className="flex items-start gap-2" data-testid="note-time">
+                        <CheckCircle2 className="h-5 w-5 text-primary flex-shrink-0 mt-0.5" />
+                        <span className="text-sm">아침에 부착하여 하루 종일 편안함을 유지하거나, 취침 전 부착하여 숙면을 취하세요.</span>
+                      </li>
+                      <li className="flex items-start gap-2" data-testid="note-effectiveness">
+                        <CheckCircle2 className="h-5 w-5 text-primary flex-shrink-0 mt-0.5" />
+                        <span className="text-sm">통증이나 불편함이 가장 심한 부위 중심에 부착하면 더욱 효과적입니다.</span>
+                      </li>
+                      <li className="flex items-start gap-2" data-testid="note-replacement">
+                        <CheckCircle2 className="h-5 w-5 text-primary flex-shrink-0 mt-0.5" />
+                        <span className="text-sm">최대 효과를 위해 8-10시간 후 새로운 패치로 교체해주세요.</span>
+                      </li>
+                      <li className="flex items-start gap-2" data-testid="note-hydration">
+                        <Droplets className="h-5 w-5 text-primary flex-shrink-0 mt-0.5" />
+                        <span className="text-sm">사용 중 충분한 수분을 섭취하시면 더욱 좋습니다.</span>
+                      </li>
+                    </ul>
                   </div>
-                  <h3 className="text-xl font-bold text-foreground mb-3">최적 사용 시간</h3>
-                  <p className="text-muted-foreground leading-relaxed">
-                    아침에 부착하여 하루 종일 편안함을 유지하거나, 취침 전 부착하여 숙면을 취하세요.
+                </div>
+                
+                <div className="mt-6 pt-6 border-t border-border">
+                  <p className="text-xs text-muted-foreground leading-relaxed">
+                    * 울트라무송 패치는 피부부착형 제품으로, 의료기기 또는 의료제품이 아니며, 식품 또는 화장품 관련법의 규제 대상에 해당되지 않습니다. 본 제품과 관련된 자료와 정보들은 일반적인 설명의 성격을 가질 뿐입니다. 울트라무송 패치는 질병이나 의학적 상태를 진단, 치료, 완치 또는 예방하기 위한 것이 아니므로, 건강상의 우려나 걱정이 있으신 분들은 사용 전 의사와 먼저 상의하시기 바랍니다.
                   </p>
-                </CardContent>
-              </Card>
-
-              <Card className="hover-elevate transition-all duration-300 border-2 hover:border-primary/30" data-testid="tip-location">
-                <CardContent className="p-8">
-                  <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-primary/20 to-primary/10 flex items-center justify-center mb-6">
-                    <Hand className="h-8 w-8 text-primary" />
-                  </div>
-                  <h3 className="text-xl font-bold text-foreground mb-3">정확한 부위 선택</h3>
-                  <p className="text-muted-foreground leading-relaxed">
-                    통증이나 불편함이 가장 심한 부위 중심에 부착하면 더욱 효과적입니다.
-                  </p>
-                </CardContent>
-              </Card>
-
-              <Card className="hover-elevate transition-all duration-300 border-2 hover:border-primary/30" data-testid="tip-replacement">
-                <CardContent className="p-8">
-                  <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-primary/20 to-primary/10 flex items-center justify-center mb-6">
-                    <Sparkles className="h-8 w-8 text-primary" />
-                  </div>
-                  <h3 className="text-xl font-bold text-foreground mb-3">정기적 교체</h3>
-                  <p className="text-muted-foreground leading-relaxed">
-                    최대 효과를 위해 8-10시간 후 새로운 패치로 교체해주세요.
-                  </p>
-                </CardContent>
-              </Card>
-            </div>
+                </div>
+              </CardContent>
+            </Card>
           </div>
         </section>
 
         {/* CTA Section */}
-        <section className="py-24 bg-gradient-to-br from-primary/10 via-background to-background">
+        <section className="py-16 bg-gradient-to-br from-primary/10 via-background to-background">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <h2 className="text-4xl sm:text-5xl font-bold text-foreground mb-6">
-              지금 바로 시작하세요
+            <h2 className="text-3xl sm:text-4xl font-bold text-foreground mb-4">
+              올바른 사용법으로 3분 안에 차이를 경험하세요
             </h2>
-            <p className="text-xl text-muted-foreground mb-10 leading-relaxed">
-              올바른 사용법으로 3분 안에 차이를 경험하세요.<br />
-              무료 샘플을 신청하고 직접 확인해보세요.
+            <p className="text-lg text-muted-foreground mb-8 leading-relaxed">
+              무료 샘플을 신청하고 직접 확인해보세요
             </p>
             <Link href="/sample">
-              <Button size="lg" className="text-lg px-10 py-6 h-auto" data-testid="button-sample-request">
+              <Button size="lg" data-testid="button-sample-request">
                 무료 샘플 신청하기
                 <ArrowRight className="ml-2 h-5 w-5" />
               </Button>
