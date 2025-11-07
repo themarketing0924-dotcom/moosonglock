@@ -47,6 +47,12 @@ export interface IStorage {
     pendingCommission: string;
     paidCommission: string;
   }>;
+  
+  getAffiliateDailyPerformance(affiliateId: string, days: number): Promise<{
+    date: string;
+    clicks: number;
+    conversions: number;
+  }[]>;
 }
 
 export class DatabaseStorage implements IStorage {
@@ -216,6 +222,59 @@ export class DatabaseStorage implements IStorage {
       pendingCommission: pendingCommissionResult[0]?.total || '0',
       paidCommission: paidCommissionResult[0]?.total || '0',
     };
+  }
+
+  async getAffiliateDailyPerformance(affiliateId: string, days: number = 7): Promise<{
+    date: string;
+    clicks: number;
+    conversions: number;
+  }[]> {
+    const startDate = new Date();
+    startDate.setDate(startDate.getDate() - days);
+    
+    const clicksData = await db
+      .select({
+        date: sql<string>`DATE(${referralClicks.clickedAt})`,
+        count: count()
+      })
+      .from(referralClicks)
+      .where(and(
+        eq(referralClicks.affiliateId, affiliateId),
+        sql`${referralClicks.clickedAt} >= ${startDate}`
+      ))
+      .groupBy(sql`DATE(${referralClicks.clickedAt})`);
+    
+    const conversionsData = await db
+      .select({
+        date: sql<string>`DATE(${referralConversions.convertedAt})`,
+        count: count()
+      })
+      .from(referralConversions)
+      .where(and(
+        eq(referralConversions.affiliateId, affiliateId),
+        sql`${referralConversions.convertedAt} >= ${startDate}`
+      ))
+      .groupBy(sql`DATE(${referralConversions.convertedAt})`);
+    
+    // 날짜별로 데이터 합치기
+    const clicksMap = new Map(clicksData.map(d => [d.date, d.count]));
+    const conversionsMap = new Map(conversionsData.map(d => [d.date, d.count]));
+    
+    const result = [];
+    for (let i = days - 1; i >= 0; i--) {
+      const date = new Date();
+      date.setDate(date.getDate() - i);
+      const dateStr = date.toISOString().split('T')[0];
+      const displayDate = `${date.getMonth() + 1}/${date.getDate()}`;
+      
+      result.push({
+        date: displayDate,
+        clicks: clicksMap.get(dateStr) || 0,
+        conversions: conversionsMap.get(dateStr) || 0,
+      });
+    }
+    
+    return result;
   }
 }
 

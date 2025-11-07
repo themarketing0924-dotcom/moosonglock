@@ -114,6 +114,16 @@ export async function registerRoutes(app: Express): Promise<Server> {
     }
   });
 
+  app.get("/api/affiliates/:id/performance", async (req, res) => {
+    try {
+      const days = req.query.days ? parseInt(req.query.days as string) : 7;
+      const performance = await storage.getAffiliateDailyPerformance(req.params.id, days);
+      res.json(performance);
+    } catch (error: any) {
+      res.status(500).json({ error: error.message });
+    }
+  });
+
   app.get("/api/affiliates", async (_req, res) => {
     try {
       const affiliates = await storage.getAllAffiliates();

@@ -16,6 +16,7 @@ import StressFreedom from "@/pages/StressFreedom";
 import HowToUse from "@/pages/HowToUse";
 import Auth from "@/pages/Auth";
 import AffiliateDashboard from "@/pages/AffiliateDashboard";
+import PersonalLanding from "@/pages/PersonalLanding";
 import NotFound from "@/pages/not-found";
 
 function Router() {
@@ -33,6 +34,7 @@ function Router() {
       <Route path="/how-to-use" component={HowToUse} />
       <Route path="/auth" component={Auth} />
       <Route path="/affiliate" component={AffiliateDashboard} />
+      <Route path="/ref/:code" component={PersonalLanding} />
       <Route component={NotFound} />
     </Switch>
   );
