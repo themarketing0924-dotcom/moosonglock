@@ -30,7 +30,7 @@ import usageStep4 from "@assets/generated_images/Usage_step_4_instant_relief_c09
 import usageStep5 from "@assets/generated_images/Usage_step_5_all-day_wear_84a5300b.png";
 import certificationShowcase from "@assets/generated_images/Certification_showcase_display_b7d7fbea.png";
 import farInfraredViz from "@assets/generated_images/Far-infrared_wavelength_visualization_3e9a1578.png";
-import beforeAfter from "@assets/generated_images/Before_after_pain_relief_08d25643.png";
+import beforeAfter from "@assets/generated_images/Natural_neck_wellness_comparison_44e19e91.png";
 import bodyZones from "@assets/generated_images/Body_application_zones_diagram_13a13634.png";
 import clinicalChart from "@assets/generated_images/Clinical_test_results_chart_c6288ba2.png";
 import heroImage from "@assets/generated_images/Hero_lifestyle_comfort_scene_67a9e780.png";

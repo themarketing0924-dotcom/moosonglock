@@ -19,12 +19,12 @@ export default function Header() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           <Link href="/" className="flex items-center space-x-2" data-testid="link-home">
-            <div className="text-xl font-bold text-primary">울트라무송</div>
-            <div className="text-sm text-muted-foreground hidden sm:block">3분패치</div>
+            <div className="text-lg md:text-xl font-bold text-primary">울트라무송</div>
+            <div className="text-xs md:text-sm text-muted-foreground hidden sm:block">3분패치</div>
           </Link>
 
-          <nav className="hidden md:flex items-center gap-8">
-            <Link href="/" className="text-sm text-foreground hover-elevate px-3 py-2 rounded-md" data-testid="link-nav-home">
+          <nav className="hidden md:flex items-center gap-4 lg:gap-8">
+            <Link href="/" className="text-xs md:text-sm text-foreground hover-elevate px-2 md:px-3 py-2 rounded-md" data-testid="link-nav-home">
               제품소개
             </Link>
             
@@ -34,7 +34,7 @@ export default function Header() {
               onMouseLeave={() => setSegmentMenuOpen(false)}
             >
               <button 
-                className="text-sm text-foreground hover-elevate px-3 py-2 rounded-md flex items-center gap-1"
+                className="text-xs md:text-sm text-foreground hover-elevate px-2 md:px-3 py-2 rounded-md flex items-center gap-1"
                 data-testid="button-nav-segments"
               >
                 맞춤 솔루션
@@ -58,16 +58,16 @@ export default function Header() {
               )}
             </div>
 
-            <Link href="/how-to-use" className="text-sm text-foreground hover-elevate px-3 py-2 rounded-md" data-testid="link-nav-how-to-use">
+            <Link href="/how-to-use" className="text-xs md:text-sm text-foreground hover-elevate px-2 md:px-3 py-2 rounded-md" data-testid="link-nav-how-to-use">
               사용법
             </Link>
-            <Link href="/quiz" className="text-sm text-foreground hover-elevate px-3 py-2 rounded-md" data-testid="link-nav-quiz">
+            <Link href="/quiz" className="text-xs md:text-sm text-foreground hover-elevate px-2 md:px-3 py-2 rounded-md" data-testid="link-nav-quiz">
               통증진단
             </Link>
-            <Link href="/sample" className="text-sm text-foreground hover-elevate px-3 py-2 rounded-md" data-testid="link-nav-sample">
+            <Link href="/sample" className="text-xs md:text-sm text-foreground hover-elevate px-2 md:px-3 py-2 rounded-md" data-testid="link-nav-sample">
               샘플신청
             </Link>
-            <Link href="/landing-test" className="text-sm text-primary hover-elevate px-3 py-2 rounded-md border border-primary/20 bg-primary/5" data-testid="link-nav-test">
+            <Link href="/landing-test" className="text-xs md:text-sm text-primary hover-elevate px-2 md:px-3 py-2 rounded-md border border-primary/20 bg-primary/5" data-testid="link-nav-test">
               테스트 페이지
             </Link>
           </nav>
