@@ -34,7 +34,7 @@ import beforeAfter from "@assets/generated_images/Natural_neck_wellness_comparis
 import bodyZones from "@assets/generated_images/Body_application_zones_diagram_13a13634.png";
 import clinicalChart from "@assets/generated_images/Clinical_test_results_chart_c6288ba2.png";
 import heroImage from "@assets/generated_images/Hero_lifestyle_comfort_scene_67a9e780.png";
-import productPackage from "@assets/generated_images/Premium_patch_product_packaging_e4440de2.png";
+import productPackage from "@assets/IMG_0352_1762786098999.png";
 
 export default function LandingTest() {
   const [selectedStep, setSelectedStep] = useState(0);
