@@ -5,7 +5,7 @@ export default function ComparisonTable() {
     { feature: "원료", competitor: "일반 세라믹·토르말린", ultramusong: "세계 유일 광물 '목어석' 독점" },
     { feature: "체감 속도", competitor: "20~30분", ultramusong: "약 3분 내 따뜻한 체감(개인차)" },
     { feature: "지속감", competitor: "3~4시간", ultramusong: "8~10시간 루틴 사용 가능" },
-    { feature: "가격", competitor: "3~4만원", ultramusong: "77,000~87,000원 (프리미엄급)" },
+    { feature: "가격", competitor: "3~4만원", ultramusong: "1개당 6,400원 (12개 77,000원)" },
     { feature: "가치", competitor: "일시적 완화", ultramusong: "루틴화된 회복 에너지 경험" }
   ];
 
@@ -62,14 +62,14 @@ export default function ComparisonTable() {
 
           <div className="mt-12 p-8 bg-card rounded-2xl border border-card-border text-center">
             <p className="text-xl font-bold text-foreground mb-4">
-              77,000원이 비싸다고요?
+              커피 한 잔 값으로 극심한 통증을 해결한다면?
             </p>
             <div className="space-y-3">
               <p className="text-lg text-muted-foreground">
-                12개 입, 30일 사용 기준
+                12개 77,000원, 1개당
               </p>
               <div className="flex items-center justify-center gap-2">
-                <span className="text-3xl font-bold text-primary">하루 약 2,600원</span>
+                <span className="text-3xl font-bold text-primary">단 6,400원</span>
               </div>
               <p className="text-base text-muted-foreground">
                 커피 한 잔 가격으로 <strong className="text-foreground">통증이라는 고통</strong>에서 벗어날 수 있습니다

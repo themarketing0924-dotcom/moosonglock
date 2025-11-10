@@ -43,7 +43,7 @@ export default function CostComparisonSection() {
   ];
 
   const ultraMusongBenefits = [
-    { text: "77,000원으로 한 달 사용 (12개입 기준)", highlight: true },
+    { text: "하루 커피 한 잔 값(약 6,400원)으로 통증 해결", highlight: true },
     { text: "집에서 간편하게 붙이기만", highlight: false },
     { text: "약물 부작용 없음", highlight: false },
     { text: "3분 내 즉각적 체감", highlight: false },
@@ -63,7 +63,7 @@ export default function CostComparisonSection() {
           </h2>
           <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
             마사지, 침, 주사, 약... 매달 쌓이는 비용에 비하면<br />
-            <strong className="text-primary">77,000원은 오히려 저렴합니다</strong>
+            <strong className="text-primary">하루 6,400원, 커피 한 잔 값으로 통증에서 해방</strong>
           </p>
         </div>
 
@@ -200,8 +200,8 @@ export default function CostComparisonSection() {
               </div>
               <div>
                 <p className="text-sm text-muted-foreground mb-1">울트라무송</p>
-                <p className="text-3xl font-bold text-primary">77,000원</p>
-                <p className="text-xs text-muted-foreground mt-1">한 달 사용 (12개입)</p>
+                <p className="text-3xl font-bold text-primary">하루 6,400원</p>
+                <p className="text-xs text-muted-foreground mt-1">12개 77,000원 (1개당 6,400원)</p>
               </div>
             </div>
             <p className="text-lg font-semibold text-foreground mb-6">
