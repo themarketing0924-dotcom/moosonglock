@@ -234,8 +234,9 @@ export default function LandingTest() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-12">
               <span className="text-sm font-semibold text-primary uppercase tracking-wide">체감 효과</span>
-              <h2 className="text-3xl sm:text-4xl font-bold text-foreground mt-4 mb-6">
-                3분 만에 느껴지는 변화
+              <h2 className="text-3xl sm:text-4xl font-bold text-foreground mt-4 mb-6 leading-relaxed">
+                3분 만에<br />
+                느껴지는 변화
               </h2>
             </div>
             <div className="max-w-5xl mx-auto">
@@ -254,11 +255,13 @@ export default function LandingTest() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-16">
               <span className="text-sm font-semibold text-primary uppercase tracking-wide">사용 방법</span>
-              <h2 className="text-3xl sm:text-4xl font-bold text-foreground mt-4 mb-6">
-                간편한 5단계 사용법
+              <h2 className="text-3xl sm:text-4xl font-bold text-foreground mt-4 mb-6 leading-relaxed">
+                간편한<br />
+                5단계 사용법
               </h2>
-              <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-                누구나 쉽게 따라할 수 있는 간단한 과정으로 3분 내 체감을 경험하세요
+              <p className="text-lg text-muted-foreground max-w-2xl mx-auto leading-relaxed">
+                누구나 쉽게 따라할 수 있는<br />
+                간단한 과정으로 3분 내 체감을 경험하세요
               </p>
             </div>
 
@@ -343,11 +346,13 @@ export default function LandingTest() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-12">
               <span className="text-sm font-semibold text-primary uppercase tracking-wide">적용 부위</span>
-              <h2 className="text-3xl sm:text-4xl font-bold text-foreground mt-4 mb-6">
-                전신 어디든 편안하게
+              <h2 className="text-3xl sm:text-4xl font-bold text-foreground mt-4 mb-6 leading-relaxed">
+                전신 어디든<br />
+                편안하게
               </h2>
-              <p className="text-lg text-muted-foreground max-w-2xl mx-auto mb-8">
-                어깨, 허리, 무릎, 손목, 팔꿈치 등 불편한 부위 어디든 부착 가능합니다
+              <p className="text-lg text-muted-foreground max-w-2xl mx-auto mb-8 leading-relaxed">
+                어깨, 허리, 무릎, 손목, 팔꿈치 등<br />
+                불편한 부위 어디든 부착 가능합니다
               </p>
             </div>
             <div className="max-w-4xl mx-auto">
@@ -366,8 +371,9 @@ export default function LandingTest() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-16">
               <span className="text-sm font-semibold text-primary uppercase tracking-wide">과학적 검증</span>
-              <h2 className="text-3xl sm:text-4xl font-bold text-foreground mt-4 mb-6">
-                임상 데이터로 입증된 효과
+              <h2 className="text-3xl sm:text-4xl font-bold text-foreground mt-4 mb-6 leading-relaxed">
+                임상 데이터로<br />
+                입증된 효과
               </h2>
             </div>
 
@@ -538,11 +544,13 @@ export default function LandingTest() {
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-16">
               <span className="text-sm font-semibold text-primary uppercase tracking-wide">자주 묻는 질문</span>
-              <h2 className="text-3xl sm:text-4xl font-bold text-foreground mt-4 mb-6">
-                궁금하신 점을 해결해드립니다
+              <h2 className="text-3xl sm:text-4xl font-bold text-foreground mt-4 mb-6 leading-relaxed">
+                궁금하신 점을<br />
+                해결해드립니다
               </h2>
-              <p className="text-lg text-muted-foreground">
-                울트라무송 3분패치에 대해 자주 묻는 질문과 답변입니다
+              <p className="text-lg text-muted-foreground leading-relaxed">
+                울트라무송 3분패치에 대해<br />
+                자주 묻는 질문과 답변입니다
               </p>
             </div>
 
@@ -565,11 +573,13 @@ export default function LandingTest() {
         <section className="py-24 bg-gradient-to-br from-primary/10 to-background">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <CheckCircle2 className="h-16 w-16 text-primary mx-auto mb-6" />
-            <h2 className="text-3xl sm:text-4xl font-bold text-foreground mb-6">
-              지금 바로 시작하세요
+            <h2 className="text-3xl sm:text-4xl font-bold text-foreground mb-6 leading-relaxed">
+              지금 바로<br />
+              시작하세요
             </h2>
-            <p className="text-xl text-muted-foreground mb-8">
-              무료 샘플로 3분 내 체감을 직접 경험해보세요
+            <p className="text-xl text-muted-foreground mb-8 leading-relaxed">
+              무료 샘플로 3분 내 체감을<br />
+              직접 경험해보세요
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8">
               <Button asChild size="lg" className="text-lg" data-testid="button-cta-sample">

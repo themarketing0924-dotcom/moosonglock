@@ -148,8 +148,9 @@ export default function OfficeFit() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-16">
               <span className="text-sm font-semibold text-primary uppercase tracking-wide">Problem → Agitation → Solution</span>
-              <h2 className="text-4xl sm:text-5xl font-bold text-foreground mt-4 mb-6">
-                왜 어깨·목이 풀리면<br />집중이 살아날까요?
+              <h2 className="text-4xl sm:text-5xl font-bold text-foreground mt-4 mb-6 leading-relaxed">
+                왜 어깨·목이 풀리면<br />
+                집중이 살아날까요?
               </h2>
             </div>
 
