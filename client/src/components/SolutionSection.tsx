@@ -1,5 +1,5 @@
 import { Sparkles, Zap, Shield } from "lucide-react";
-import productImage from "@assets/image_1762817376071.png";
+import productImage from "@assets/IMG_0352_1762868033376.png";
 
 export default function SolutionSection() {
   const features = [
