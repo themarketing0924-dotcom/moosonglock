@@ -17,10 +17,10 @@ export default function ProblemSection() {
             <AlertCircle className="h-6 w-6 text-primary" />
             <span className="text-sm font-semibold text-primary uppercase tracking-wide">문제 인식</span>
           </div>
-          <h2 className="text-3xl sm:text-4xl font-bold text-foreground mb-6">
+          <h2 className="text-3xl sm:text-4xl font-bold text-foreground mb-6 max-w-2xl mx-auto">
             이런 고민, 하고 계신가요?
           </h2>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+          <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
             몸이 굳고 피로가 쌓여도 잠깐의 회복조차 어려운 일상
           </p>
         </div>

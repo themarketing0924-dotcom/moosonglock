@@ -58,10 +58,10 @@ export default function CostComparisonSection() {
           <span className="text-sm font-semibold text-primary uppercase tracking-wide">
             비용 비교
           </span>
-          <h2 className="text-3xl sm:text-4xl font-bold text-foreground mt-4 mb-6">
+          <h2 className="text-3xl sm:text-4xl font-bold text-foreground mt-4 mb-6 max-w-2xl mx-auto">
             통증 치료, 얼마나 쓰고 계신가요?
           </h2>
-          <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
+          <p className="text-lg text-muted-foreground max-w-4xl mx-auto">
             마사지, 침, 주사, 약... 매달 쌓이는 비용에 비하면<br />
             <strong className="text-primary">하루 6,400원, 커피 한 잔 값으로 통증에서 해방</strong>
           </p>

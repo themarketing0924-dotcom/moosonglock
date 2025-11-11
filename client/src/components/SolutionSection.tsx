@@ -25,10 +25,10 @@ export default function SolutionSection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <span className="text-sm font-semibold text-primary uppercase tracking-wide">해결책</span>
-          <h2 className="text-3xl sm:text-4xl font-bold text-foreground mt-4 mb-6">
+          <h2 className="text-3xl sm:text-4xl font-bold text-foreground mt-4 mb-6 max-w-2xl mx-auto">
             울트라무송 3분패치는 다릅니다
           </h2>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+          <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
             전 세계 유일의 천연 광물, <strong className="text-primary">목어석(MOKEOSEOK)</strong>을 원료로 사용합니다
           </p>
         </div>
