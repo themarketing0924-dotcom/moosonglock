@@ -44,7 +44,7 @@ export default function SeniorPower() {
         <html lang="ko" />
         <title>{pageTitle}</title>
         <meta name="description" content={pageDescription} />
-        <meta name="keywords" content="허리통증, 무릎통증, 관절통증, 만성통증, Ultra Power, 중장년층패치, 비약물치료, 목어석, 온열패치, 허리디스크, 퇴행성관절염" />
+        <meta name="keywords" content="허리통증, 무릎통증, 관절통증, 만성통증, Ultra Power, 중장년층패치, 비약물치료, 무송석, 온열패치, 허리디스크, 퇴행성관절염" />
         <link rel="canonical" href={pageUrl} />
         
         {/* Open Graph / Facebook */}

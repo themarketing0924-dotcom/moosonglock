@@ -55,10 +55,7 @@ export default function CostComparisonSection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center mb-16">
-          <span className="text-sm font-semibold text-primary uppercase tracking-wide">
-            비용 비교
-          </span>
-          <h2 className="text-3xl sm:text-4xl font-bold text-foreground mt-4 mb-6 max-w-2xl lg:max-w-4xl mx-auto leading-relaxed">
+          <h2 className="text-3xl sm:text-4xl font-bold text-foreground mb-6 max-w-2xl lg:max-w-4xl mx-auto leading-relaxed">
             통증 치료,<br className="lg:hidden" />
             얼마나 쓰고 계신가요?
           </h2>

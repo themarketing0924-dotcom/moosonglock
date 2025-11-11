@@ -44,7 +44,7 @@ export default function OfficeFit() {
         <html lang="ko" />
         <title>{pageTitle}</title>
         <meta name="description" content={pageDescription} />
-        <meta name="keywords" content="어깨결림, 목통증, 목디스크, 거북목, 집중력, 오피스피로, 3분패치, Ultra Fit, Ultra Power, 울트라무송, 목어석, 근육통, 사무직" />
+        <meta name="keywords" content="어깨결림, 목통증, 목디스크, 거북목, 집중력, 오피스피로, 3분패치, Ultra Fit, Ultra Power, 울트라무송, 무송석, 근육통, 사무직" />
         <link rel="canonical" href={pageUrl} />
         
         {/* Open Graph / Facebook */}

@@ -2,7 +2,7 @@ import { Check, X } from "lucide-react";
 
 export default function ComparisonTable() {
   const comparisons = [
-    { feature: "원료", competitor: "일반 세라믹·토르말린", ultramusong: "세계 유일 광물 '목어석' 독점" },
+    { feature: "원료", competitor: "일반 세라믹·토르말린", ultramusong: "세계 유일 광물 '무송석' 독점" },
     { feature: "체감 속도", competitor: "20~30분", ultramusong: "약 3분 내 따뜻한 체감(개인차)" },
     { feature: "지속감", competitor: "3~4시간", ultramusong: "8~10시간 루틴 사용 가능" },
     { feature: "가격", competitor: "3~4만원", ultramusong: "1개당 6,400원 (12개 77,000원)" },

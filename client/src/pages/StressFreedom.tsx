@@ -44,7 +44,7 @@ export default function StressFreedom() {
         <html lang="ko" />
         <title>{pageTitle}</title>
         <meta name="description" content={pageDescription} />
-        <meta name="keywords" content="두통완화, 불면증, 긴장성두통, 스트레스해소, Ultra Freedom, 관자놀이패치, 수면개선, 목어석, 편두통, 안구피로, 이완" />
+        <meta name="keywords" content="두통완화, 불면증, 긴장성두통, 스트레스해소, Ultra Freedom, 관자놀이패치, 수면개선, 무송석, 편두통, 안구피로, 이완" />
         <link rel="canonical" href={pageUrl} />
         
         {/* Open Graph / Facebook */}

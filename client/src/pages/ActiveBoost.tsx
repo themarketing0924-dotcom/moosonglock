@@ -44,7 +44,7 @@ export default function ActiveBoost() {
         <html lang="ko" />
         <title>{pageTitle}</title>
         <meta name="description" content={pageDescription} />
-        <meta name="keywords" content="근육피로, 근육통, 활동직, 체력회복, Ultra Boost, 근육회복, 피로회복, 목어석, 운동회복, 타박상, 근육이완" />
+        <meta name="keywords" content="근육피로, 근육통, 활동직, 체력회복, Ultra Boost, 근육회복, 피로회복, 무송석, 운동회복, 타박상, 근육이완" />
         <link rel="canonical" href={pageUrl} />
         
         {/* Open Graph / Facebook */}

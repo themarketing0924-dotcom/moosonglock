@@ -22,7 +22,7 @@ export default function Hero() {
           </h1>
 
           <p className="text-lg sm:text-xl md:text-2xl text-white/90 max-w-3xl mx-auto leading-relaxed">
-            세계 유일 '목어석' 원료의 독점 에너지 기술,
+            세계 유일 '무송석' 원료의 독점 에너지 기술,
             <br className="hidden sm:block" />
             단 한 번의 체감으로 이해됩니다
           </p>
@@ -58,7 +58,7 @@ export default function Hero() {
             </div>
             <div className="flex items-center gap-2">
               <CheckCircle2 className="h-5 w-5 text-primary-foreground" />
-              <span className="text-sm">세계 유일 목어석</span>
+              <span className="text-sm">세계 유일 무송석</span>
             </div>
           </div>
         </div>

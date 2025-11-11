@@ -22,7 +22,7 @@ export default function HowToUse() {
         <html lang="ko" />
         <title>{pageTitle}</title>
         <meta name="description" content={pageDescription} />
-        <meta name="keywords" content="울트라무송 사용법, 3분패치 붙이는 방법, 패치 부착법, 목어석 패치 사용, 통증 패치 사용법" />
+        <meta name="keywords" content="울트라무송 사용법, 3분패치 붙이는 방법, 패치 부착법, 무송석 패치 사용, 통증 패치 사용법" />
         <link rel="canonical" href={pageUrl} />
         
         <meta property="og:type" content="article" />

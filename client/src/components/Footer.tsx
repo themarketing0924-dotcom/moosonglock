@@ -8,7 +8,7 @@ export default function Footer() {
           <div>
             <h3 className="font-bold text-foreground mb-4">울트라무송 3분패치</h3>
             <p className="text-sm text-muted-foreground leading-relaxed">
-              세계 유일 목어석 원료로 만든 프리미엄 웰니스 패치
+              세계 유일 무송석 원료로 만든 프리미엄 웰니스 패치
             </p>
           </div>
 

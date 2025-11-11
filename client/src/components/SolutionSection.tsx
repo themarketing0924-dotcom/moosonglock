@@ -6,7 +6,7 @@ export default function SolutionSection() {
     {
       icon: Sparkles,
       title: "세계 유일 광물",
-      description: "목어석은 지구상 단 하나의 광물 구조로, 다른 어떤 광물도 동일한 에너지 파장을 낼 수 없습니다"
+      description: "무송석은 지구상 단 하나의 광물 구조로, 다른 어떤 광물도 동일한 에너지 파장을 낼 수 없습니다"
     },
     {
       icon: Zap,
@@ -30,7 +30,7 @@ export default function SolutionSection() {
           </h2>
           <p className="text-lg text-muted-foreground max-w-3xl lg:max-w-5xl mx-auto leading-relaxed">
             전 세계 유일의 천연 광물,<br className="lg:hidden" />
-            <strong className="text-primary">목어석(MOKEOSEOK)</strong>을<br className="lg:hidden" />
+            <strong className="text-primary">무송석(MOOSONGROCK)</strong>을<br className="lg:hidden" />
             원료로 사용합니다
           </p>
         </div>
