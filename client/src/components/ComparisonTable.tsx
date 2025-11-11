@@ -14,11 +14,14 @@ export default function ComparisonTable() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <span className="text-sm font-semibold text-primary uppercase tracking-wide">비교 분석</span>
-          <h2 className="text-3xl sm:text-4xl font-bold text-foreground mt-4 mb-6 max-w-xl mx-auto">
-            왜 울트라무송인가?
+          <h2 className="text-3xl sm:text-4xl font-bold text-foreground mt-4 mb-6 max-w-xl mx-auto leading-relaxed">
+            왜<br />
+            울트라무송인가?
           </h2>
-          <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
-            비싸서 망설일 제품이 아니라, <strong className="text-primary">싸게 사기엔 아까운 기술</strong>
+          <p className="text-lg text-muted-foreground max-w-3xl mx-auto leading-relaxed">
+            비싸서 망설일 제품이 아니라,<br />
+            <strong className="text-primary">싸게 사기엔<br />
+            아까운 기술</strong>
           </p>
         </div>
 
