@@ -233,8 +233,7 @@ export default function LandingTest() {
         <section className="py-16 bg-muted/30">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-12">
-              <span className="text-sm font-semibold text-primary uppercase tracking-wide">체감 효과</span>
-              <h2 className="text-3xl sm:text-4xl font-bold text-foreground mt-4 mb-6 max-w-2xl lg:max-w-4xl mx-auto leading-relaxed">
+              <h2 className="text-3xl sm:text-4xl font-bold text-foreground mb-6 max-w-2xl lg:max-w-4xl mx-auto leading-relaxed">
                 3분 만에<br className="lg:hidden" />
                 느껴지는 변화
               </h2>
@@ -254,8 +253,7 @@ export default function LandingTest() {
         <section className="py-24 bg-background">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-16">
-              <span className="text-sm font-semibold text-primary uppercase tracking-wide">사용 방법</span>
-              <h2 className="text-3xl sm:text-4xl font-bold text-foreground mt-4 mb-6 max-w-2xl lg:max-w-4xl mx-auto leading-relaxed">
+              <h2 className="text-3xl sm:text-4xl font-bold text-foreground mb-6 max-w-2xl lg:max-w-4xl mx-auto leading-relaxed">
                 간편한<br className="lg:hidden" />
                 5단계 사용법
               </h2>
@@ -345,8 +343,7 @@ export default function LandingTest() {
         <section className="py-16 bg-muted/30">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-12">
-              <span className="text-sm font-semibold text-primary uppercase tracking-wide">적용 부위</span>
-              <h2 className="text-3xl sm:text-4xl font-bold text-foreground mt-4 mb-6 leading-relaxed">
+              <h2 className="text-3xl sm:text-4xl font-bold text-foreground mb-6 leading-relaxed">
                 전신 어디든<br />
                 편안하게
               </h2>
@@ -370,8 +367,7 @@ export default function LandingTest() {
         <section className="py-24 bg-background">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-16">
-              <span className="text-sm font-semibold text-primary uppercase tracking-wide">과학적 검증</span>
-              <h2 className="text-3xl sm:text-4xl font-bold text-foreground mt-4 mb-6 leading-relaxed">
+              <h2 className="text-3xl sm:text-4xl font-bold text-foreground mb-6 leading-relaxed">
                 임상 데이터로<br />
                 입증된 효과
               </h2>
@@ -476,8 +472,7 @@ export default function LandingTest() {
         <section className="py-24 bg-muted/30">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-16">
-              <span className="text-sm font-semibold text-primary uppercase tracking-wide">신뢰와 안전성</span>
-              <h2 className="text-3xl sm:text-4xl font-bold text-foreground mt-4 mb-6">
+              <h2 className="text-3xl sm:text-4xl font-bold text-foreground mb-6">
                 특허 및 인증 현황
               </h2>
               <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
@@ -543,8 +538,7 @@ export default function LandingTest() {
         <section className="py-24 bg-background">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-16">
-              <span className="text-sm font-semibold text-primary uppercase tracking-wide">자주 묻는 질문</span>
-              <h2 className="text-3xl sm:text-4xl font-bold text-foreground mt-4 mb-6 leading-relaxed">
+              <h2 className="text-3xl sm:text-4xl font-bold text-foreground mb-6 leading-relaxed">
                 궁금하신 점을<br />
                 해결해드립니다
               </h2>

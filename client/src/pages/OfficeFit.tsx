@@ -359,8 +359,7 @@ export default function OfficeFit() {
                     <div className="w-20 h-20 rounded-2xl bg-gradient-to-br from-primary/20 to-primary/10 flex items-center justify-center mx-auto mb-6">
                       <Award className="h-10 w-10 text-primary" />
                     </div>
-                    <h3 className="text-2xl font-bold text-foreground mb-2">Feature</h3>
-                    <p className="text-sm text-primary font-semibold uppercase tracking-wide">특징</p>
+                    <h3 className="text-2xl font-bold text-foreground">특징</h3>
                   </div>
                   <ul className="space-y-4">
                     <li className="flex items-start gap-3">
@@ -385,8 +384,7 @@ export default function OfficeFit() {
                     <div className="w-20 h-20 rounded-2xl bg-gradient-to-br from-primary/30 to-primary/20 flex items-center justify-center mx-auto mb-6">
                       <Zap className="h-10 w-10 text-primary" />
                     </div>
-                    <h3 className="text-2xl font-bold text-foreground mb-2">Advantage</h3>
-                    <p className="text-sm text-primary font-semibold uppercase tracking-wide">장점</p>
+                    <h3 className="text-2xl font-bold text-foreground">장점</h3>
                   </div>
                   <ul className="space-y-4">
                     <li className="flex items-start gap-3">
@@ -411,8 +409,7 @@ export default function OfficeFit() {
                     <div className="w-20 h-20 rounded-2xl bg-gradient-to-br from-primary/20 to-primary/10 flex items-center justify-center mx-auto mb-6">
                       <TrendingUp className="h-10 w-10 text-primary" />
                     </div>
-                    <h3 className="text-2xl font-bold text-foreground mb-2">Benefit</h3>
-                    <p className="text-sm text-primary font-semibold uppercase tracking-wide">혜택</p>
+                    <h3 className="text-2xl font-bold text-foreground">혜택</h3>
                   </div>
                   <ul className="space-y-4">
                     <li className="flex items-start gap-3">
@@ -449,9 +446,6 @@ export default function OfficeFit() {
             <div className="grid md:grid-cols-3 gap-8 mb-12">
               <Card className="hover-elevate transition-all duration-300 border-2">
                 <CardContent className="p-8">
-                  <div className="mb-6">
-                    <span className="text-xs font-bold text-muted-foreground uppercase tracking-wider">Before</span>
-                  </div>
                   <p className="text-foreground italic text-lg mb-6 leading-relaxed">
                     "오후만 되면 목이 돌덩이처럼 무겁고 집중이 안 됐어요..."
                   </p>
@@ -461,9 +455,6 @@ export default function OfficeFit() {
 
               <Card className="hover-elevate transition-all duration-300 border-2 border-primary/40 bg-gradient-to-br from-primary/10 to-primary/5">
                 <CardContent className="p-8">
-                  <div className="mb-6">
-                    <span className="text-xs font-bold text-primary uppercase tracking-wider">Bridge</span>
-                  </div>
                   <p className="text-foreground font-bold text-lg mb-6 leading-relaxed">
                     Ultra Fit/Power 1장으로 루틴 완성
                   </p>
@@ -473,9 +464,6 @@ export default function OfficeFit() {
 
               <Card className="hover-elevate transition-all duration-300 border-2">
                 <CardContent className="p-8">
-                  <div className="mb-6">
-                    <span className="text-xs font-bold text-primary uppercase tracking-wider">After</span>
-                  </div>
                   <p className="text-foreground italic text-lg mb-6 leading-relaxed">
                     "붙이고 3분, 목이 풀리니 보고서가 술술 나왔어요!"
                   </p>
@@ -551,7 +539,6 @@ export default function OfficeFit() {
           <div className="absolute inset-0 bg-grid-pattern opacity-5" />
           <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <div className="mb-12">
-              <span className="inline-block text-sm font-bold text-primary uppercase tracking-wider px-4 py-2 bg-primary/10 rounded-full mb-6">#3분집중 챌린지</span>
               <h2 className="text-4xl sm:text-5xl font-bold text-foreground mb-6">
                 업무 전 3분,<br />우리 팀의 비밀 루틴
               </h2>
