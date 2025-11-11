@@ -57,13 +57,13 @@ export default function TestimonialsSection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <span className="text-sm font-semibold text-primary uppercase tracking-wide">고객 후기</span>
-          <h2 className="text-3xl sm:text-4xl font-bold text-foreground mt-4 mb-6 max-w-2xl mx-auto leading-relaxed">
-            "3분의 체감"이 그들의<br />
+          <h2 className="text-3xl sm:text-4xl font-bold text-foreground mt-4 mb-6 max-w-2xl lg:max-w-4xl mx-auto leading-relaxed">
+            "3분의 체감"이 그들의<br className="lg:hidden" />
             하루를 바꿉니다
           </h2>
-          <p className="text-lg text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-            직장인, 간호사, 디자이너, 운전사,<br />
-            미용사, 시니어까지 비싸도,<br />
+          <p className="text-lg text-muted-foreground max-w-3xl lg:max-w-5xl mx-auto leading-relaxed">
+            직장인, 간호사, 디자이너, 운전사,<br className="lg:hidden" />
+            미용사, 시니어까지 비싸도,<br className="lg:hidden" />
             진짜 효과를 찾는 사람들의 선택
           </p>
         </div>

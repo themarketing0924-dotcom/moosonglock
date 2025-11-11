@@ -234,8 +234,8 @@ export default function LandingTest() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-12">
               <span className="text-sm font-semibold text-primary uppercase tracking-wide">체감 효과</span>
-              <h2 className="text-3xl sm:text-4xl font-bold text-foreground mt-4 mb-6 leading-relaxed">
-                3분 만에<br />
+              <h2 className="text-3xl sm:text-4xl font-bold text-foreground mt-4 mb-6 max-w-2xl lg:max-w-4xl mx-auto leading-relaxed">
+                3분 만에<br className="lg:hidden" />
                 느껴지는 변화
               </h2>
             </div>
@@ -255,12 +255,12 @@ export default function LandingTest() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-16">
               <span className="text-sm font-semibold text-primary uppercase tracking-wide">사용 방법</span>
-              <h2 className="text-3xl sm:text-4xl font-bold text-foreground mt-4 mb-6 leading-relaxed">
-                간편한<br />
+              <h2 className="text-3xl sm:text-4xl font-bold text-foreground mt-4 mb-6 max-w-2xl lg:max-w-4xl mx-auto leading-relaxed">
+                간편한<br className="lg:hidden" />
                 5단계 사용법
               </h2>
-              <p className="text-lg text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-                누구나 쉽게 따라할 수 있는<br />
+              <p className="text-lg text-muted-foreground max-w-2xl lg:max-w-5xl mx-auto leading-relaxed">
+                누구나 쉽게 따라할 수 있는<br className="lg:hidden" />
                 간단한 과정으로 3분 내 체감을 경험하세요
               </p>
             </div>

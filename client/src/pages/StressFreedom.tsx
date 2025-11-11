@@ -153,8 +153,9 @@ export default function StressFreedom() {
         <section className="py-20 bg-muted/30">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-16">
-              <h2 className="text-3xl sm:text-4xl font-bold text-foreground mb-6">
-                관자놀이 집중 루틴
+              <h2 className="text-3xl sm:text-4xl font-bold text-foreground mb-6 max-w-2xl lg:max-w-4xl mx-auto leading-relaxed">
+                관자놀이<br className="lg:hidden" />
+                집중 루틴
               </h2>
             </div>
 

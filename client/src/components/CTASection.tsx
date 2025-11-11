@@ -21,15 +21,15 @@ export default function CTASection() {
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl mx-auto text-center space-y-8">
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-foreground leading-relaxed">
-            3분 안에<br />
-            달라지는 이유,<br />
+            3분 안에<br className="lg:hidden" />
+            달라지는 이유,<br className="lg:hidden" />
             <span className="text-primary">직접 느껴보세요</span>
           </h2>
 
           <p className="text-lg sm:text-xl text-muted-foreground leading-relaxed">
-            무료 샘플로 첫 체험,<br />
-            본품은 느낀 후에 결정하세요.<br />
-            비싸도, 진짜 효과가 있다면<br />
+            무료 샘플로 첫 체험,<br className="lg:hidden" />
+            본품은 느낀 후에 결정하세요.<br className="lg:hidden" />
+            비싸도, 진짜 효과가 있다면<br className="lg:hidden" />
             합리적이죠.
           </p>
 
