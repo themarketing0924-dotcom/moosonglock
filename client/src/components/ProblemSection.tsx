@@ -13,10 +13,6 @@ export default function ProblemSection() {
     <section className="py-24 bg-muted/30">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <div className="inline-flex items-center gap-2 mb-4">
-            <AlertCircle className="h-6 w-6 text-primary" />
-            <span className="text-sm font-semibold text-primary uppercase tracking-wide">문제 인식</span>
-          </div>
           <h2 className="text-3xl sm:text-4xl font-bold text-foreground mb-6 max-w-2xl lg:max-w-4xl mx-auto leading-relaxed">
             이런 고민,<br className="lg:hidden" />
             하고 계신가요?

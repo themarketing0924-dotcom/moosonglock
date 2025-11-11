@@ -13,8 +13,7 @@ export default function ComparisonTable() {
     <section className="py-24">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <span className="text-sm font-semibold text-primary uppercase tracking-wide">비교 분석</span>
-          <h2 className="text-3xl sm:text-4xl font-bold text-foreground mt-4 mb-6 max-w-xl lg:max-w-3xl mx-auto leading-relaxed">
+          <h2 className="text-3xl sm:text-4xl font-bold text-foreground mb-6 max-w-xl lg:max-w-3xl mx-auto leading-relaxed">
             왜<br className="lg:hidden" />
             울트라무송인가?
           </h2>

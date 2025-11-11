@@ -214,8 +214,7 @@ export default function SeniorPower() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid md:grid-cols-2 gap-12 items-center">
               <div>
-                <span className="text-sm font-semibold text-primary uppercase tracking-wide">Premium Package</span>
-                <h2 className="text-4xl sm:text-5xl font-bold text-foreground mt-4 mb-6">
+                <h2 className="text-4xl sm:text-5xl font-bold text-foreground mb-6">
                   Ultra Power<br />프리미엄 패키지
                 </h2>
                 <p className="text-lg text-muted-foreground mb-8 leading-relaxed">
@@ -263,8 +262,7 @@ export default function SeniorPower() {
         <section className="py-24 bg-muted/30">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-16">
-              <span className="text-sm font-semibold text-primary uppercase tracking-wide">Clinical Evidence</span>
-              <h2 className="text-4xl sm:text-5xl font-bold text-foreground mt-4 mb-6">
+              <h2 className="text-4xl sm:text-5xl font-bold text-foreground mb-6">
                 연구 데이터가<br />증명합니다
               </h2>
             </div>
@@ -352,8 +350,7 @@ export default function SeniorPower() {
         <section className="py-24 bg-background">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-16">
-              <span className="text-sm font-semibold text-primary uppercase tracking-wide">핵심 기술</span>
-              <h2 className="text-3xl sm:text-4xl font-bold text-foreground mt-4 mb-6">
+              <h2 className="text-3xl sm:text-4xl font-bold text-foreground mb-6">
                 Ultra Power 핵심 포인트
               </h2>
             </div>
@@ -501,8 +498,7 @@ export default function SeniorPower() {
         <section className="py-24 bg-background">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-16">
-              <span className="text-sm font-semibold text-primary uppercase tracking-wide">신뢰와 안전</span>
-              <h2 className="text-3xl sm:text-4xl font-bold text-foreground mt-4 mb-6">
+              <h2 className="text-3xl sm:text-4xl font-bold text-foreground mb-6">
                 검증된 품질과 안전성
               </h2>
             </div>

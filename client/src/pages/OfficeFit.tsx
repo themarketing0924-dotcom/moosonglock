@@ -147,8 +147,7 @@ export default function OfficeFit() {
         <section className="py-20 bg-muted/30">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-16">
-              <span className="text-sm font-semibold text-primary uppercase tracking-wide">Problem → Agitation → Solution</span>
-              <h2 className="text-4xl sm:text-5xl font-bold text-foreground mt-4 mb-6 leading-relaxed">
+              <h2 className="text-4xl sm:text-5xl font-bold text-foreground mb-6 leading-relaxed">
                 왜 어깨·목이 풀리면<br />
                 집중이 살아날까요?
               </h2>
@@ -209,8 +208,7 @@ export default function OfficeFit() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid md:grid-cols-2 gap-12 items-center">
               <div>
-                <span className="text-sm font-semibold text-primary uppercase tracking-wide">Premium Package</span>
-                <h2 className="text-4xl sm:text-5xl font-bold text-foreground mt-4 mb-6">
+                <h2 className="text-4xl sm:text-5xl font-bold text-foreground mb-6">
                   Ultra Fit<br />프리미엄 패키지
                 </h2>
                 <p className="text-lg text-muted-foreground mb-8 leading-relaxed">
@@ -258,8 +256,7 @@ export default function OfficeFit() {
         <section className="py-24 bg-muted/30">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-16">
-              <span className="text-sm font-semibold text-primary uppercase tracking-wide">Clinical Evidence</span>
-              <h2 className="text-4xl sm:text-5xl font-bold text-foreground mt-4 mb-6">
+              <h2 className="text-4xl sm:text-5xl font-bold text-foreground mb-6">
                 연구 데이터가<br />증명합니다
               </h2>
             </div>
@@ -347,8 +344,7 @@ export default function OfficeFit() {
         <section className="py-24 bg-background">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-20">
-              <span className="text-sm font-semibold text-primary uppercase tracking-wide">Feature · Advantage · Benefit</span>
-              <h2 className="text-4xl sm:text-5xl font-bold text-foreground mt-4 mb-6">
+              <h2 className="text-4xl sm:text-5xl font-bold text-foreground mb-6">
                 Ultra Fit · Ultra Power<br />핵심 포인트
               </h2>
               <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
@@ -442,8 +438,7 @@ export default function OfficeFit() {
         <section className="py-20 bg-gradient-to-br from-muted/40 to-muted/20">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-16">
-              <span className="text-sm font-semibold text-primary uppercase tracking-wide">Before → Bridge → After</span>
-              <h2 className="text-4xl sm:text-5xl font-bold text-foreground mt-4 mb-6">
+              <h2 className="text-4xl sm:text-5xl font-bold text-foreground mb-6">
                 실제 사용자들의 변화
               </h2>
               <p className="text-xl text-muted-foreground">
@@ -503,8 +498,7 @@ export default function OfficeFit() {
         <section className="py-24 bg-background">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-20">
-              <span className="text-sm font-semibold text-primary uppercase tracking-wide">Trust & Safety</span>
-              <h2 className="text-4xl sm:text-5xl font-bold text-foreground mt-4 mb-6">
+              <h2 className="text-4xl sm:text-5xl font-bold text-foreground mb-6">
                 검증된 품질과 안전성
               </h2>
               <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
