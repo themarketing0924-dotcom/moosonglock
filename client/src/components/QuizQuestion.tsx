@@ -1,4 +1,3 @@
-import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 
 interface QuizQuestionProps {
@@ -6,11 +5,23 @@ interface QuizQuestionProps {
   options: { value: string; label: string }[];
   onSelect: (value: string) => void;
   selectedValue?: string;
+  image?: string;
 }
 
-export default function QuizQuestion({ question, options, onSelect, selectedValue }: QuizQuestionProps) {
+export default function QuizQuestion({ question, options, onSelect, selectedValue, image }: QuizQuestionProps) {
   return (
     <div className="space-y-6">
+      {image && (
+        <div className="mb-8 rounded-xl overflow-hidden shadow-lg">
+          <img 
+            src={image} 
+            alt={question}
+            className="w-full h-auto object-cover"
+            data-testid="img-quiz-question"
+          />
+        </div>
+      )}
+      
       <h2 className="text-2xl sm:text-3xl font-bold text-foreground text-center mb-8">
         {question}
       </h2>

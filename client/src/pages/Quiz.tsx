@@ -6,11 +6,17 @@ import QuizQuestion from "@/components/QuizQuestion";
 import { Button } from "@/components/ui/button";
 import { Progress } from "@/components/ui/progress";
 import { ArrowLeft, ArrowRight } from "lucide-react";
+import painAreasImg from "@assets/generated_images/Body_pain_areas_diagram_53ac4336.png";
+import postureImg from "@assets/generated_images/Sitting_posture_duration_6ac7267a.png";
+import discomfortImg from "@assets/generated_images/Discomfort_types_icons_b1362599.png";
+import jobTypesImg from "@assets/generated_images/Job_types_illustration_e4294ef3.png";
+import solutionsImg from "@assets/generated_images/Pain_management_solutions_4f8e05c2.png";
 
 const questions = [
   {
     id: "painArea",
     question: "주로 어떤 부위가 뻐근하거나 아프신가요?",
+    image: painAreasImg,
     options: [
       { value: "neck", label: "목·어깨" },
       { value: "back", label: "허리" },
@@ -22,6 +28,7 @@ const questions = [
   {
     id: "postureDuration",
     question: "하루 평균 같은 자세로 있는 시간은?",
+    image: postureImg,
     options: [
       { value: "short", label: "3시간 미만" },
       { value: "medium", label: "3~6시간" },
@@ -31,6 +38,7 @@ const questions = [
   {
     id: "discomfortType",
     question: "통증으로 인한 불편함은?",
+    image: discomfortImg,
     options: [
       { value: "sleep", label: "수면" },
       { value: "focus", label: "집중력" },
@@ -42,6 +50,7 @@ const questions = [
   {
     id: "jobType",
     question: "어떤 직업군에 속하시나요?",
+    image: jobTypesImg,
     options: [
       { value: "office", label: "사무직" },
       { value: "driver", label: "운전·배송" },
@@ -53,6 +62,7 @@ const questions = [
   {
     id: "currentSolution",
     question: "현재 사용 중인 통증 관리법이 있으신가요?",
+    image: solutionsImg,
     options: [
       { value: "patch", label: "파스" },
       { value: "heat", label: "찜질팩" },
@@ -119,6 +129,7 @@ export default function Quiz() {
             options={currentQuestion.options}
             onSelect={handleSelect}
             selectedValue={answers[currentQuestion.id]}
+            image={currentQuestion.image}
           />
 
           <div className="flex justify-between mt-12">
