@@ -52,11 +52,11 @@ export default function HowToUse() {
                 패치 사용 설명서
               </span>
               <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold text-foreground mb-8 leading-tight">
-                울트라무송 3분패치<br />
-                <span className="text-primary">사용 안내</span>
+                올바른 사용법,<br />
+                <span className="text-primary">3분 안에 체감하는 차이</span>
               </h1>
               <p className="text-xl sm:text-2xl text-muted-foreground leading-relaxed">
-                안전하고 효과적인 사용을 위한 가이드
+                안전하고<br className="sm:hidden" /> 효과적인<br className="sm:hidden" /> 사용 가이드
               </p>
             </div>
           </div>
@@ -72,8 +72,11 @@ export default function HowToUse() {
                 </div>
               </div>
               <div>
-                <h2 className="text-3xl font-bold text-destructive mb-2" data-testid="heading-warnings">주의 / 경고</h2>
-                <p className="text-base text-destructive/80 font-medium">사용 전 반드시 확인하세요</p>
+                <h2 className="text-3xl font-bold text-destructive mb-2" data-testid="heading-warnings">
+                  사용 전<br />
+                  <span className="text-2xl">반드시 확인하세요</span>
+                </h2>
+                <p className="text-base text-destructive/80 font-medium">안전한 사용을 위한<br className="sm:hidden" /> 필수 주의사항</p>
               </div>
             </div>
 
@@ -145,8 +148,13 @@ export default function HowToUse() {
         <section className="py-16 bg-muted/30">
           <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-12">
-              <h2 className="text-4xl font-bold text-foreground mb-4" data-testid="heading-basic-usage">패치 사용 방법</h2>
-              <p className="text-lg text-muted-foreground">효과적이고 안전한 사용을 위한 기본 지침</p>
+              <h2 className="text-4xl font-bold text-foreground mb-4" data-testid="heading-basic-usage">
+                누구나<br className="sm:hidden" /> 쉽게 따라하는<br />
+                패치 사용법
+              </h2>
+              <p className="text-lg text-muted-foreground">
+                효과적이고<br className="sm:hidden" /> 안전한<br className="sm:hidden" /> 4가지 기본 지침
+              </p>
             </div>
 
             <div className="grid md:grid-cols-2 gap-6">
@@ -221,8 +229,13 @@ export default function HowToUse() {
         <section className="py-16 bg-background border-t">
           <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-12">
-              <h2 className="text-4xl font-bold text-foreground mb-4" data-testid="heading-patch-sizes">제품별 패치 사이즈</h2>
-              <p className="text-lg text-muted-foreground">증상과 부위에 맞는 크기를 선택하세요</p>
+              <h2 className="text-4xl font-bold text-foreground mb-4" data-testid="heading-patch-sizes">
+                내 통증엔<br className="sm:hidden" /> 어떤 크기?<br />
+                부위별 최적 사이즈
+              </h2>
+              <p className="text-lg text-muted-foreground">
+                목부터 발끝까지,<br className="sm:hidden" /> 정확한<br className="sm:hidden" /> 선택 가이드
+              </p>
             </div>
 
             <div className="grid md:grid-cols-2 gap-6">
@@ -325,8 +338,13 @@ export default function HowToUse() {
         <section className="py-16 bg-muted/30">
           <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-12">
-              <h2 className="text-4xl font-bold text-foreground mb-4" data-testid="heading-positions">추천 부착 위치</h2>
-              <p className="text-lg text-muted-foreground">증상에 맞는 부위를 선택하여 부착하세요</p>
+              <h2 className="text-4xl font-bold text-foreground mb-4" data-testid="heading-positions">
+                통증 부위별<br />
+                정확한 부착 위치 8곳
+              </h2>
+              <p className="text-lg text-muted-foreground">
+                혈자리와<br className="sm:hidden" /> 통증 중심점을<br className="sm:hidden" /> 찾는 법
+              </p>
             </div>
 
             <div className="grid lg:grid-cols-2 gap-12">
@@ -474,8 +492,13 @@ export default function HowToUse() {
         <section className="py-16 bg-muted/30">
           <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-12">
-              <h2 className="text-4xl font-bold text-foreground mb-4" data-testid="heading-detailed-steps">상세 사용 단계</h2>
-              <p className="text-lg text-muted-foreground">최적의 효과를 위한 4단계 가이드</p>
+              <h2 className="text-4xl font-bold text-foreground mb-4" data-testid="heading-detailed-steps">
+                준비부터<br className="sm:hidden" /> 제거까지<br />
+                4단계 완벽 가이드
+              </h2>
+              <p className="text-lg text-muted-foreground">
+                사진과<br className="sm:hidden" /> 함께 보는<br className="sm:hidden" /> 상세 설명서
+              </p>
             </div>
 
             <div className="grid md:grid-cols-2 gap-8">
@@ -489,8 +512,12 @@ export default function HowToUse() {
                       </div>
                     </div>
                     <div>
-                      <h3 className="text-2xl font-bold text-foreground mb-2">부위 준비</h3>
-                      <p className="text-sm text-muted-foreground">깨끗하고 건조한 피부 확보</p>
+                      <h3 className="text-2xl font-bold text-foreground mb-2">
+                        부위<br className="sm:hidden" /> 준비
+                      </h3>
+                      <p className="text-sm text-muted-foreground">
+                        깨끗하고<br className="sm:hidden" /> 건조한<br className="sm:hidden" /> 피부 만들기
+                      </p>
                     </div>
                   </div>
                   
@@ -526,8 +553,12 @@ export default function HowToUse() {
                       </div>
                     </div>
                     <div>
-                      <h3 className="text-2xl font-bold text-foreground mb-2">패치 부착</h3>
-                      <p className="text-sm text-muted-foreground">정확한 위치에 밀착</p>
+                      <h3 className="text-2xl font-bold text-foreground mb-2">
+                        패치<br className="sm:hidden" /> 부착
+                      </h3>
+                      <p className="text-sm text-muted-foreground">
+                        정확한<br className="sm:hidden" /> 위치에<br className="sm:hidden" /> 완벽 밀착
+                      </p>
                     </div>
                   </div>
                   
@@ -563,8 +594,12 @@ export default function HowToUse() {
                       </div>
                     </div>
                     <div>
-                      <h3 className="text-2xl font-bold text-foreground mb-2">효과 체험</h3>
-                      <p className="text-sm text-muted-foreground">3분 이내 편안함 시작</p>
+                      <h3 className="text-2xl font-bold text-foreground mb-2">
+                        효과<br className="sm:hidden" /> 체험
+                      </h3>
+                      <p className="text-sm text-muted-foreground">
+                        3분 안에<br className="sm:hidden" /> 시작되는<br className="sm:hidden" /> 변화
+                      </p>
                     </div>
                   </div>
                   
@@ -600,8 +635,12 @@ export default function HowToUse() {
                       </div>
                     </div>
                     <div>
-                      <h3 className="text-2xl font-bold text-foreground mb-2">제거 및 관리</h3>
-                      <p className="text-sm text-muted-foreground">부드러운 제거 후 피부 케어</p>
+                      <h3 className="text-2xl font-bold text-foreground mb-2">
+                        제거<br className="sm:hidden" /> 관리
+                      </h3>
+                      <p className="text-sm text-muted-foreground">
+                        부드럽게<br className="sm:hidden" /> 떼고<br className="sm:hidden" /> 피부 케어
+                      </p>
                     </div>
                   </div>
                   
@@ -674,10 +713,11 @@ export default function HowToUse() {
         <section className="py-16 bg-gradient-to-br from-primary/10 via-background to-background">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <h2 className="text-3xl sm:text-4xl font-bold text-foreground mb-4">
-              올바른 사용법으로 3분 안에 차이를 경험하세요
+              지금,<br className="sm:hidden" /> 무료 샘플로<br />
+              3분의 차이를 경험하세요
             </h2>
             <p className="text-lg text-muted-foreground mb-8 leading-relaxed">
-              무료 샘플을 신청하고 직접 확인해보세요
+              신청하고<br className="sm:hidden" /> 직접<br className="sm:hidden" /> 확인해보세요
             </p>
             <Link href="/sample">
               <Button size="lg" data-testid="button-sample-request">
