@@ -100,10 +100,10 @@ export default function Testimonials() {
         {/* Hero Section */}
         <section className="py-16 bg-gradient-to-b from-primary/5 to-background">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <h1 className="text-4xl sm:text-5xl font-bold text-foreground mb-6">
+            <h1 className="text-4xl sm:text-5xl font-bold text-foreground mb-6" data-testid="heading-hero">
               고객 후기
             </h1>
-            <p className="text-lg sm:text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
+            <p className="text-lg sm:text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed" data-testid="text-hero-description">
               MOOSONGROCK 3MIN PATCH를<br className="sm:hidden" />
               직접 사용한 고객들의<br className="sm:hidden" />
               진솔한 이야기
@@ -116,15 +116,15 @@ export default function Testimonials() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid sm:grid-cols-3 gap-8">
               {stats.map((stat, index) => (
-                <Card key={index} className="text-center">
+                <Card key={index} className="text-center" data-testid={`card-stat-${index}`}>
                   <CardContent className="p-8">
                     <div className="flex justify-center mb-4">
                       <div className="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center">
                         <stat.icon className="h-8 w-8 text-primary" />
                       </div>
                     </div>
-                    <div className="text-3xl font-bold text-foreground mb-2">{stat.value}</div>
-                    <div className="text-sm text-muted-foreground">{stat.label}</div>
+                    <div className="text-3xl font-bold text-foreground mb-2" data-testid={`text-stat-value-${index}`}>{stat.value}</div>
+                    <div className="text-sm text-muted-foreground" data-testid={`text-stat-label-${index}`}>{stat.label}</div>
                   </CardContent>
                 </Card>
               ))}
@@ -136,11 +136,11 @@ export default function Testimonials() {
         <section className="py-24 bg-background">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-16">
-              <h2 className="text-3xl sm:text-4xl font-bold text-foreground mb-6">
+              <h2 className="text-3xl sm:text-4xl font-bold text-foreground mb-6" data-testid="heading-video-testimonials">
                 영상으로 보는<br className="sm:hidden" />
                 실제 고객 후기
               </h2>
-              <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
+              <p className="text-lg text-muted-foreground max-w-3xl mx-auto" data-testid="text-video-description">
                 직접 경험한 분들의<br className="sm:hidden" />
                 생생한 후기를<br className="sm:hidden" />
                 영상으로 확인하세요
@@ -149,11 +149,11 @@ export default function Testimonials() {
 
             <div className="grid md:grid-cols-2 gap-8 lg:gap-12 max-w-5xl mx-auto">
               {videoTestimonials.map((video) => (
-                <Card key={video.id} className="overflow-hidden">
+                <Card key={video.id} className="overflow-hidden" data-testid={`card-video-${video.id}`}>
                   <CardContent className="p-6">
                     <div className="mb-4">
-                      <h3 className="text-xl font-bold text-foreground mb-2">{video.title}</h3>
-                      <p className="text-sm text-muted-foreground">{video.description}</p>
+                      <h3 className="text-xl font-bold text-foreground mb-2" data-testid={`heading-video-title-${video.id}`}>{video.title}</h3>
+                      <p className="text-sm text-muted-foreground" data-testid={`text-video-description-${video.id}`}>{video.description}</p>
                     </div>
                     
                     {/* YouTube Shorts Embed - 9:16 Aspect Ratio */}
@@ -179,11 +179,11 @@ export default function Testimonials() {
         <section className="py-24 bg-muted/30">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-16">
-              <h2 className="text-3xl sm:text-4xl font-bold text-foreground mb-6">
+              <h2 className="text-3xl sm:text-4xl font-bold text-foreground mb-6" data-testid="heading-text-testimonials">
                 실제 사용자<br className="sm:hidden" />
                 생생 후기
               </h2>
-              <p className="text-lg text-muted-foreground">
+              <p className="text-lg text-muted-foreground" data-testid="text-text-description">
                 다양한 분야에서<br className="sm:hidden" />
                 활동하시는 고객들의<br className="sm:hidden" />
                 진솔한 경험담
@@ -192,7 +192,7 @@ export default function Testimonials() {
 
             <div className="grid md:grid-cols-2 gap-8">
               {textTestimonials.map((testimonial, index) => (
-                <Card key={index} className="hover-elevate">
+                <Card key={index} className="hover-elevate" data-testid={`card-testimonial-${index}`}>
                   <CardContent className="p-8">
                     <div className="flex items-start gap-4 mb-6">
                       <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0">
@@ -200,11 +200,11 @@ export default function Testimonials() {
                       </div>
                       <div className="flex-1">
                         <div className="flex items-center gap-2 mb-1">
-                          <h3 className="font-bold text-foreground">{testimonial.name}</h3>
-                          <span className="text-sm text-muted-foreground">({testimonial.age})</span>
+                          <h3 className="font-bold text-foreground" data-testid={`text-testimonial-name-${index}`}>{testimonial.name}</h3>
+                          <span className="text-sm text-muted-foreground" data-testid={`text-testimonial-age-${index}`}>({testimonial.age})</span>
                         </div>
-                        <p className="text-sm text-muted-foreground mb-2">{testimonial.occupation}</p>
-                        <div className="flex gap-0.5">
+                        <p className="text-sm text-muted-foreground mb-2" data-testid={`text-testimonial-occupation-${index}`}>{testimonial.occupation}</p>
+                        <div className="flex gap-0.5" data-testid={`rating-testimonial-${index}`}>
                           {[...Array(testimonial.rating)].map((_, i) => (
                             <Star key={i} className="h-4 w-4 fill-primary text-primary" />
                           ))}
@@ -212,14 +212,14 @@ export default function Testimonials() {
                       </div>
                     </div>
                     
-                    <p className="text-muted-foreground leading-relaxed mb-4">
+                    <p className="text-muted-foreground leading-relaxed mb-4" data-testid={`text-testimonial-comment-${index}`}>
                       "{testimonial.comment}"
                     </p>
                     
                     <div className="pt-4 border-t">
                       <div className="inline-flex items-center gap-2 px-3 py-1 bg-primary/5 rounded-full">
                         <div className="w-2 h-2 rounded-full bg-primary" />
-                        <span className="text-sm font-medium text-primary">{testimonial.effect}</span>
+                        <span className="text-sm font-medium text-primary" data-testid={`text-testimonial-effect-${index}`}>{testimonial.effect}</span>
                       </div>
                     </div>
                   </CardContent>
@@ -232,11 +232,11 @@ export default function Testimonials() {
         {/* CTA Section */}
         <section className="py-24 bg-gradient-to-r from-primary/10 to-primary/5">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <h2 className="text-3xl sm:text-4xl font-bold text-foreground mb-6">
+            <h2 className="text-3xl sm:text-4xl font-bold text-foreground mb-6" data-testid="heading-cta">
               당신도 3분 만에<br className="sm:hidden" />
               변화를 경험하세요
             </h2>
-            <p className="text-lg text-muted-foreground mb-8 max-w-2xl mx-auto">
+            <p className="text-lg text-muted-foreground mb-8 max-w-2xl mx-auto" data-testid="text-cta-description">
               50,000명이 넘는 고객들이<br className="sm:hidden" />
               이미 경험한<br className="sm:hidden" />
               MOOSONGROCK의 놀라운 효과
