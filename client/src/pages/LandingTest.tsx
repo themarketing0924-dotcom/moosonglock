@@ -176,7 +176,7 @@ export default function LandingTest() {
           <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-12">
               <div className="inline-block mb-4 px-4 py-2 bg-primary/10 rounded-full backdrop-blur-sm">
-                <span className="text-sm font-semibold text-primary">A/B 테스트 랜딩 페이지</span>
+                <span className="text-sm font-semibold text-primary">종합 케어형 솔루션</span>
               </div>
               <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold text-foreground mb-6">
                 울트라무송 3분패치

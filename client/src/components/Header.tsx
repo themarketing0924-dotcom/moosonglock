@@ -12,6 +12,7 @@ export default function Header() {
     { path: "/senior-power", label: "중장년 만성형", subtitle: "Ultra Power" },
     { path: "/active-boost", label: "활동형 직업군", subtitle: "Ultra Boost" },
     { path: "/stress-freedom", label: "스트레스형", subtitle: "Ultra Freedom" },
+    { path: "/landing-test", label: "종합 케어형", subtitle: "Ultra Complete" },
   ];
 
   return (
@@ -66,9 +67,6 @@ export default function Header() {
             </Link>
             <Link href="/sample" className="text-xs md:text-sm text-foreground hover-elevate px-2 md:px-3 py-2 rounded-md" data-testid="link-nav-sample">
               샘플신청
-            </Link>
-            <Link href="/landing-test" className="text-xs md:text-sm text-primary hover-elevate px-2 md:px-3 py-2 rounded-md border border-primary/20 bg-primary/5" data-testid="link-nav-test">
-              테스트 페이지
             </Link>
           </nav>
 
@@ -125,9 +123,6 @@ export default function Header() {
               </Link>
               <Link href="/sample" className="px-4 py-2 text-sm hover-elevate rounded-md" data-testid="link-mobile-sample">
                 샘플신청
-              </Link>
-              <Link href="/landing-test" className="px-4 py-2 text-sm text-primary hover-elevate rounded-md border border-primary/20 bg-primary/5" data-testid="link-mobile-test">
-                테스트 페이지
               </Link>
               <Link href="/affiliate" className="px-4 py-2 text-sm hover-elevate rounded-md" data-testid="link-mobile-affiliate">
                 어필리에이트
