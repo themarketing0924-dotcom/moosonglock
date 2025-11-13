@@ -59,7 +59,7 @@ export default function PersonalLanding() {
         <div className="bg-gradient-to-r from-primary to-primary/80 text-white py-4">
           <div className="max-w-7xl mx-auto px-4 text-center">
             <p className="text-lg font-semibold">
-              ✨ <strong>{affiliate.name}</strong>님이 추천하는 울트라무송 3분패치 ✨
+              ✨ <strong>{affiliate.name}</strong>님이 추천하는 MOOSONGROCK 3MIN PATCH ✨
             </p>
             <p className="text-sm mt-1 opacity-90">
               신뢰할 수 있는 추천인을 통해 특별한 혜택을 받으세요
@@ -87,7 +87,7 @@ export default function PersonalLanding() {
                     {affiliate.name}님의 추천으로 여기까지 오셨네요!
                   </h3>
                   <p className="text-muted-foreground mb-6">
-                    신뢰할 수 있는 분의 추천을 통해 울트라무송 3분패치를 만나보세요.
+                    신뢰할 수 있는 분의 추천을 통해 MOOSONGROCK 3MIN PATCH를 만나보세요.
                     <br />
                     3분 만에 느껴지는 놀라운 변화를 경험하실 수 있습니다.
                   </p>

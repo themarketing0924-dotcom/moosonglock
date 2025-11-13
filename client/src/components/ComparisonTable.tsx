@@ -15,7 +15,7 @@ export default function ComparisonTable() {
         <div className="text-center mb-16">
           <h2 className="text-3xl sm:text-4xl font-bold text-foreground mb-6 max-w-xl lg:max-w-3xl mx-auto leading-relaxed">
             왜<br className="lg:hidden" />
-            울트라무송인가?
+            MOOSONGROCK인가?
           </h2>
           <p className="text-lg text-muted-foreground max-w-3xl lg:max-w-5xl mx-auto leading-relaxed">
             비싸서 망설일 제품이 아니라,<br className="lg:hidden" />
@@ -32,7 +32,7 @@ export default function ComparisonTable() {
                   <th className="py-4 px-6 text-left text-sm font-semibold text-muted-foreground">항목</th>
                   <th className="py-4 px-6 text-center text-sm font-semibold text-muted-foreground">경쟁제품</th>
                   <th className="py-4 px-6 text-center text-sm font-semibold text-primary bg-primary/5 rounded-t-lg">
-                    울트라무송 3분패치
+                    MOOSONGROCK 3MIN PATCH
                   </th>
                 </tr>
               </thead>

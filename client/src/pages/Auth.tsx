@@ -107,7 +107,7 @@ export default function Auth() {
       <Card className="w-full max-w-md">
         <CardHeader>
           <CardTitle className="text-2xl" data-testid="heading-auth">어필리에이트 시스템</CardTitle>
-          <CardDescription>울트라무송 3분패치 레퍼럴 마케팅</CardDescription>
+          <CardDescription>MOOSONGROCK 3MIN PATCH 레퍼럴 마케팅</CardDescription>
         </CardHeader>
         <CardContent>
           <Tabs defaultValue="login">

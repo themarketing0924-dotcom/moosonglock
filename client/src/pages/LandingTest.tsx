@@ -168,7 +168,7 @@ export default function LandingTest() {
           <div className="absolute inset-0 z-0">
             <img 
               src={heroImage} 
-              alt="울트라무송 3분패치 라이프스타일" 
+              alt="MOOSONGROCK 3MIN PATCH 라이프스타일" 
               className="w-full h-full object-cover opacity-20"
             />
             <div className="absolute inset-0 bg-gradient-to-br from-primary/20 via-background/80 to-primary/10" />
@@ -179,7 +179,7 @@ export default function LandingTest() {
                 <span className="text-sm font-semibold text-primary">종합 케어형 솔루션</span>
               </div>
               <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold text-foreground mb-6">
-                울트라무송 3분패치
+                MOOSONGROCK 3MIN PATCH
               </h1>
               <p className="text-xl text-muted-foreground mb-8 max-w-3xl mx-auto">
                 세계 유일 무송석 광물로 만든 혁신적인 통증 완화 패치<br />
@@ -198,7 +198,7 @@ export default function LandingTest() {
               <div className="max-w-md mx-auto mb-12">
                 <img 
                   src={productPackage} 
-                  alt="울트라무송 3분패치 제품" 
+                  alt="MOOSONGROCK 3MIN PATCH 제품" 
                   className="w-full rounded-2xl shadow-2xl"
                   data-testid="img-product-package"
                 />
@@ -543,7 +543,7 @@ export default function LandingTest() {
                 해결해드립니다
               </h2>
               <p className="text-lg text-muted-foreground leading-relaxed">
-                울트라무송 3분패치에 대해<br />
+                MOOSONGROCK 3MIN PATCH에 대해<br />
                 자주 묻는 질문과 답변입니다
               </p>
             </div>

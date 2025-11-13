@@ -13,8 +13,8 @@ import bodyDiagram from "@assets/generated_images/Body_diagram_patch_positions_e
 
 export default function HowToUse() {
   const pageUrl = `${window.location.origin}/how-to-use`;
-  const pageTitle = "울트라무송 3분패치 사용법 | 올바른 부착 방법 가이드";
-  const pageDescription = "울트라무송 3분패치를 효과적으로 사용하는 방법. 부착 부위 준비부터 제거까지 단계별 가이드를 확인하세요. 8-10시간 편안한 착용으로 최대 효과를 경험하세요.";
+  const pageTitle = "MOOSONGROCK 3MIN PATCH 사용법 | 올바른 부착 방법 가이드";
+  const pageDescription = "MOOSONGROCK 3MIN PATCH를 효과적으로 사용하는 방법. 부착 부위 준비부터 제거까지 단계별 가이드를 확인하세요. 8-10시간 편안한 착용으로 최대 효과를 경험하세요.";
 
   return (
     <>
@@ -22,7 +22,7 @@ export default function HowToUse() {
         <html lang="ko" />
         <title>{pageTitle}</title>
         <meta name="description" content={pageDescription} />
-        <meta name="keywords" content="울트라무송 사용법, 3분패치 붙이는 방법, 패치 부착법, 무송석 패치 사용, 통증 패치 사용법" />
+        <meta name="keywords" content="MOOSONGROCK 사용법, 3분패치 붙이는 방법, 패치 부착법, 무송석 패치 사용, 통증 패치 사용법" />
         <link rel="canonical" href={pageUrl} />
         
         <meta property="og:type" content="article" />
@@ -30,7 +30,7 @@ export default function HowToUse() {
         <meta property="og:title" content={pageTitle} />
         <meta property="og:description" content={pageDescription} />
         <meta property="og:locale" content="ko_KR" />
-        <meta property="og:site_name" content="울트라무송 3분패치" />
+        <meta property="og:site_name" content="MOOSONGROCK 3MIN PATCH" />
         
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content={pageTitle} />
@@ -86,7 +86,7 @@ export default function HowToUse() {
                   <div className="flex items-start gap-3" data-testid="warning-skin">
                     <AlertCircle className="h-5 w-5 text-destructive flex-shrink-0 mt-1" />
                     <p className="text-foreground leading-relaxed">
-                      울트라무송 패치는 <strong>건조하고, 청결하고, 상처가 없는 피부</strong>에 부착하세요.
+                      MOOSONGROCK 패치는 <strong>건조하고, 청결하고, 상처가 없는 피부</strong>에 부착하세요.
                     </p>
                   </div>
                   
@@ -701,7 +701,7 @@ export default function HowToUse() {
                 
                 <div className="mt-6 pt-6 border-t border-border">
                   <p className="text-xs text-muted-foreground leading-relaxed">
-                    * 울트라무송 패치는 피부부착형 제품으로, 의료기기 또는 의료제품이 아니며, 식품 또는 화장품 관련법의 규제 대상에 해당되지 않습니다. 본 제품과 관련된 자료와 정보들은 일반적인 설명의 성격을 가질 뿐입니다. 울트라무송 패치는 질병이나 의학적 상태를 진단, 치료, 완치 또는 예방하기 위한 것이 아니므로, 건강상의 우려나 걱정이 있으신 분들은 사용 전 의사와 먼저 상의하시기 바랍니다.
+                    * MOOSONGROCK 패치는 피부부착형 제품으로, 의료기기 또는 의료제품이 아니며, 식품 또는 화장품 관련법의 규제 대상에 해당되지 않습니다. 본 제품과 관련된 자료와 정보들은 일반적인 설명의 성격을 가질 뿐입니다. MOOSONGROCK 패치는 질병이나 의학적 상태를 진단, 치료, 완치 또는 예방하기 위한 것이 아니므로, 건강상의 우려나 걱정이 있으신 분들은 사용 전 의사와 먼저 상의하시기 바랍니다.
                   </p>
                 </div>
               </CardContent>

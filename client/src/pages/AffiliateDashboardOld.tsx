@@ -111,8 +111,8 @@ export default function AffiliateDashboard() {
 
   const shareViaEmail = (referralCode: string) => {
     const url = `${window.location.origin}/?ref=${referralCode}`;
-    const subject = "울트라무송 3분패치 - 혁신적인 통증 완화 솔루션";
-    const body = `안녕하세요!\n\n3분 만에 효과를 느낄 수 있는 울트라무송 3분패치를 소개합니다.\n\n아래 링크에서 무료 샘플을 신청하실 수 있습니다:\n${url}\n\n건강한 하루 되세요!`;
+    const subject = "MOOSONGROCK 3MIN PATCH - 혁신적인 통증 완화 솔루션";
+    const body = `안녕하세요!\n\n3분 만에 효과를 느낄 수 있는 MOOSONGROCK 3MIN PATCH를 소개합니다.\n\n아래 링크에서 무료 샘플을 신청하실 수 있습니다:\n${url}\n\n건강한 하루 되세요!`;
     window.location.href = `mailto:?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   };
 
@@ -123,13 +123,13 @@ export default function AffiliateDashboard() {
 
   const shareViaLine = (referralCode: string) => {
     const url = `${window.location.origin}/?ref=${referralCode}`;
-    const text = "울트라무송 3분패치 - 3분 만에 느껴지는 통증 완화 효과!";
+    const text = "MOOSONGROCK 3MIN PATCH - 3분 만에 느껴지는 통증 완화 효과!";
     window.open(`https://line.me/R/msg/text/?${encodeURIComponent(`${text} ${url}`)}`, '_blank');
   };
 
   const shareViaBand = (referralCode: string) => {
     const url = `${window.location.origin}/?ref=${referralCode}`;
-    const text = "울트라무송 3분패치 추천합니다!";
+    const text = "MOOSONGROCK 3MIN PATCH 추천합니다!";
     window.open(`http://www.band.us/plugin/share?body=${encodeURIComponent(text)}&route=${encodeURIComponent(url)}`, '_blank');
   };
 
@@ -140,7 +140,7 @@ export default function AffiliateDashboard() {
 
   const shareViaX = (referralCode: string) => {
     const url = `${window.location.origin}/?ref=${referralCode}`;
-    const text = "울트라무송 3분패치 - 3분 만에 느껴지는 통증 완화 효과!";
+    const text = "MOOSONGROCK 3MIN PATCH - 3분 만에 느껴지는 통증 완화 효과!";
     window.open(`https://twitter.com/intent/tweet?url=${encodeURIComponent(url)}&text=${encodeURIComponent(text)}`, '_blank');
   };
 

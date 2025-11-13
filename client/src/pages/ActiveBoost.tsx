@@ -10,18 +10,18 @@ import ultraBoostPackage from "@assets/IMG_0095_1762488215089.jpeg";
 
 export default function ActiveBoost() {
   const pageUrl = `${window.location.origin}/active-boost`;
-  const pageTitle = "근육 피로 빠른 회복 3분 리셋 | Ultra Boost 패치 | 울트라무송";
+  const pageTitle = "근육 피로 빠른 회복 3분 리셋 | Ultra Boost 패치 | MOOSONGROCK";
   const pageDescription = "30-50대 활동직 근육통과 피로를 퇴근 전 3분에 리셋. 빠른 온기로 다음 날 컨디션 선점. 비약물 안전 패치, 14일 환불 보장.";
   const pageImage = `${window.location.origin}${activeHero}`;
 
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "Product",
-    "name": "울트라무송 3분패치 Ultra Boost (활동직용)",
+    "name": "MOOSONGROCK 3MIN PATCH Ultra Boost (활동직용)",
     "description": pageDescription,
     "brand": {
       "@type": "Brand",
-      "name": "울트라무송"
+      "name": "MOOSONGROCK"
     },
     "offers": {
       "@type": "Offer",
@@ -55,7 +55,7 @@ export default function ActiveBoost() {
         <meta property="og:image" content={pageImage} />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
-        <meta property="og:site_name" content="울트라무송 3분패치" />
+        <meta property="og:site_name" content="MOOSONGROCK 3MIN PATCH" />
         <meta property="og:locale" content="ko_KR" />
         
         {/* Twitter Card */}
@@ -67,7 +67,7 @@ export default function ActiveBoost() {
         
         {/* 네이버 검색 최적화 */}
         <meta name="naver-site-verification" content="" />
-        <meta property="article:author" content="울트라무송" />
+        <meta property="article:author" content="MOOSONGROCK" />
         
         {/* 로봇 크롤링 */}
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
@@ -86,7 +86,7 @@ export default function ActiveBoost() {
           <div className="absolute inset-0 z-0">
             <img 
               src={activeHero} 
-              alt="30-50대 활동직 근로자가 근육 피로 회복을 위해 울트라무송 Ultra Boost 패치를 붙이는 모습" 
+              alt="30-50대 활동직 근로자가 근육 피로 회복을 위해 MOOSONGROCK Ultra Boost 패치를 붙이는 모습" 
               className="w-full h-full object-cover opacity-15"
             />
             <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-background/95 to-background" />

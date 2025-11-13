@@ -10,18 +10,18 @@ import ultraPowerPackage from "@assets/IMG_0096_1762488215089.jpeg";
 
 export default function SeniorPower() {
   const pageUrl = `${window.location.origin}/senior-power`;
-  const pageTitle = "허리·무릎 통증 완화 3분 루틴 | Ultra Power 패치 | 울트라무송";
+  const pageTitle = "허리·무릎 통증 완화 3분 루틴 | Ultra Power 패치 | MOOSONGROCK";
   const pageDescription = "50-60대 중장년층 허리·무릎 만성 통증을 진통제 없이 3분에 완화. 깊은 온기로 움직임이 편해집니다. 비약물 안전 패치, 14일 환불 보장.";
   const pageImage = `${window.location.origin}${seniorHero}`;
 
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "Product",
-    "name": "울트라무송 3분패치 Ultra Power (중장년층용)",
+    "name": "MOOSONGROCK 3MIN PATCH Ultra Power (중장년층용)",
     "description": pageDescription,
     "brand": {
       "@type": "Brand",
-      "name": "울트라무송"
+      "name": "MOOSONGROCK"
     },
     "offers": {
       "@type": "Offer",
@@ -55,7 +55,7 @@ export default function SeniorPower() {
         <meta property="og:image" content={pageImage} />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
-        <meta property="og:site_name" content="울트라무송 3분패치" />
+        <meta property="og:site_name" content="MOOSONGROCK 3MIN PATCH" />
         <meta property="og:locale" content="ko_KR" />
         
         {/* Twitter Card */}
@@ -67,7 +67,7 @@ export default function SeniorPower() {
         
         {/* 네이버 검색 최적화 */}
         <meta name="naver-site-verification" content="" />
-        <meta property="article:author" content="울트라무송" />
+        <meta property="article:author" content="MOOSONGROCK" />
         
         {/* 로봇 크롤링 */}
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
@@ -86,7 +86,7 @@ export default function SeniorPower() {
           <div className="absolute inset-0 z-0">
             <img 
               src={seniorHero} 
-              alt="50-60대 중장년층이 무릎에 울트라무송 Ultra Power 패치를 붙이고 편안하게 산책하는 모습" 
+              alt="50-60대 중장년층이 무릎에 MOOSONGROCK Ultra Power 패치를 붙이고 편안하게 산책하는 모습" 
               className="w-full h-full object-cover opacity-15"
             />
             <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-background/95 to-background" />

@@ -10,18 +10,18 @@ import ultraFitPackage from "@assets/IMG_0093_1762488215089.jpeg";
 
 export default function OfficeFit() {
   const pageUrl = `${window.location.origin}/office-fit`;
-  const pageTitle = "어깨·목 결림 해결 3분 루틴 | Ultra Fit/Power 패치 | 울트라무송";
+  const pageTitle = "어깨·목 결림 해결 3분 루틴 | Ultra Fit/Power 패치 | MOOSONGROCK";
   const pageDescription = "하루 8시간 모니터 앞, 뭉친 어깨·목을 3분에 풀어드립니다. 회의 전 3분 루틴으로 집중력 회복. 비약물 안전 패치, 14일 환불 보장. 오피스 워커 84% 재구매.";
   const pageImage = `${window.location.origin}${officeHero}`;
 
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "Product",
-    "name": "울트라무송 3분패치 Ultra Fit/Power (오피스 워커용)",
+    "name": "MOOSONGROCK 3MIN PATCH Ultra Fit/Power (오피스 워커용)",
     "description": pageDescription,
     "brand": {
       "@type": "Brand",
-      "name": "울트라무송"
+      "name": "MOOSONGROCK"
     },
     "offers": {
       "@type": "Offer",
@@ -44,7 +44,7 @@ export default function OfficeFit() {
         <html lang="ko" />
         <title>{pageTitle}</title>
         <meta name="description" content={pageDescription} />
-        <meta name="keywords" content="어깨결림, 목통증, 목디스크, 거북목, 집중력, 오피스피로, 3분패치, Ultra Fit, Ultra Power, 울트라무송, 무송석, 근육통, 사무직" />
+        <meta name="keywords" content="어깨결림, 목통증, 목디스크, 거북목, 집중력, 오피스피로, 3분패치, Ultra Fit, Ultra Power, MOOSONGROCK, 무송석, 근육통, 사무직" />
         <link rel="canonical" href={pageUrl} />
         
         {/* Open Graph / Facebook */}
@@ -55,7 +55,7 @@ export default function OfficeFit() {
         <meta property="og:image" content={pageImage} />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
-        <meta property="og:site_name" content="울트라무송 3분패치" />
+        <meta property="og:site_name" content="MOOSONGROCK 3MIN PATCH" />
         <meta property="og:locale" content="ko_KR" />
         
         {/* Twitter Card */}
@@ -67,7 +67,7 @@ export default function OfficeFit() {
         
         {/* 네이버 검색 최적화 */}
         <meta name="naver-site-verification" content="" />
-        <meta property="article:author" content="울트라무송" />
+        <meta property="article:author" content="MOOSONGROCK" />
         
         {/* 로봇 크롤링 */}
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
@@ -86,7 +86,7 @@ export default function OfficeFit() {
           <div className="absolute inset-0 z-0">
             <img 
               src={officeHero} 
-              alt="오피스 워커가 목에 울트라무송 패치를 붙이고 있는 모습" 
+              alt="오피스 워커가 목에 MOOSONGROCK 패치를 붙이고 있는 모습" 
               className="w-full h-full object-cover opacity-15"
             />
             <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-background/95 to-background" />

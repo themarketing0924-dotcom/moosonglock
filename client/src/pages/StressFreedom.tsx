@@ -10,18 +10,18 @@ import ultraFreedomPackage from "@assets/IMG_0094_1762488215089.jpeg";
 
 export default function StressFreedom() {
   const pageUrl = `${window.location.origin}/stress-freedom`;
-  const pageTitle = "두통·불면 완화 3분 루틴 | Ultra Freedom 패치 | 울트라무송";
+  const pageTitle = "두통·불면 완화 3분 루틴 | Ultra Freedom 패치 | MOOSONGROCK";
   const pageDescription = "20-40대 스트레스성 두통과 불면을 관자놀이 3분 루틴으로 완화. 맑은 머리와 편안한 수면. 비약물 안전 패치, 14일 환불 보장.";
   const pageImage = `${window.location.origin}${stressHero}`;
 
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "Product",
-    "name": "울트라무송 3분패치 Ultra Freedom (스트레스 완화용)",
+    "name": "MOOSONGROCK 3MIN PATCH Ultra Freedom (스트레스 완화용)",
     "description": pageDescription,
     "brand": {
       "@type": "Brand",
-      "name": "울트라무송"
+      "name": "MOOSONGROCK"
     },
     "offers": {
       "@type": "Offer",
@@ -55,7 +55,7 @@ export default function StressFreedom() {
         <meta property="og:image" content={pageImage} />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
-        <meta property="og:site_name" content="울트라무송 3분패치" />
+        <meta property="og:site_name" content="MOOSONGROCK 3MIN PATCH" />
         <meta property="og:locale" content="ko_KR" />
         
         {/* Twitter Card */}
@@ -67,7 +67,7 @@ export default function StressFreedom() {
         
         {/* 네이버 검색 최적화 */}
         <meta name="naver-site-verification" content="" />
-        <meta property="article:author" content="울트라무송" />
+        <meta property="article:author" content="MOOSONGROCK" />
         
         {/* 로봇 크롤링 */}
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
@@ -86,7 +86,7 @@ export default function StressFreedom() {
           <div className="absolute inset-0 z-0">
             <img 
               src={stressHero} 
-              alt="20-40대 스트레스 두통 불면 완화를 위해 관자놀이에 울트라무송 Ultra Freedom 패치를 붙이는 모습" 
+              alt="20-40대 스트레스 두통 불면 완화를 위해 관자놀이에 MOOSONGROCK Ultra Freedom 패치를 붙이는 모습" 
               className="w-full h-full object-cover opacity-15"
             />
             <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-background/95 to-background" />

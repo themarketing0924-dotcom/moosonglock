@@ -6,7 +6,7 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
           <div>
-            <h3 className="font-bold text-foreground mb-4">울트라무송 3분패치</h3>
+            <h3 className="font-bold text-foreground mb-4">MOOSONGROCK 3MIN PATCH</h3>
             <p className="text-sm text-muted-foreground leading-relaxed">
               세계 유일 무송석 원료로 만든 프리미엄 웰니스 패치
             </p>
@@ -61,7 +61,7 @@ export default function Footer() {
         <div className="pt-8 border-t border-border">
           <div className="flex flex-col sm:flex-row justify-between items-center gap-4">
             <p className="text-sm text-muted-foreground">
-              © 2024 울트라무송. All rights reserved.
+              © 2024 MOOSONGROCK. All rights reserved.
             </p>
             <div className="flex gap-6">
               <button className="text-sm text-muted-foreground hover:text-primary" data-testid="link-privacy">

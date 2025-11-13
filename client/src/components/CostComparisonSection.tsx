@@ -166,7 +166,7 @@ export default function CostComparisonSection() {
                 <div className="w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center">
                   <Check className="h-6 w-6 text-primary" />
                 </div>
-                <h3 className="text-xl font-bold text-foreground">울트라무송 3분패치</h3>
+                <h3 className="text-xl font-bold text-foreground">MOOSONGROCK 3MIN PATCH</h3>
               </div>
               <ul className="space-y-3">
                 {ultraMusongBenefits.map((benefit, index) => (
@@ -199,7 +199,7 @@ export default function CostComparisonSection() {
                 <div className="text-4xl font-bold text-primary">→</div>
               </div>
               <div>
-                <p className="text-sm text-muted-foreground mb-1">울트라무송</p>
+                <p className="text-sm text-muted-foreground mb-1">MOOSONGROCK</p>
                 <p className="text-3xl font-bold text-primary">하루 6,400원</p>
                 <p className="text-xs text-muted-foreground mt-1">12개 77,000원 (1개당 6,400원)</p>
               </div>

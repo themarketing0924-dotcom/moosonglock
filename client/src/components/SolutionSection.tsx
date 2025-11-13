@@ -25,7 +25,7 @@ export default function SolutionSection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-3xl sm:text-4xl font-bold text-foreground mb-6 max-w-2xl lg:max-w-4xl mx-auto leading-relaxed">
-            울트라무송 3분패치는<br className="lg:hidden" />
+            MOOSONGROCK 3MIN PATCH는<br className="lg:hidden" />
             다릅니다
           </h2>
           <p className="text-lg text-muted-foreground max-w-3xl lg:max-w-5xl mx-auto leading-relaxed">
@@ -39,7 +39,7 @@ export default function SolutionSection() {
           <div className="relative">
             <img
               src={productImage}
-              alt="울트라무송 3분패치 제품"
+              alt="MOOSONGROCK 3MIN PATCH 제품"
               className="rounded-2xl shadow-xl w-full max-w-md mx-auto"
               data-testid="img-product"
             />
