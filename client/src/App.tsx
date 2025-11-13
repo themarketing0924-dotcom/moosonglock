@@ -14,6 +14,7 @@ import SeniorPower from "@/pages/SeniorPower";
 import ActiveBoost from "@/pages/ActiveBoost";
 import StressFreedom from "@/pages/StressFreedom";
 import HowToUse from "@/pages/HowToUse";
+import Testimonials from "@/pages/Testimonials";
 import Auth from "@/pages/Auth";
 import AffiliateDashboard from "@/pages/AffiliateDashboard";
 import PersonalLanding from "@/pages/PersonalLanding";
@@ -32,6 +33,7 @@ function Router() {
       <Route path="/active-boost" component={ActiveBoost} />
       <Route path="/stress-freedom" component={StressFreedom} />
       <Route path="/how-to-use" component={HowToUse} />
+      <Route path="/testimonials" component={Testimonials} />
       <Route path="/auth" component={Auth} />
       <Route path="/affiliate" component={AffiliateDashboard} />
       <Route path="/ref/:code" component={PersonalLanding} />
