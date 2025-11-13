@@ -62,6 +62,9 @@ export default function Header() {
             <Link href="/how-to-use" className="text-xs md:text-sm text-foreground hover-elevate px-2 md:px-3 py-2 rounded-md" data-testid="link-nav-how-to-use">
               사용법
             </Link>
+            <Link href="/testimonials" className="text-xs md:text-sm text-foreground hover-elevate px-2 md:px-3 py-2 rounded-md" data-testid="link-nav-testimonials">
+              고객 후기
+            </Link>
             <Link href="/quiz" className="text-xs md:text-sm text-foreground hover-elevate px-2 md:px-3 py-2 rounded-md" data-testid="link-nav-quiz">
               통증진단
             </Link>
@@ -117,6 +120,9 @@ export default function Header() {
 
               <Link href="/how-to-use" className="px-4 py-2 text-sm hover-elevate rounded-md" data-testid="link-mobile-how-to-use">
                 사용법
+              </Link>
+              <Link href="/testimonials" className="px-4 py-2 text-sm hover-elevate rounded-md" data-testid="link-mobile-testimonials">
+                고객 후기
               </Link>
               <Link href="/quiz" className="px-4 py-2 text-sm hover-elevate rounded-md" data-testid="link-mobile-quiz">
                 통증진단
