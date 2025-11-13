@@ -20,8 +20,8 @@ export default function Header() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           <Link href="/" className="flex items-center space-x-2" data-testid="link-home">
-            <div className="text-lg md:text-xl font-bold text-primary">울트라무송</div>
-            <div className="text-xs md:text-sm text-muted-foreground hidden sm:block">3분패치</div>
+            <div className="text-lg md:text-xl font-bold text-primary">MOOSONGROCK</div>
+            <div className="text-xs md:text-sm text-muted-foreground hidden sm:block">3MIN PATCH</div>
           </Link>
 
           <nav className="hidden md:flex items-center gap-4 lg:gap-8">
